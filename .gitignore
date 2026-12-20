@@ -1,0 +1,12 @@
+node_modules/
+data/*.db
+data/*.db-*
+.env
+.DS_Store
+
+# 部署压缩包（体积较大，单独分发，不纳入代码仓库）
+/packages/
+
+# 工具 / 分享缓存与截图
+.screenshots/
+.trae-html-share-packages/

@@ -1,0 +1,1662 @@
+{
+  "overview": {
+    "enforcement": {
+      "summary": {
+        "officers": 486,
+        "inspections": 3862,
+        "filed": 1268,
+        "supervision": 46
+      },
+      "trend": [
+        {
+          "month": "2026-07",
+          "inspection_total": 568,
+          "inspection_norm_rate": 94.2,
+          "punishment_cases": 186
+        },
+        {
+          "month": "2026-08",
+          "inspection_total": 602,
+          "inspection_norm_rate": 94.8,
+          "punishment_cases": 204
+        },
+        {
+          "month": "2026-09",
+          "inspection_total": 646,
+          "inspection_norm_rate": 95.4,
+          "punishment_cases": 218
+        },
+        {
+          "month": "2026-10",
+          "inspection_total": 628,
+          "inspection_norm_rate": 95.9,
+          "punishment_cases": 212
+        },
+        {
+          "month": "2026-11",
+          "inspection_total": 692,
+          "inspection_norm_rate": 96.2,
+          "punishment_cases": 225
+        },
+        {
+          "month": "2026-12",
+          "inspection_total": 726,
+          "inspection_norm_rate": 96.5,
+          "punishment_cases": 223
+        }
+      ],
+      "normRank": [
+        {
+          "id": 1,
+          "month": "2026-12",
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "norm_rate": 98.6,
+          "rank": 1
+        },
+        {
+          "id": 2,
+          "month": "2026-12",
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "norm_rate": 97.8,
+          "rank": 2
+        },
+        {
+          "id": 3,
+          "month": "2026-12",
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "norm_rate": 97.2,
+          "rank": 3
+        },
+        {
+          "id": 4,
+          "month": "2026-12",
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "norm_rate": 96.4,
+          "rank": 4
+        },
+        {
+          "id": 5,
+          "month": "2026-12",
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "norm_rate": 96.2,
+          "rank": 5
+        },
+        {
+          "id": 6,
+          "month": "2026-12",
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "norm_rate": 95.8,
+          "rank": 6
+        }
+      ],
+      "warnings": [
+        {
+          "id": 1,
+          "warning_no": "ZF-2026-018",
+          "title": "2起涉企检查未按要求扫码入企",
+          "unit": "区城市管理局",
+          "type": "检查规范",
+          "level": "橙色",
+          "status": "待处置",
+          "occurred_at": "2026-12-19 15:20",
+          "detail": "通过执法监督平台比对，发现2起行政检查未执行扫码入企要求，涉及检查对象2户。"
+        },
+        {
+          "id": 2,
+          "warning_no": "ZF-2026-017",
+          "title": "行政处罚案卷要式要件缺失",
+          "unit": "龙水镇",
+          "type": "案卷质量",
+          "level": "黄色",
+          "status": "处置中",
+          "occurred_at": "2026-12-19 10:05",
+          "detail": "案卷评查发现询问笔录缺少执法人员签名、现场照片未标注拍摄时间等3项问题。"
+        },
+        {
+          "id": 3,
+          "warning_no": "ZF-2026-016",
+          "title": "同一检查对象季度检查超频次",
+          "unit": "区应急局",
+          "type": "检查频次",
+          "level": "橙色",
+          "status": "待处置",
+          "occurred_at": "2026-12-18 16:40",
+          "detail": "某危化企业本季度接受日常检查4次，超过年度检查频次上限要求。"
+        },
+        {
+          "id": 4,
+          "warning_no": "ZF-2026-015",
+          "title": "罚没收入环比异常增长",
+          "unit": "区城市管理局",
+          "type": "罚没异常",
+          "level": "红色",
+          "status": "待处置",
+          "occurred_at": "2026-12-18 09:12",
+          "detail": "11月罚没收入环比增长42.1%，需核实处罚依据和票据管理情况。"
+        },
+        {
+          "id": 5,
+          "warning_no": "ZF-2026-014",
+          "title": "存在计划外行政检查",
+          "unit": "宝顶镇",
+          "type": "检查计划",
+          "level": "黄色",
+          "status": "已办结",
+          "occurred_at": "2026-12-17 14:30",
+          "detail": "年度检查计划外开展检查1次，已补充说明并纳入下月计划统筹。"
+        }
+      ],
+      "unitCount": 12
+    }
+  },
+  "enforcement": {
+    "personnel": {
+      "units": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "officers": 86,
+          "valid_certs": 85,
+          "expiring_certs": 3
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "officers": 54,
+          "valid_certs": 54,
+          "expiring_certs": 2
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "officers": 68,
+          "valid_certs": 67,
+          "expiring_certs": 4
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "officers": 42,
+          "valid_certs": 42,
+          "expiring_certs": 1
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "officers": 38,
+          "valid_certs": 38,
+          "expiring_certs": 2
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "officers": 36,
+          "valid_certs": 35,
+          "expiring_certs": 5
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "officers": 44,
+          "valid_certs": 43,
+          "expiring_certs": 2
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "officers": 26,
+          "valid_certs": 26,
+          "expiring_certs": 1
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "officers": 24,
+          "valid_certs": 24,
+          "expiring_certs": 2
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "officers": 28,
+          "valid_certs": 27,
+          "expiring_certs": 3
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "officers": 18,
+          "valid_certs": 18,
+          "expiring_certs": 1
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "officers": 22,
+          "valid_certs": 22,
+          "expiring_certs": 1
+        }
+      ],
+      "certs": [
+        {
+          "id": 1,
+          "cert_no": "渝执法证5001110001",
+          "name": "张某某",
+          "dept": "区市场监管局",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-06-30",
+          "status": "有效"
+        },
+        {
+          "id": 2,
+          "cert_no": "渝执法证5001110002",
+          "name": "李某某",
+          "dept": "区市场监管局",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-06-30",
+          "status": "有效"
+        },
+        {
+          "id": 3,
+          "cert_no": "渝执法证5001110003",
+          "name": "王某某",
+          "dept": "区市场监管局",
+          "cert_type": "行政执法证",
+          "valid_until": "2026-12-31",
+          "status": "临期"
+        },
+        {
+          "id": 4,
+          "cert_no": "渝执法证5001110012",
+          "name": "赵某某",
+          "dept": "区交通运输委",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-03-31",
+          "status": "有效"
+        },
+        {
+          "id": 5,
+          "cert_no": "渝执法证5001110013",
+          "name": "钱某某",
+          "dept": "区交通运输委",
+          "cert_type": "行政执法证",
+          "valid_until": "2027-09-30",
+          "status": "有效"
+        },
+        {
+          "id": 6,
+          "cert_no": "渝执法证5001110021",
+          "name": "孙某某",
+          "dept": "区城市管理局",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-01-31",
+          "status": "有效"
+        },
+        {
+          "id": 7,
+          "cert_no": "渝执法证5001110022",
+          "name": "周某某",
+          "dept": "区城市管理局",
+          "cert_type": "行政执法证",
+          "valid_until": "2026-12-31",
+          "status": "临期"
+        },
+        {
+          "id": 8,
+          "cert_no": "渝执法证5001110031",
+          "name": "吴某某",
+          "dept": "区生态环境局",
+          "cert_type": "行政执法证",
+          "valid_until": "2027-12-31",
+          "status": "有效"
+        },
+        {
+          "id": 9,
+          "cert_no": "渝执法证5001110041",
+          "name": "郑某某",
+          "dept": "区卫生健康委",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-05-31",
+          "status": "有效"
+        },
+        {
+          "id": 10,
+          "cert_no": "渝执法证5001110051",
+          "name": "冯某某",
+          "dept": "区应急局",
+          "cert_type": "行政执法证",
+          "valid_until": "2026-11-30",
+          "status": "过期"
+        },
+        {
+          "id": 11,
+          "cert_no": "渝执法证5001110061",
+          "name": "陈某某",
+          "dept": "龙岗街道",
+          "cert_type": "行政执法证",
+          "valid_until": "2028-08-31",
+          "status": "有效"
+        },
+        {
+          "id": 12,
+          "cert_no": "渝执法证5001110071",
+          "name": "褚某某",
+          "dept": "龙水镇",
+          "cert_type": "行政执法证",
+          "valid_until": "2027-10-31",
+          "status": "有效"
+        }
+      ],
+      "training": {
+        "sessions": [
+          {
+            "id": 1,
+            "session_date": "2026-11-26",
+            "topic": "行政执法程序与案卷制作规范",
+            "times": 4,
+            "attendees": 386,
+            "depts": "全区各执法单位",
+            "detail": "分两批开展集中授课和案卷实操评查，覆盖区级部门、镇街执法骨干。"
+          },
+          {
+            "id": 2,
+            "session_date": "2026-10-22",
+            "topic": "“信用+执法”综合场景应用培训",
+            "times": 2,
+            "attendees": 168,
+            "depts": "区级执法部门、镇街",
+            "detail": "讲解信用模型调用、联合检查任务归并和系统操作流程。"
+          },
+          {
+            "id": 3,
+            "session_date": "2026-09-18",
+            "topic": "行政复议应诉实务专题培训",
+            "times": 3,
+            "attendees": 142,
+            "depts": "区级部门、镇街法制员",
+            "detail": "围绕行政争议实质化解、负责人出庭应诉和文书规范进行案例教学。"
+          },
+          {
+            "id": 4,
+            "session_date": "2026-08-14",
+            "topic": "镇街赋权执法事项业务培训",
+            "times": 4,
+            "attendees": 214,
+            "depts": "各镇街",
+            "detail": "针对赋权事项的法律适用、程序要求和裁量基准开展培训。"
+          }
+        ],
+        "totalTimes": 13,
+        "totalAttendees": 910
+      }
+    },
+    "inspection": {
+      "plans": [
+        {
+          "id": 1,
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "year": 2026,
+          "month": 12,
+          "title": "龙岗街道2026年度安全生产监督检查计划",
+          "plan_count": 96,
+          "done_count": 92,
+          "status": "执行中"
+        },
+        {
+          "id": 2,
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "year": 2026,
+          "month": 12,
+          "title": "棠香街道2026年度安全生产监督检查计划",
+          "plan_count": 84,
+          "done_count": 80,
+          "status": "执行中"
+        },
+        {
+          "id": 3,
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "year": 2026,
+          "month": 12,
+          "title": "龙水镇2026年度安全生产监督检查计划",
+          "plan_count": 108,
+          "done_count": 96,
+          "status": "执行中"
+        },
+        {
+          "id": 4,
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "year": 2026,
+          "month": 12,
+          "title": "宝顶镇2026年度安全生产监督检查计划",
+          "plan_count": 60,
+          "done_count": 58,
+          "status": "执行中"
+        },
+        {
+          "id": 5,
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区市场监管局2026年12月涉企行政检查计划",
+          "plan_count": 60,
+          "done_count": 58,
+          "status": "执行中"
+        },
+        {
+          "id": 6,
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区交通运输委2026年12月涉企行政检查计划",
+          "plan_count": 42,
+          "done_count": 41,
+          "status": "执行中"
+        },
+        {
+          "id": 7,
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区城市管理局2026年12月涉企行政检查计划",
+          "plan_count": 50,
+          "done_count": 46,
+          "status": "执行中"
+        },
+        {
+          "id": 8,
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区生态环境局2026年12月涉企行政检查计划",
+          "plan_count": 30,
+          "done_count": 30,
+          "status": "已完成"
+        },
+        {
+          "id": 9,
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区应急局2026年12月涉企行政检查计划",
+          "plan_count": 28,
+          "done_count": 26,
+          "status": "执行中"
+        },
+        {
+          "id": 10,
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "year": 2026,
+          "month": 12,
+          "title": "区卫生健康委2026年12月涉企行政检查计划",
+          "plan_count": 26,
+          "done_count": 25,
+          "status": "执行中"
+        }
+      ],
+      "merge": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "merged_count": 86,
+          "unmerged_checks": 4
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "merged_count": 64,
+          "unmerged_checks": 3
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "merged_count": 72,
+          "unmerged_checks": 9
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "merged_count": 48,
+          "unmerged_checks": 2
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "merged_count": 40,
+          "unmerged_checks": 2
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "merged_count": 34,
+          "unmerged_checks": 3
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "merged_count": 28,
+          "unmerged_checks": 4
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "merged_count": 26,
+          "unmerged_checks": 2
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "merged_count": 22,
+          "unmerged_checks": 2
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "merged_count": 24,
+          "unmerged_checks": 5
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "merged_count": 18,
+          "unmerged_checks": 1
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "merged_count": 16,
+          "unmerged_checks": 0
+        }
+      ],
+      "creditMissing": [
+        {
+          "id": 1,
+          "task_no": "RW-2026-1201",
+          "credit_code": "91500111MA5U000001",
+          "target_name": "大足区某食品经营部",
+          "dept": "区市场监管局",
+          "task_date": "2026-12-18",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 2,
+          "task_no": "RW-2026-1202",
+          "credit_code": "91500111MA5U000002",
+          "target_name": "大足区某运输有限公司",
+          "dept": "区交通运输委",
+          "task_date": "2026-12-17",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 3,
+          "task_no": "RW-2026-1203",
+          "credit_code": "91500111MA5U000003",
+          "target_name": "大足区某餐饮服务店",
+          "dept": "区城市管理局",
+          "task_date": "2026-12-17",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 4,
+          "task_no": "RW-2026-1204",
+          "credit_code": "91500111MA5U000004",
+          "target_name": "大足区某建材有限公司",
+          "dept": "区生态环境局",
+          "task_date": "2026-12-16",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 5,
+          "task_no": "RW-2026-1205",
+          "credit_code": "91500111MA5U000005",
+          "target_name": "大足区某酒店管理有限公司",
+          "dept": "区卫生健康委",
+          "task_date": "2026-12-16",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 6,
+          "task_no": "RW-2026-1206",
+          "credit_code": "91500111MA5U000006",
+          "target_name": "大足区某危化品经营企业",
+          "dept": "区应急局",
+          "task_date": "2026-12-15",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 7,
+          "task_no": "RW-2026-1207",
+          "credit_code": "91500111MA5U000007",
+          "target_name": "大足区某农业专业合作社",
+          "dept": "区农业农村委",
+          "task_date": "2026-12-15",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 8,
+          "task_no": "RW-2026-1208",
+          "credit_code": "91500111MA5U000008",
+          "target_name": "大足区某商贸有限公司",
+          "dept": "龙岗街道",
+          "task_date": "2026-12-14",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 9,
+          "task_no": "RW-2026-1209",
+          "credit_code": "91500111MA5U000009",
+          "target_name": "大足区某机械制造有限公司",
+          "dept": "龙水镇",
+          "task_date": "2026-12-14",
+          "status": "未调用信用模型"
+        },
+        {
+          "id": 10,
+          "task_no": "RW-2026-1210",
+          "credit_code": "91500111MA5U000010",
+          "target_name": "大足区某旅游景区经营单位",
+          "dept": "宝顶镇",
+          "task_date": "2026-12-13",
+          "status": "未调用信用模型"
+        }
+      ]
+    },
+    "punishment": {
+      "units": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "filed": 286,
+          "processing": 64,
+          "closed": 222,
+          "case_error_rate": 0.6,
+          "case_pass_rate": 97.2
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "filed": 196,
+          "processing": 42,
+          "closed": 154,
+          "case_error_rate": 0.9,
+          "case_pass_rate": 96.1
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "filed": 214,
+          "processing": 58,
+          "closed": 156,
+          "case_error_rate": 1.4,
+          "case_pass_rate": 94.3
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "filed": 132,
+          "processing": 26,
+          "closed": 106,
+          "case_error_rate": 0.7,
+          "case_pass_rate": 96.8
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "filed": 118,
+          "processing": 22,
+          "closed": 96,
+          "case_error_rate": 0.8,
+          "case_pass_rate": 95.6
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "filed": 96,
+          "processing": 24,
+          "closed": 72,
+          "case_error_rate": 1.1,
+          "case_pass_rate": 94.9
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "filed": 88,
+          "processing": 18,
+          "closed": 70,
+          "case_error_rate": 1.3,
+          "case_pass_rate": 93.8
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "filed": 82,
+          "processing": 16,
+          "closed": 66,
+          "case_error_rate": 1,
+          "case_pass_rate": 95.2
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "filed": 76,
+          "processing": 14,
+          "closed": 62,
+          "case_error_rate": 1.2,
+          "case_pass_rate": 94.4
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "filed": 92,
+          "processing": 22,
+          "closed": 70,
+          "case_error_rate": 1.8,
+          "case_pass_rate": 92.6
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "filed": 54,
+          "processing": 10,
+          "closed": 44,
+          "case_error_rate": 1.1,
+          "case_pass_rate": 93.5
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "filed": 48,
+          "processing": 8,
+          "closed": 40,
+          "case_error_rate": 0.5,
+          "case_pass_rate": 96.6
+        }
+      ],
+      "quarters": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "q1": 94.6,
+          "q2": 96,
+          "q3": 96.6,
+          "q4": 97.2,
+          "pass_rate": 97.2
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "q1": 92.3,
+          "q2": 93.7,
+          "q3": 95.5,
+          "q4": 96.1,
+          "pass_rate": 96.1
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "q1": 92.9,
+          "q2": 94.3,
+          "q3": 93.7,
+          "q4": 94.3,
+          "pass_rate": 94.3
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "q1": 94.2,
+          "q2": 95.6,
+          "q3": 96.2,
+          "q4": 96.8,
+          "pass_rate": 96.8
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "q1": 91.8,
+          "q2": 93.2,
+          "q3": 95,
+          "q4": 95.6,
+          "pass_rate": 95.6
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "q1": 93.5,
+          "q2": 94.9,
+          "q3": 94.3,
+          "q4": 94.9,
+          "pass_rate": 94.9
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "q1": 91.2,
+          "q2": 92.6,
+          "q3": 93.2,
+          "q4": 93.8,
+          "pass_rate": 93.8
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "q1": 91.4,
+          "q2": 92.8,
+          "q3": 94.6,
+          "q4": 95.2,
+          "pass_rate": 95.2
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "q1": 93,
+          "q2": 94.4,
+          "q3": 93.8,
+          "q4": 94.4,
+          "pass_rate": 94.4
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "q1": 90,
+          "q2": 91.4,
+          "q3": 92,
+          "q4": 92.6,
+          "pass_rate": 92.6
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "q1": 89.7,
+          "q2": 91.1,
+          "q3": 92.9,
+          "q4": 93.5,
+          "pass_rate": 93.5
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "q1": 95.2,
+          "q2": 96.6,
+          "q3": 96,
+          "q4": 96.6,
+          "pass_rate": 96.6
+        }
+      ]
+    },
+    "supervision": {
+      "frequency": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "total_checks": 1024,
+          "mom_rate": -1.8,
+          "over_freq_objects": 2,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 152,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 164,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-09",
+              "total": 178,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 168,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 176,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 186,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "total_checks": 642,
+          "mom_rate": 0,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 96,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 104,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 112,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 102,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 110,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 118,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "total_checks": 786,
+          "mom_rate": 1.8,
+          "over_freq_objects": 4,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 112,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-08",
+              "total": 124,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-09",
+              "total": 136,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 128,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 138,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-12",
+              "total": 148,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "total_checks": 486,
+          "mom_rate": 3.6,
+          "over_freq_objects": 0,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 72,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 78,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 86,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-10",
+              "total": 80,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 84,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 86,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "total_checks": 412,
+          "mom_rate": 5.4,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 62,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 66,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 72,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 68,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 70,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 74,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "total_checks": 368,
+          "mom_rate": 7.2,
+          "over_freq_objects": 2,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 54,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 58,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-09",
+              "total": 64,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-10",
+              "total": 60,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 64,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-12",
+              "total": 68,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "total_checks": 342,
+          "mom_rate": -3.6,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 50,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 54,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 58,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 56,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 60,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 64,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "total_checks": 286,
+          "mom_rate": -1.8,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 42,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 44,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 48,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-10",
+              "total": 46,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 50,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-12",
+              "total": 56,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "total_checks": 264,
+          "mom_rate": 0,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 38,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 40,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 44,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 42,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 46,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 54,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "total_checks": 308,
+          "mom_rate": 1.8,
+          "over_freq_objects": 3,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 44,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-08",
+              "total": 48,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 52,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-10",
+              "total": 50,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 54,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-12",
+              "total": 60,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "total_checks": 196,
+          "mom_rate": 3.6,
+          "over_freq_objects": 1,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 28,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 30,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 34,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-10",
+              "total": 32,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 34,
+              "over_freq": 1
+            },
+            {
+              "month": "2026-12",
+              "total": 38,
+              "over_freq": 0
+            }
+          ]
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "total_checks": 188,
+          "mom_rate": 5.4,
+          "over_freq_objects": 0,
+          "monthly_checks": [
+            {
+              "month": "2026-07",
+              "total": 28,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-08",
+              "total": 30,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-09",
+              "total": 32,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-10",
+              "total": 30,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-11",
+              "total": 32,
+              "over_freq": 0
+            },
+            {
+              "month": "2026-12",
+              "total": 36,
+              "over_freq": 0
+            }
+          ]
+        }
+      ],
+      "norm": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "inspect_norm_rate": 98.6,
+          "no_scan_checks": 6
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "inspect_norm_rate": 97.8,
+          "no_scan_checks": 5
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "inspect_norm_rate": 95.2,
+          "no_scan_checks": 14
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "inspect_norm_rate": 97.2,
+          "no_scan_checks": 3
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "inspect_norm_rate": 96.4,
+          "no_scan_checks": 4
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "inspect_norm_rate": 95.8,
+          "no_scan_checks": 5
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "inspect_norm_rate": 94.6,
+          "no_scan_checks": 6
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "inspect_norm_rate": 95.8,
+          "no_scan_checks": 4
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "inspect_norm_rate": 95.1,
+          "no_scan_checks": 5
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "inspect_norm_rate": 93.6,
+          "no_scan_checks": 8
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "inspect_norm_rate": 94.2,
+          "no_scan_checks": 3
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "inspect_norm_rate": 96.2,
+          "no_scan_checks": 1
+        }
+      ],
+      "penalty": [
+        {
+          "unit": "区市场监管局",
+          "unit_type": "dept",
+          "penalty_income": 326.8,
+          "penalty_mom": 8.2,
+          "penalty_yoy": 12.4
+        },
+        {
+          "unit": "区交通运输委",
+          "unit_type": "dept",
+          "penalty_income": 228.4,
+          "penalty_mom": 5.6,
+          "penalty_yoy": 9.8
+        },
+        {
+          "unit": "区城市管理局",
+          "unit_type": "dept",
+          "penalty_income": 186.2,
+          "penalty_mom": 42.1,
+          "penalty_yoy": 18.6
+        },
+        {
+          "unit": "区生态环境局",
+          "unit_type": "dept",
+          "penalty_income": 142.6,
+          "penalty_mom": -4.2,
+          "penalty_yoy": 6.1
+        },
+        {
+          "unit": "区卫生健康委",
+          "unit_type": "dept",
+          "penalty_income": 96.8,
+          "penalty_mom": 3.4,
+          "penalty_yoy": 4.2
+        },
+        {
+          "unit": "区应急局",
+          "unit_type": "dept",
+          "penalty_income": 84.2,
+          "penalty_mom": 6.8,
+          "penalty_yoy": 10.2
+        },
+        {
+          "unit": "区农业农村委",
+          "unit_type": "dept",
+          "penalty_income": 52.4,
+          "penalty_mom": -2.6,
+          "penalty_yoy": 1.8
+        },
+        {
+          "unit": "龙岗街道",
+          "unit_type": "town",
+          "penalty_income": 38.6,
+          "penalty_mom": 4.6,
+          "penalty_yoy": 8.4
+        },
+        {
+          "unit": "棠香街道",
+          "unit_type": "town",
+          "penalty_income": 34.2,
+          "penalty_mom": 2.8,
+          "penalty_yoy": 6.2
+        },
+        {
+          "unit": "龙水镇",
+          "unit_type": "town",
+          "penalty_income": 46.8,
+          "penalty_mom": 12.4,
+          "penalty_yoy": 15.6
+        },
+        {
+          "unit": "宝顶镇",
+          "unit_type": "town",
+          "penalty_income": 22.6,
+          "penalty_mom": 1.2,
+          "penalty_yoy": 3.4
+        },
+        {
+          "unit": "双桥经开区平台",
+          "unit_type": "soe",
+          "penalty_income": 64.2,
+          "penalty_mom": 3.8,
+          "penalty_yoy": 7.2
+        }
+      ],
+      "rankGroups": {
+        "dept": [
+          {
+            "unit": "区市场监管局",
+            "score": 98,
+            "inspect_norm_rate": 98.6,
+            "case_pass_rate": 97.2,
+            "over_freq_objects": 2,
+            "no_scan_checks": 6,
+            "highRisk": false,
+            "rank": 1
+          },
+          {
+            "unit": "区交通运输委",
+            "score": 97.1,
+            "inspect_norm_rate": 97.8,
+            "case_pass_rate": 96.1,
+            "over_freq_objects": 1,
+            "no_scan_checks": 5,
+            "highRisk": false,
+            "rank": 2
+          },
+          {
+            "unit": "区生态环境局",
+            "score": 97,
+            "inspect_norm_rate": 97.2,
+            "case_pass_rate": 96.8,
+            "over_freq_objects": 0,
+            "no_scan_checks": 3,
+            "highRisk": false,
+            "rank": 3
+          },
+          {
+            "unit": "区卫生健康委",
+            "score": 96.1,
+            "inspect_norm_rate": 96.4,
+            "case_pass_rate": 95.6,
+            "over_freq_objects": 1,
+            "no_scan_checks": 4,
+            "highRisk": false,
+            "rank": 4
+          },
+          {
+            "unit": "区应急局",
+            "score": 95.4,
+            "inspect_norm_rate": 95.8,
+            "case_pass_rate": 94.9,
+            "over_freq_objects": 2,
+            "no_scan_checks": 5,
+            "highRisk": false,
+            "rank": 5
+          },
+          {
+            "unit": "区城市管理局",
+            "score": 94.8,
+            "inspect_norm_rate": 95.2,
+            "case_pass_rate": 94.3,
+            "over_freq_objects": 4,
+            "no_scan_checks": 14,
+            "highRisk": true,
+            "rank": 6
+          },
+          {
+            "unit": "区农业农村委",
+            "score": 94.3,
+            "inspect_norm_rate": 94.6,
+            "case_pass_rate": 93.8,
+            "over_freq_objects": 1,
+            "no_scan_checks": 6,
+            "highRisk": false,
+            "rank": 7
+          }
+        ],
+        "town": [
+          {
+            "unit": "龙岗街道",
+            "score": 95.6,
+            "inspect_norm_rate": 95.8,
+            "case_pass_rate": 95.2,
+            "over_freq_objects": 1,
+            "no_scan_checks": 4,
+            "highRisk": false,
+            "rank": 1
+          },
+          {
+            "unit": "棠香街道",
+            "score": 94.8,
+            "inspect_norm_rate": 95.1,
+            "case_pass_rate": 94.4,
+            "over_freq_objects": 1,
+            "no_scan_checks": 5,
+            "highRisk": false,
+            "rank": 2
+          },
+          {
+            "unit": "宝顶镇",
+            "score": 93.9,
+            "inspect_norm_rate": 94.2,
+            "case_pass_rate": 93.5,
+            "over_freq_objects": 1,
+            "no_scan_checks": 3,
+            "highRisk": false,
+            "rank": 3
+          },
+          {
+            "unit": "龙水镇",
+            "score": 93.2,
+            "inspect_norm_rate": 93.6,
+            "case_pass_rate": 92.6,
+            "over_freq_objects": 3,
+            "no_scan_checks": 8,
+            "highRisk": true,
+            "rank": 4
+          }
+        ],
+        "soe": [
+          {
+            "unit": "双桥经开区平台",
+            "score": 96.4,
+            "inspect_norm_rate": 96.2,
+            "case_pass_rate": 96.6,
+            "over_freq_objects": 0,
+            "no_scan_checks": 1,
+            "highRisk": false,
+            "rank": 1
+          }
+        ]
+      }
+    }
+  }
+}

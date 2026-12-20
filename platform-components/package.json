@@ -1,0 +1,29 @@
+{
+  "name": "legal-cockpit-platform-components",
+  "version": "1.0.0",
+  "private": true,
+  "description": "大足区法治政府运行智管驾驶舱 · 驾驶舱可视化自定义组件包（Vue3 + TS + webpack AMD）",
+  "scripts": {
+    "build": "node scripts/build-all.js",
+    "build:one": "node scripts/build-one.js",
+    "gen:data": "node scripts/generate-mock-data.js",
+    "gen:css": "node scripts/build-css.js",
+    "preview": "node scripts/preview-server.js"
+  },
+  "dependencies": {
+    "echarts": "5.5.0",
+    "vue": "3.2.27"
+  },
+  "devDependencies": {
+    "@vue/compiler-sfc": "3.2.27",
+    "css-loader": "6.11.0",
+    "mini-css-extract-plugin": "2.9.0",
+    "requirejs": "2.3.6",
+    "ts-loader": "9.5.1",
+    "typescript": "4.9.5",
+    "vue-loader": "17.4.2",
+    "webpack": "5.91.0",
+    "webpack-cli": "5.1.4",
+    "webpack-merge": "5.10.0"
+  }
+}

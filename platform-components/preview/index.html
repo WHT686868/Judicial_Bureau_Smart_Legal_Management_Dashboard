@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大足区法治政府运行智管可视化驾驶舱 · 自定义组件平台预览</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b3b6f'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%2355dcff' font-family='sans-serif'%3E%E6%B3%95%3C/text%3E%3C/svg%3E">
+  <!-- 预览页模拟基座：主样式复用演示工程，页面布局与基座驾驶舱一致 -->
+  <link rel="stylesheet" href="../web/css/main.css">
+  <!-- 各自定义组件产物样式（AMD 打包时由 MiniCssExtractPlugin 输出） -->
+  <link rel="stylesheet" href="../dist/LegalKpiBoard@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalGovernancePanel@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalEnforcementPanel@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalDisputePanel@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalAssessmentPanel@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalEventList@1.0.0.css">
+  <link rel="stylesheet" href="../dist/LegalMapPanel@1.0.0.css">
+  <!-- 预览页「数据配置」抽屉样式 -->
+  <link rel="stylesheet" href="./data-config.css">
+</head>
+<body>
+  <div class="cockpit">
+    <header class="topbar">
+      <div class="topbar-side left">
+        <div class="brand-badge" aria-hidden="true">法</div>
+        <div class="brand-org">
+          <b>大足区司法局</b>
+          <span>法治政府 · 数字智管</span>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <span class="title-wing left" aria-hidden="true"></span>
+        <div class="title-block">
+          <h1>大足区法治政府运行智管可视化驾驶舱</h1>
+          <p>自定义组件平台预览 · RequireJS(AMD) 加载 7 个组件包 · 注入 globalParams 与 bus</p>
+        </div>
+        <span class="title-wing right" aria-hidden="true"></span>
+      </div>
+
+      <div class="topbar-side right">
+        <button class="dc-toggle-btn" id="openDataConfigBtn" type="button" title="在前端页面直接配置各面板的数据来源与面板数据">
+          <span class="dc-gear" aria-hidden="true">⚙</span>数据配置
+        </button>
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="live-label" id="previewStatus">组件加载中 0/7</span>
+      </div>
+    </header>
+
+    <div class="kpi-band preview-slot" id="slot-kpi" aria-label="全区法治核心KPI指标"></div>
+
+    <main class="main-grid">
+      <div class="panel-governance preview-slot" id="slot-governance" aria-label="依法行政决策制度管理"></div>
+      <div class="panel-map preview-slot" id="slot-map" aria-label="全区法治运行态势"></div>
+      <div class="panel-dispute preview-slot" id="slot-dispute" aria-label="矛盾纠纷多元化解"></div>
+      <div class="panel-enforcement preview-slot" id="slot-enforcement" aria-label="行政执法办案监督"></div>
+      <div class="panel-events preview-slot" id="slot-events" aria-label="事件列表"></div>
+      <div class="panel-assessment preview-slot" id="slot-assessment" aria-label="法治效能考评晾晒"></div>
+    </main>
+
+    <footer class="page-footer">
+      <span>组件包：LegalKpiBoard / LegalGovernancePanel / LegalEnforcementPanel / LegalDisputePanel / LegalAssessmentPanel / LegalEventList / LegalMapPanel @1.0.0</span>
+      <span>加载方式：requirejs AMD · 组件内置 data.json 演示数据</span>
+    </footer>
+  </div>
+
+  <!-- 数据配置抽屉：直接在前端页面配置各面板的数据来源与面板数据 -->
+  <div class="dc-mask" id="dcMask" aria-hidden="true"></div>
+  <aside class="dc-drawer" id="dcDrawer" aria-label="面板数据配置" aria-hidden="true">
+    <header class="dc-header">
+      <div class="dc-header-title">
+        <b>面板数据配置</b>
+        <span>配置数据接口 / Token 鉴权，或直接编辑面板 JSON 数据；配置保存在浏览器本地，刷新后仍生效</span>
+      </div>
+      <button class="dc-close-btn" id="dcCloseBtn" type="button" title="关闭" aria-label="关闭">×</button>
+    </header>
+    <div class="dc-tabs" id="dcTabs"></div>
+    <div class="dc-body">
+      <div class="dc-section-title">数据来源 <span class="dc-section-sub">留空使用组件内置演示数据</span></div>
+      <div class="dc-row">
+        <label for="dcApiBase">数据接口地址</label>
+        <input id="dcApiBase" type="text" placeholder="如 http://127.0.0.1:3000 或 BFF 地址，留空使用内置演示数据" />
+      </div>
+      <div class="dc-row">
+        <label for="dcToken">鉴权 Token</label>
+        <input id="dcToken" type="password" autocomplete="off" placeholder="留空则从平台 globalParams 按参数名读取" />
+      </div>
+      <div class="dc-row">
+        <label for="dcTokenParamKey">Token 参数名</label>
+        <input id="dcTokenParamKey" type="text" placeholder="默认 token（globalParams 键名）" />
+      </div>
+      <div class="dc-row">
+        <label for="dcAuthHeader">鉴权请求头</label>
+        <input id="dcAuthHeader" type="text" placeholder="默认 Authorization" />
+      </div>
+      <div class="dc-row">
+        <label for="dcAuthPrefix">鉴权前缀</label>
+        <input id="dcAuthPrefix" type="text" placeholder="默认 Bearer，留空表示直接携带 Token" />
+      </div>
+      <div class="dc-row">
+        <label for="dcTimeout">请求超时(ms)</label>
+        <input id="dcTimeout" type="number" min="1000" step="1000" placeholder="默认 12000" />
+      </div>
+      <div class="dc-row dc-row-top">
+        <label for="dcApiPaths">子模块接口</label>
+        <textarea id="dcApiPaths" rows="3" spellcheck="false" placeholder='可选 JSON，如 {"overview":"/api/overview","governance":"/api/governance?module={module}"}'></textarea>
+      </div>
+      <div class="dc-hint">
+        <b>鉴权规则：</b>填写 Token 时按「请求头: 前缀 Token」携带（如 Authorization: Bearer xxx）；未填写时从平台全局参数按「Token 参数名」读取。<br />
+        <b>接口键：</b>overview、governance、dispute、enforcement、assessment.ranking、assessment.unit、assessment.units、assessment.publicity、assessment.risk、assessment.rectification。
+      </div>
+
+      <div class="dc-section-title">面板数据（JSON）</div>
+      <div class="dc-data-wrap">
+        <div class="dc-data-toolbar" style="margin-left: 0">
+          <button class="dc-mini-btn" id="dcLoadDefaultBtn" type="button">载入默认数据</button>
+          <button class="dc-mini-btn" id="dcFormatBtn" type="button">格式化 JSON</button>
+        </div>
+        <textarea id="dcDataJson" class="dc-data-input" rows="12" spellcheck="false" placeholder="点击上方组件标签后自动载入当前面板数据，修改后点击「应用配置」"></textarea>
+        <div class="dc-data-status" id="dcDataStatus"></div>
+      </div>
+    </div>
+    <footer class="dc-footer">
+      <div class="dc-actions">
+        <button class="dc-btn primary" id="dcApplyBtn" type="button">应用配置</button>
+        <button class="dc-btn danger" id="dcResetBtn" type="button">恢复默认</button>
+        <button class="dc-btn" id="dcExportBtn" type="button">导出配置</button>
+        <button class="dc-btn" id="dcImportBtn" type="button">导入配置</button>
+        <input id="dcImportFile" type="file" accept=".json,application/json" hidden />
+      </div>
+      <div class="dc-message" id="dcMessage"></div>
+    </footer>
+  </aside>
+
+  <style>
+    .preview-slot { position: relative; min-width: 0; min-height: 0; }
+  </style>
+
+  <!-- 基座运行库：Vue3、ECharts、RequireJS（与平台基座注入 vue / echarts AMD 模块方式一致） -->
+  <script src="../node_modules/vue/dist/vue.global.prod.js"></script>
+  <script src="../web/vendor/echarts.min.js"></script>
+  <script src="../node_modules/requirejs/require.js"></script>
+  <!-- 前端数据配置抽屉逻辑（依赖 previewState 与组件列表，由下方脚本初始化） -->
+  <script src="./data-config.js"></script>
+  <script>
+    // 将基座提供的全局库包装为 AMD 模块，对应 webpack externals: { vue: 'vue', echarts: 'echarts' }
+    define('vue', [], function () { return window.Vue; });
+    define('echarts', [], function () { return window.echarts; });
+
+    var PREVIEW_COMPONENTS = [
+      { code: 'LegalKpiBoard', slot: 'slot-kpi' },
+      { code: 'LegalGovernancePanel', slot: 'slot-governance' },
+      { code: 'LegalEnforcementPanel', slot: 'slot-enforcement' },
+      { code: 'LegalDisputePanel', slot: 'slot-dispute' },
+      { code: 'LegalAssessmentPanel', slot: 'slot-assessment' },
+      { code: 'LegalEventList', slot: 'slot-events' },
+      { code: 'LegalMapPanel', slot: 'slot-map' }
+    ];
+
+    require.config({
+      baseUrl: '../dist',
+      paths: {
+        'LegalKpiBoard@1.0.0': 'LegalKpiBoard@1.0.0',
+        'LegalGovernancePanel@1.0.0': 'LegalGovernancePanel@1.0.0',
+        'LegalEnforcementPanel@1.0.0': 'LegalEnforcementPanel@1.0.0',
+        'LegalDisputePanel@1.0.0': 'LegalDisputePanel@1.0.0',
+        'LegalAssessmentPanel@1.0.0': 'LegalAssessmentPanel@1.0.0',
+        'LegalEventList@1.0.0': 'LegalEventList@1.0.0',
+        'LegalMapPanel@1.0.0': 'LegalMapPanel@1.0.0'
+      }
+    });
+
+    // 模拟基座注入能力：全局参数 globalParams + 自定义事件总线 bus + 组件状态库 store
+    function createPlatformInjection() {
+      var params = {};
+      var paramWatchers = {};
+      var listeners = {};
+      var pending = {};
+
+      var globalParams = {
+        params: params,
+        setParam: function (key, value) {
+          params[key] = value;
+          (paramWatchers[key] || []).forEach(function (cb) {
+            try { cb(value); } catch (e) { console.error(e); }
+          });
+        },
+        getParam: function (key) { return params[key]; },
+        removeParam: function (key) {
+          if (Object.prototype.hasOwnProperty.call(params, key)) {
+            delete params[key];
+            (paramWatchers[key] || []).forEach(function (cb) {
+              try { cb(undefined); } catch (e) { console.error(e); }
+            });
+          }
+        },
+        watch: function (key, cb, options) {
+          (paramWatchers[key] = paramWatchers[key] || []).push(cb);
+          if (options && options.immediate) cb(params[key]);
+          return function () {
+            paramWatchers[key] = (paramWatchers[key] || []).filter(function (item) { return item !== cb; });
+          };
+        }
+      };
+
+      var bus = {
+        on: function (eventName, cb) {
+          (listeners[eventName] = listeners[eventName] || []).push(cb);
+          if (Object.prototype.hasOwnProperty.call(pending, eventName)) {
+            var cached = pending[eventName];
+            delete pending[eventName];
+            try { cb(cached); } catch (e) { console.error(e); }
+          }
+          return function () { bus.off(eventName, cb); };
+        },
+        off: function (eventName, cb) {
+          if (!cb) { delete listeners[eventName]; return; }
+          listeners[eventName] = (listeners[eventName] || []).filter(function (item) { return item !== cb; });
+        },
+        emit: function (eventName, data) {
+          var list = listeners[eventName];
+          if (list && list.length) {
+            list.slice().forEach(function (cb) {
+              try { cb(data); } catch (e) { console.error(e); }
+            });
+          } else {
+            pending[eventName] = data;
+          }
+        }
+      };
+
+      return { globalParams: globalParams, bus: bus, store: { get: function () {}, set: function () {} } };
+    }
+
+    var platform = createPlatformInjection();
+    var previewState = {
+      loaded: [],
+      events: [],
+      errors: [],
+      components: {},
+      platform: platform
+    };
+    window.__PREVIEW_STATE__ = previewState;
+
+    // 初始化前端数据配置抽屉：读取本地保存的面板配置
+    if (window.LegalDataConfig) {
+      window.LegalDataConfig.init({
+        components: PREVIEW_COMPONENTS,
+        getState: function () { return previewState; }
+      });
+    }
+
+    function markLoaded(code) {
+      if (previewState.loaded.indexOf(code) === -1) previewState.loaded.push(code);
+      var statusEl = document.getElementById('previewStatus');
+      if (statusEl) {
+        statusEl.textContent = previewState.loaded.length === PREVIEW_COMPONENTS.length
+          ? '组件加载完成 ' + previewState.loaded.length + '/' + PREVIEW_COMPONENTS.length
+          : '组件加载中 ' + previewState.loaded.length + '/' + PREVIEW_COMPONENTS.length;
+      }
+    }
+
+    function mountComponent(entry, slotId) {
+      var el = document.getElementById(slotId);
+      if (!el) return;
+      var code = entry.name;
+      var configClass = entry.config && entry.config.default;
+      // 与平台一致：组件实例为 config.ts 导出的 Config 类实例（平台状态库中为响应式对象）
+      var instance = Vue.reactive(new configClass());
+      // 应用浏览器本地保存的面板数据配置（接口地址 / Token / 面板数据覆盖）
+      if (window.LegalDataConfig) window.LegalDataConfig.applySavedConfig(code, instance);
+      previewState.components[code] = { exported: entry, instance: instance, slot: slotId };
+
+      var eventProps = {
+        onFinishedFn: function () { markLoaded(code); }
+      };
+      // 根据 config.ts 中 event 声明自动挂载事件监听，便于预览页观察自定义事件
+      (instance.event || []).forEach(function (evt) {
+        if (evt.fnName === 'finishedFn') return;
+        eventProps['on' + evt.fnName.charAt(0).toUpperCase() + evt.fnName.slice(1)] = function (payload) {
+          previewState.events.push({ component: code, event: evt.fnName, payload: payload });
+          console.log('[preview event]', code, evt.fnName, payload);
+        };
+      });
+
+      var app = Vue.createApp({
+        render: function () {
+          return Vue.h(entry.component, Object.assign({
+            chartConfig: instance,
+            themeColor: { color: ['#4fe1ff', '#3f8dff', '#2fe0a8', '#ffc857'] },
+            globalParams: platform.globalParams,
+            bus: platform.bus
+          }, eventProps));
+        }
+      });
+      app.config.errorHandler = function (err) {
+        previewState.errors.push(String(err && err.stack ? err.stack : err));
+        console.error('[preview] 组件渲染异常', code, err);
+      };
+      app.mount(el);
+    }
+
+    var moduleIds = PREVIEW_COMPONENTS.map(function (item) { return item.code + '@1.0.0'; });
+
+    function loadAndMount() {
+      require(moduleIds, function () {
+        var args = arguments;
+        PREVIEW_COMPONENTS.forEach(function (item, index) {
+          var exported = args[index] && args[index][item.code];
+          if (!exported) {
+            previewState.errors.push('模块未导出组件：' + item.code);
+            console.error('[preview] 模块未导出组件：', item.code, args[index]);
+            return;
+          }
+          try {
+            mountComponent(exported, item.slot);
+          } catch (error) {
+            previewState.errors.push(String(error && error.stack ? error.stack : error));
+            console.error('[preview] 挂载失败：', item.code, error);
+          }
+        });
+      }, function (error) {
+        previewState.errors.push('AMD 模块加载失败：' + (error && error.message ? error.message : error));
+        console.error('[preview] AMD 模块加载失败', error);
+      });
+    }
+
+    // 页面解析完成后再由 RequireJS 加载 AMD 组件（与基座在画布初始化完成后加载组件一致）
+    if (document.readyState === 'complete') {
+      window.setTimeout(loadAndMount, 0);
+    } else {
+      window.addEventListener('load', function () {
+        window.setTimeout(loadAndMount, 0);
+      });
+    }
+  </script>
+</body>
+</html>

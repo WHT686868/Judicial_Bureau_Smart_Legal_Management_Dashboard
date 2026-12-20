@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大足区法治政府运行智管可视化驾驶舱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b3b6f'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%2355dcff' font-family='sans-serif'%3E%E6%B3%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <div class="cockpit">
+    <header class="topbar">
+      <div class="topbar-side left">
+        <div class="brand-badge" aria-hidden="true">法</div>
+        <div class="brand-org">
+          <b>大足区司法局</b>
+          <span>法治政府 · 数字智管</span>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <span class="title-wing left" aria-hidden="true"></span>
+        <div class="title-block">
+          <h1>大足区法治政府运行智管可视化驾驶舱</h1>
+          <p>全维度数据归集 · 全场景智能研判 · 全周期闭环整改 · 全链条数字考评</p>
+        </div>
+        <span class="title-wing right" aria-hidden="true"></span>
+      </div>
+
+      <div class="topbar-side right">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="live-label">数据实时运行中</span>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <div class="clock" id="clock" aria-live="off">--</div>
+      </div>
+    </header>
+
+    <div class="error-banner" id="errorBanner" hidden>
+      数据加载失败，请确认后端服务已启动（默认 http://127.0.0.1:3000）。
+    </div>
+
+    <section class="panel kpi-band" id="kpiBand" aria-label="全区法治核心KPI指标"></section>
+
+    <main class="main-grid">
+      <section class="panel panel-governance" id="panelGovernance" aria-label="依法行政决策制度管理"></section>
+      <section class="panel panel-map" id="panelMap" aria-label="全区法治运行态势"></section>
+      <section class="panel panel-dispute" id="panelDispute" aria-label="矛盾纠纷多元化解"></section>
+      <section class="panel panel-enforcement" id="panelEnforcement" aria-label="行政执法办案监督"></section>
+      <section class="panel panel-events" id="panelEvents" aria-label="事件列表"></section>
+      <section class="panel panel-assessment" id="panelAssessment" aria-label="法治效能考评晾晒"></section>
+    </main>
+
+    <footer class="page-footer">
+      <span>数据来源：法治政府运行智管演示数据（虚构数据，不含真实个人信息）</span>
+      <span>联动机制：全局参数 globalParams · 自定义事件 bus · 组件状态库</span>
+    </footer>
+  </div>
+
+  <div class="modal-root" id="modalRoot"></div>
+  <div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+  <script src="./vendor/echarts.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

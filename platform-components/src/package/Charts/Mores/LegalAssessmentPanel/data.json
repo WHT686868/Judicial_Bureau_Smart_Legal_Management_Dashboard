@@ -1,0 +1,5973 @@
+{
+  "overview": {
+    "assessment": {
+      "counts": {
+        "dept": 12,
+        "town": 27,
+        "platform": 6
+      },
+      "defaultRanking": {
+        "dept": {
+          "top": [
+            {
+              "id": 1,
+              "name": "区市场监管局",
+              "unitType": "dept",
+              "score": 96.8,
+              "change": 0.8,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "个别检查未扫码入企",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 1
+            },
+            {
+              "id": 2,
+              "name": "区交通运输委",
+              "unitType": "dept",
+              "score": 94.6,
+              "change": 0.5,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "合同履约风险响应偏慢",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 2
+            },
+            {
+              "id": 3,
+              "name": "区生态环境局",
+              "unitType": "dept",
+              "score": 93.1,
+              "change": 0.3,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "案卷归档不够及时",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 3
+            },
+            {
+              "id": 4,
+              "name": "区城市管理局",
+              "unitType": "dept",
+              "score": 92.3,
+              "change": -0.6,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "罚没收入异常增长",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 4
+            },
+            {
+              "id": 5,
+              "name": "区卫生健康委",
+              "unitType": "dept",
+              "score": 91.2,
+              "change": 0.4,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "合同履约跟踪不到位",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 5
+            }
+          ],
+          "bottom": [
+            {
+              "id": 10,
+              "name": "区人力社保局",
+              "unitType": "dept",
+              "score": 86.8,
+              "change": 0.6,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "行政应诉录入不及时",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 10
+            },
+            {
+              "id": 11,
+              "name": "区民政局",
+              "unitType": "dept",
+              "score": 85.2,
+              "change": 0.2,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "政府合同备案不及时",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 11
+            },
+            {
+              "id": 12,
+              "name": "区教委",
+              "unitType": "dept",
+              "score": 84.1,
+              "change": -0.3,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "校园餐合同考核待完善",
+              "hotspot": null,
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 12
+            }
+          ],
+          "total": 12
+        },
+        "town": {
+          "top": [
+            {
+              "id": 13,
+              "name": "龙岗街道",
+              "unitType": "town",
+              "score": 95.2,
+              "change": 1.1,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "个别社区检查记录不规范",
+              "hotspot": "棠香片区",
+              "lon": 105.7,
+              "lat": 29.71,
+              "labelShow": true,
+              "rank": 1
+            },
+            {
+              "id": 14,
+              "name": "棠香街道",
+              "unitType": "town",
+              "score": 93.8,
+              "change": 0.7,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "物业纠纷化解周期偏长",
+              "hotspot": "老城片区",
+              "lon": 105.73,
+              "lat": 29.7,
+              "labelShow": true,
+              "rank": 2
+            },
+            {
+              "id": 15,
+              "name": "龙水镇",
+              "unitType": "town",
+              "score": 92.4,
+              "change": 0.4,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "案卷质量存在瑕疵",
+              "hotspot": "龙水工业园区",
+              "lon": 105.725,
+              "lat": 29.53,
+              "labelShow": true,
+              "rank": 3
+            },
+            {
+              "id": 16,
+              "name": "宝顶镇",
+              "unitType": "town",
+              "score": 90.6,
+              "change": 0.5,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "存在计划外检查",
+              "hotspot": "宝顶景区片区",
+              "lon": 105.785,
+              "lat": 29.765,
+              "labelShow": false,
+              "rank": 4
+            },
+            {
+              "id": 17,
+              "name": "双路街道",
+              "unitType": "town",
+              "score": 90.2,
+              "change": 0.3,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "合同备案不够及时",
+              "hotspot": "双桥片区",
+              "lon": 105.805,
+              "lat": 29.53,
+              "labelShow": false,
+              "rank": 5
+            }
+          ],
+          "bottom": [
+            {
+              "id": 37,
+              "name": "季家镇",
+              "unitType": "town",
+              "score": 79.2,
+              "change": -0.3,
+              "light": "red",
+              "lightLabel": "不合格",
+              "highRiskIssue": "合同应审未审",
+              "hotspot": "季家片区",
+              "lon": 105.51,
+              "lat": 29.7,
+              "labelShow": false,
+              "rank": 25
+            },
+            {
+              "id": 38,
+              "name": "龙石镇",
+              "unitType": "town",
+              "score": 78.6,
+              "change": -0.2,
+              "light": "red",
+              "lightLabel": "不合格",
+              "highRiskIssue": "行政检查频次异常",
+              "hotspot": "龙石片区",
+              "lon": 105.63,
+              "lat": 29.495,
+              "labelShow": false,
+              "rank": 26
+            },
+            {
+              "id": 39,
+              "name": "古龙镇",
+              "unitType": "town",
+              "score": 77.9,
+              "change": -0.5,
+              "light": "red",
+              "lightLabel": "不合格",
+              "highRiskIssue": "纠纷积压化解滞后",
+              "hotspot": "古龙片区",
+              "lon": 105.76,
+              "lat": 29.455,
+              "labelShow": false,
+              "rank": 27
+            }
+          ],
+          "total": 27
+        },
+        "platform": {
+          "top": [
+            {
+              "id": 40,
+              "name": "双桥经开区平台",
+              "unitType": "platform",
+              "score": 94.2,
+              "change": 0.6,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "个别项目合同履约预警",
+              "hotspot": "双桥经开区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 1
+            },
+            {
+              "id": 41,
+              "name": "大足高新区平台",
+              "unitType": "platform",
+              "score": 91.8,
+              "change": 0.4,
+              "light": "green",
+              "lightLabel": "优秀",
+              "highRiskIssue": "合同备案滞后",
+              "hotspot": "高新区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 2
+            },
+            {
+              "id": 42,
+              "name": "大足工业园区平台",
+              "unitType": "platform",
+              "score": 89.5,
+              "change": 0.2,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "检查计划统筹不足",
+              "hotspot": "工业园区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 3
+            },
+            {
+              "id": 43,
+              "name": "海棠新城平台",
+              "unitType": "platform",
+              "score": 85.6,
+              "change": 0.1,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "信息公开不及时",
+              "hotspot": "海棠新城",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 4
+            },
+            {
+              "id": 44,
+              "name": "龙水湖文旅平台",
+              "unitType": "platform",
+              "score": 81.4,
+              "change": -0.2,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "项目合同履约风险",
+              "hotspot": "龙水湖片区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 5
+            }
+          ],
+          "bottom": [
+            {
+              "id": 44,
+              "name": "龙水湖文旅平台",
+              "unitType": "platform",
+              "score": 81.4,
+              "change": -0.2,
+              "light": "yellow",
+              "lightLabel": "合格",
+              "highRiskIssue": "项目合同履约风险",
+              "hotspot": "龙水湖片区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 5
+            },
+            {
+              "id": 45,
+              "name": "城南片区开发平台",
+              "unitType": "platform",
+              "score": 76.8,
+              "change": -0.6,
+              "light": "red",
+              "lightLabel": "不合格",
+              "highRiskIssue": "应审未审、备案逾期",
+              "hotspot": "城南片区",
+              "lon": null,
+              "lat": null,
+              "labelShow": false,
+              "rank": 6
+            }
+          ],
+          "total": 6
+        }
+      },
+      "rectification": {
+        "total": 13,
+        "done": 2,
+        "avgProgress": 54
+      }
+    }
+  },
+  "assessment": {
+    "rankings": {
+      "dept:month": {
+        "unitType": "dept",
+        "period": "month",
+        "periodLabel": "2026-12",
+        "total": 12,
+        "list": [
+          {
+            "id": 1,
+            "name": "区市场监管局",
+            "unitType": "dept",
+            "score": 95.8,
+            "change": 0.6,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别检查未扫码入企",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 2,
+            "name": "区交通运输委",
+            "unitType": "dept",
+            "score": 94.1,
+            "change": 0.5,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约风险响应偏慢",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 3,
+            "name": "区生态环境局",
+            "unitType": "dept",
+            "score": 93.1,
+            "change": 0.5,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷归档不够及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 4,
+            "name": "区城市管理局",
+            "unitType": "dept",
+            "score": 92.8,
+            "change": -0.8,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "罚没收入异常增长",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 5,
+            "name": "区卫生健康委",
+            "unitType": "dept",
+            "score": 92.2,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约跟踪不到位",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 6,
+            "name": "区规划自然资源局",
+            "unitType": "dept",
+            "score": 89.5,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大决策程序材料待补充",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "区应急局",
+            "unitType": "dept",
+            "score": 89.1,
+            "change": -1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "同一对象检查超频次",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 8,
+            "name": "区农业农村委",
+            "unitType": "dept",
+            "score": 88.4,
+            "change": -0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政处罚案件超期未办结",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 9,
+            "name": "区住房城乡建委",
+            "unitType": "dept",
+            "score": 88.4,
+            "change": 0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大合同履约风险",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 10,
+            "name": "区人力社保局",
+            "unitType": "dept",
+            "score": 87.8,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政应诉录入不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 11,
+            "name": "区民政局",
+            "unitType": "dept",
+            "score": 84.2,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "政府合同备案不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 12,
+            "name": "区教委",
+            "unitType": "dept",
+            "score": 83.6,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "校园餐合同考核待完善",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 12
+          }
+        ]
+      },
+      "dept:quarter": {
+        "unitType": "dept",
+        "period": "quarter",
+        "periodLabel": "2026年第四季度",
+        "total": 12,
+        "list": [
+          {
+            "id": 1,
+            "name": "区市场监管局",
+            "unitType": "dept",
+            "score": 96.8,
+            "change": 0.8,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别检查未扫码入企",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 2,
+            "name": "区交通运输委",
+            "unitType": "dept",
+            "score": 94.6,
+            "change": 0.5,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约风险响应偏慢",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 3,
+            "name": "区生态环境局",
+            "unitType": "dept",
+            "score": 93.1,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷归档不够及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 4,
+            "name": "区城市管理局",
+            "unitType": "dept",
+            "score": 92.3,
+            "change": -0.6,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "罚没收入异常增长",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 5,
+            "name": "区卫生健康委",
+            "unitType": "dept",
+            "score": 91.2,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约跟踪不到位",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 6,
+            "name": "区规划自然资源局",
+            "unitType": "dept",
+            "score": 90.5,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "重大决策程序材料待补充",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "区应急局",
+            "unitType": "dept",
+            "score": 89.6,
+            "change": -0.8,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "同一对象检查超频次",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 8,
+            "name": "区农业农村委",
+            "unitType": "dept",
+            "score": 88.4,
+            "change": -0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政处罚案件超期未办结",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 9,
+            "name": "区住房城乡建委",
+            "unitType": "dept",
+            "score": 87.9,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大合同履约风险",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 10,
+            "name": "区人力社保局",
+            "unitType": "dept",
+            "score": 86.8,
+            "change": 0.6,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政应诉录入不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 11,
+            "name": "区民政局",
+            "unitType": "dept",
+            "score": 85.2,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "政府合同备案不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 12,
+            "name": "区教委",
+            "unitType": "dept",
+            "score": 84.1,
+            "change": -0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "校园餐合同考核待完善",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 12
+          }
+        ]
+      },
+      "dept:year": {
+        "unitType": "dept",
+        "period": "year",
+        "periodLabel": "2026年度",
+        "total": 12,
+        "list": [
+          {
+            "id": 1,
+            "name": "区市场监管局",
+            "unitType": "dept",
+            "score": 96.5,
+            "change": 0.5,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别检查未扫码入企",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 2,
+            "name": "区交通运输委",
+            "unitType": "dept",
+            "score": 94.6,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约风险响应偏慢",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 3,
+            "name": "区生态环境局",
+            "unitType": "dept",
+            "score": 93.4,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷归档不够及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 4,
+            "name": "区城市管理局",
+            "unitType": "dept",
+            "score": 92,
+            "change": -0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "罚没收入异常增长",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 5,
+            "name": "区卫生健康委",
+            "unitType": "dept",
+            "score": 91.2,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同履约跟踪不到位",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 6,
+            "name": "区规划自然资源局",
+            "unitType": "dept",
+            "score": 90.8,
+            "change": 0.1,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "重大决策程序材料待补充",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 7,
+            "name": "区应急局",
+            "unitType": "dept",
+            "score": 89.3,
+            "change": -0.5,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "同一对象检查超频次",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 8,
+            "name": "区农业农村委",
+            "unitType": "dept",
+            "score": 88.4,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政处罚案件超期未办结",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 9,
+            "name": "区住房城乡建委",
+            "unitType": "dept",
+            "score": 88.2,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大合同履约风险",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 10,
+            "name": "区人力社保局",
+            "unitType": "dept",
+            "score": 86.5,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政应诉录入不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 11,
+            "name": "区民政局",
+            "unitType": "dept",
+            "score": 85.2,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "政府合同备案不及时",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 12,
+            "name": "区教委",
+            "unitType": "dept",
+            "score": 84.4,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "校园餐合同考核待完善",
+            "hotspot": null,
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 12
+          }
+        ]
+      },
+      "town:month": {
+        "unitType": "town",
+        "period": "month",
+        "periodLabel": "2026-12",
+        "total": 27,
+        "list": [
+          {
+            "id": 13,
+            "name": "龙岗街道",
+            "unitType": "town",
+            "score": 94.2,
+            "change": 0.9,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别社区检查记录不规范",
+            "hotspot": "棠香片区",
+            "lon": 105.7,
+            "lat": 29.71,
+            "labelShow": true,
+            "rank": 1
+          },
+          {
+            "id": 14,
+            "name": "棠香街道",
+            "unitType": "town",
+            "score": 93.3,
+            "change": 0.7,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "物业纠纷化解周期偏长",
+            "hotspot": "老城片区",
+            "lon": 105.73,
+            "lat": 29.7,
+            "labelShow": true,
+            "rank": 2
+          },
+          {
+            "id": 15,
+            "name": "龙水镇",
+            "unitType": "town",
+            "score": 92.4,
+            "change": 0.6,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷质量存在瑕疵",
+            "hotspot": "龙水工业园区",
+            "lon": 105.725,
+            "lat": 29.53,
+            "labelShow": true,
+            "rank": 3
+          },
+          {
+            "id": 17,
+            "name": "双路街道",
+            "unitType": "town",
+            "score": 91.2,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案不够及时",
+            "hotspot": "双桥片区",
+            "lon": 105.805,
+            "lat": 29.53,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 16,
+            "name": "宝顶镇",
+            "unitType": "town",
+            "score": 91.1,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "存在计划外检查",
+            "hotspot": "宝顶景区片区",
+            "lon": 105.785,
+            "lat": 29.765,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 20,
+            "name": "中敖镇",
+            "unitType": "town",
+            "score": 88.7,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件报备不及时",
+            "hotspot": "中敖片区",
+            "lon": 105.655,
+            "lat": 29.8,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 19,
+            "name": "龙滩子街道",
+            "unitType": "town",
+            "score": 88.4,
+            "change": -0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查台账不完整",
+            "hotspot": "双桥片区",
+            "lon": 105.79,
+            "lat": 29.545,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 18,
+            "name": "智凤街道",
+            "unitType": "town",
+            "score": 88.1,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单办理偏慢",
+            "hotspot": "智凤片区",
+            "lon": 105.745,
+            "lat": 29.665,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 21,
+            "name": "三驱镇",
+            "unitType": "town",
+            "score": 88,
+            "change": 0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查规范率偏低",
+            "hotspot": "三驱片区",
+            "lon": 105.585,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 22,
+            "name": "通桥街道",
+            "unitType": "town",
+            "score": 87.7,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同履约跟踪不足",
+            "hotspot": "双桥片区",
+            "lon": 105.775,
+            "lat": 29.5,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 25,
+            "name": "万古镇",
+            "unitType": "town",
+            "score": 85.4,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "执法案卷要素不全",
+            "hotspot": "万古片区",
+            "lon": 105.93,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 23,
+            "name": "邮亭镇",
+            "unitType": "town",
+            "score": 85.3,
+            "change": -0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "邮亭片区",
+            "lon": 105.77,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 12
+          },
+          {
+            "id": 24,
+            "name": "玉龙镇",
+            "unitType": "town",
+            "score": 85.3,
+            "change": 0.5,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划执行率偏低",
+            "hotspot": "玉龙片区",
+            "lon": 105.675,
+            "lat": 29.565,
+            "labelShow": false,
+            "rank": 13
+          },
+          {
+            "id": 26,
+            "name": "石马镇",
+            "unitType": "town",
+            "score": 84.7,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷化解回访不及时",
+            "hotspot": "石马片区",
+            "lon": 105.62,
+            "lat": 29.535,
+            "labelShow": false,
+            "rank": 14
+          },
+          {
+            "id": 27,
+            "name": "回龙镇",
+            "unitType": "town",
+            "score": 84.6,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大决策程序材料缺失",
+            "hotspot": "回龙片区",
+            "lon": 105.765,
+            "lat": 29.61,
+            "labelShow": false,
+            "rank": 15
+          },
+          {
+            "id": 32,
+            "name": "高升镇",
+            "unitType": "town",
+            "score": 82.9,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查计划外检查",
+            "hotspot": "高升片区",
+            "lon": 105.505,
+            "lat": 29.645,
+            "labelShow": false,
+            "rank": 16
+          },
+          {
+            "id": 30,
+            "name": "宝兴镇",
+            "unitType": "town",
+            "score": 82.8,
+            "change": 0.5,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "调解员在线使用率低",
+            "hotspot": "宝兴片区",
+            "lon": 105.615,
+            "lat": 29.635,
+            "labelShow": false,
+            "rank": 17
+          },
+          {
+            "id": 31,
+            "name": "金山镇",
+            "unitType": "town",
+            "score": 82.6,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "罚没收入异常波动",
+            "hotspot": "金山片区",
+            "lon": 105.79,
+            "lat": 29.515,
+            "labelShow": false,
+            "rank": 18
+          },
+          {
+            "id": 29,
+            "name": "拾万镇",
+            "unitType": "town",
+            "score": 82.6,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同逾期备案",
+            "hotspot": "拾万片区",
+            "lon": 105.725,
+            "lat": 29.585,
+            "labelShow": false,
+            "rank": 19
+          },
+          {
+            "id": 28,
+            "name": "高坪镇",
+            "unitType": "town",
+            "score": 82.4,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查记录不规范",
+            "hotspot": "高坪片区",
+            "lon": 105.88,
+            "lat": 29.66,
+            "labelShow": false,
+            "rank": 20
+          },
+          {
+            "id": 33,
+            "name": "珠溪镇",
+            "unitType": "town",
+            "score": 80.6,
+            "change": 0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政执法培训未完成",
+            "hotspot": "珠溪片区",
+            "lon": 105.635,
+            "lat": 29.485,
+            "labelShow": false,
+            "rank": 21
+          },
+          {
+            "id": 35,
+            "name": "铁山镇",
+            "unitType": "town",
+            "score": 80.4,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件未及时清理",
+            "hotspot": "铁山片区",
+            "lon": 105.55,
+            "lat": 29.58,
+            "labelShow": false,
+            "rank": 22
+          },
+          {
+            "id": 36,
+            "name": "国梁镇",
+            "unitType": "town",
+            "score": 80.3,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政处罚案卷不合格",
+            "hotspot": "国梁片区",
+            "lon": 105.9,
+            "lat": 29.6,
+            "labelShow": false,
+            "rank": 23
+          },
+          {
+            "id": 34,
+            "name": "雍溪镇",
+            "unitType": "town",
+            "score": 80.3,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单超期",
+            "hotspot": "雍溪片区",
+            "lon": 105.695,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 24
+          },
+          {
+            "id": 37,
+            "name": "季家镇",
+            "unitType": "town",
+            "score": 80.2,
+            "change": -0.5,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同应审未审",
+            "hotspot": "季家片区",
+            "lon": 105.51,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 25
+          },
+          {
+            "id": 38,
+            "name": "龙石镇",
+            "unitType": "town",
+            "score": 77.6,
+            "change": -0.2,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "行政检查频次异常",
+            "hotspot": "龙石片区",
+            "lon": 105.63,
+            "lat": 29.495,
+            "labelShow": false,
+            "rank": 26
+          },
+          {
+            "id": 39,
+            "name": "古龙镇",
+            "unitType": "town",
+            "score": 77.4,
+            "change": -0.3,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "古龙片区",
+            "lon": 105.76,
+            "lat": 29.455,
+            "labelShow": false,
+            "rank": 27
+          }
+        ]
+      },
+      "town:quarter": {
+        "unitType": "town",
+        "period": "quarter",
+        "periodLabel": "2026年第四季度",
+        "total": 27,
+        "list": [
+          {
+            "id": 13,
+            "name": "龙岗街道",
+            "unitType": "town",
+            "score": 95.2,
+            "change": 1.1,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别社区检查记录不规范",
+            "hotspot": "棠香片区",
+            "lon": 105.7,
+            "lat": 29.71,
+            "labelShow": true,
+            "rank": 1
+          },
+          {
+            "id": 14,
+            "name": "棠香街道",
+            "unitType": "town",
+            "score": 93.8,
+            "change": 0.7,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "物业纠纷化解周期偏长",
+            "hotspot": "老城片区",
+            "lon": 105.73,
+            "lat": 29.7,
+            "labelShow": true,
+            "rank": 2
+          },
+          {
+            "id": 15,
+            "name": "龙水镇",
+            "unitType": "town",
+            "score": 92.4,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷质量存在瑕疵",
+            "hotspot": "龙水工业园区",
+            "lon": 105.725,
+            "lat": 29.53,
+            "labelShow": true,
+            "rank": 3
+          },
+          {
+            "id": 16,
+            "name": "宝顶镇",
+            "unitType": "town",
+            "score": 90.6,
+            "change": 0.5,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "存在计划外检查",
+            "hotspot": "宝顶景区片区",
+            "lon": 105.785,
+            "lat": 29.765,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 17,
+            "name": "双路街道",
+            "unitType": "town",
+            "score": 90.2,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案不够及时",
+            "hotspot": "双桥片区",
+            "lon": 105.805,
+            "lat": 29.53,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 18,
+            "name": "智凤街道",
+            "unitType": "town",
+            "score": 89.1,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单办理偏慢",
+            "hotspot": "智凤片区",
+            "lon": 105.745,
+            "lat": 29.665,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 19,
+            "name": "龙滩子街道",
+            "unitType": "town",
+            "score": 88.9,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查台账不完整",
+            "hotspot": "双桥片区",
+            "lon": 105.79,
+            "lat": 29.545,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 20,
+            "name": "中敖镇",
+            "unitType": "town",
+            "score": 88.7,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件报备不及时",
+            "hotspot": "中敖片区",
+            "lon": 105.655,
+            "lat": 29.8,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 21,
+            "name": "三驱镇",
+            "unitType": "town",
+            "score": 87.5,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查规范率偏低",
+            "hotspot": "三驱片区",
+            "lon": 105.585,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 22,
+            "name": "通桥街道",
+            "unitType": "town",
+            "score": 86.7,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同履约跟踪不足",
+            "hotspot": "双桥片区",
+            "lon": 105.775,
+            "lat": 29.5,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 23,
+            "name": "邮亭镇",
+            "unitType": "town",
+            "score": 86.3,
+            "change": -0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "邮亭片区",
+            "lon": 105.77,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 24,
+            "name": "玉龙镇",
+            "unitType": "town",
+            "score": 85.8,
+            "change": 0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划执行率偏低",
+            "hotspot": "玉龙片区",
+            "lon": 105.675,
+            "lat": 29.565,
+            "labelShow": false,
+            "rank": 12
+          },
+          {
+            "id": 25,
+            "name": "万古镇",
+            "unitType": "town",
+            "score": 85.4,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "执法案卷要素不全",
+            "hotspot": "万古片区",
+            "lon": 105.93,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 13
+          },
+          {
+            "id": 26,
+            "name": "石马镇",
+            "unitType": "town",
+            "score": 84.2,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷化解回访不及时",
+            "hotspot": "石马片区",
+            "lon": 105.62,
+            "lat": 29.535,
+            "labelShow": false,
+            "rank": 14
+          },
+          {
+            "id": 27,
+            "name": "回龙镇",
+            "unitType": "town",
+            "score": 83.6,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大决策程序材料缺失",
+            "hotspot": "回龙片区",
+            "lon": 105.765,
+            "lat": 29.61,
+            "labelShow": false,
+            "rank": 15
+          },
+          {
+            "id": 28,
+            "name": "高坪镇",
+            "unitType": "town",
+            "score": 83.4,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查记录不规范",
+            "hotspot": "高坪片区",
+            "lon": 105.88,
+            "lat": 29.66,
+            "labelShow": false,
+            "rank": 16
+          },
+          {
+            "id": 29,
+            "name": "拾万镇",
+            "unitType": "town",
+            "score": 83.1,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同逾期备案",
+            "hotspot": "拾万片区",
+            "lon": 105.725,
+            "lat": 29.585,
+            "labelShow": false,
+            "rank": 17
+          },
+          {
+            "id": 30,
+            "name": "宝兴镇",
+            "unitType": "town",
+            "score": 82.8,
+            "change": 0.3,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "调解员在线使用率低",
+            "hotspot": "宝兴片区",
+            "lon": 105.615,
+            "lat": 29.635,
+            "labelShow": false,
+            "rank": 18
+          },
+          {
+            "id": 31,
+            "name": "金山镇",
+            "unitType": "town",
+            "score": 82.1,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "罚没收入异常波动",
+            "hotspot": "金山片区",
+            "lon": 105.79,
+            "lat": 29.515,
+            "labelShow": false,
+            "rank": 19
+          },
+          {
+            "id": 32,
+            "name": "高升镇",
+            "unitType": "town",
+            "score": 81.9,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查计划外检查",
+            "hotspot": "高升片区",
+            "lon": 105.505,
+            "lat": 29.645,
+            "labelShow": false,
+            "rank": 20
+          },
+          {
+            "id": 33,
+            "name": "珠溪镇",
+            "unitType": "town",
+            "score": 81.6,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政执法培训未完成",
+            "hotspot": "珠溪片区",
+            "lon": 105.635,
+            "lat": 29.485,
+            "labelShow": false,
+            "rank": 21
+          },
+          {
+            "id": 34,
+            "name": "雍溪镇",
+            "unitType": "town",
+            "score": 80.8,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单超期",
+            "hotspot": "雍溪片区",
+            "lon": 105.695,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 22
+          },
+          {
+            "id": 35,
+            "name": "铁山镇",
+            "unitType": "town",
+            "score": 80.4,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件未及时清理",
+            "hotspot": "铁山片区",
+            "lon": 105.55,
+            "lat": 29.58,
+            "labelShow": false,
+            "rank": 23
+          },
+          {
+            "id": 36,
+            "name": "国梁镇",
+            "unitType": "town",
+            "score": 79.8,
+            "change": -0.4,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "行政处罚案卷不合格",
+            "hotspot": "国梁片区",
+            "lon": 105.9,
+            "lat": 29.6,
+            "labelShow": false,
+            "rank": 24
+          },
+          {
+            "id": 37,
+            "name": "季家镇",
+            "unitType": "town",
+            "score": 79.2,
+            "change": -0.3,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "合同应审未审",
+            "hotspot": "季家片区",
+            "lon": 105.51,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 25
+          },
+          {
+            "id": 38,
+            "name": "龙石镇",
+            "unitType": "town",
+            "score": 78.6,
+            "change": -0.2,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "行政检查频次异常",
+            "hotspot": "龙石片区",
+            "lon": 105.63,
+            "lat": 29.495,
+            "labelShow": false,
+            "rank": 26
+          },
+          {
+            "id": 39,
+            "name": "古龙镇",
+            "unitType": "town",
+            "score": 77.9,
+            "change": -0.5,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "古龙片区",
+            "lon": 105.76,
+            "lat": 29.455,
+            "labelShow": false,
+            "rank": 27
+          }
+        ]
+      },
+      "town:year": {
+        "unitType": "town",
+        "period": "year",
+        "periodLabel": "2026年度",
+        "total": 27,
+        "list": [
+          {
+            "id": 13,
+            "name": "龙岗街道",
+            "unitType": "town",
+            "score": 94.9,
+            "change": 0.7,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别社区检查记录不规范",
+            "hotspot": "棠香片区",
+            "lon": 105.7,
+            "lat": 29.71,
+            "labelShow": true,
+            "rank": 1
+          },
+          {
+            "id": 14,
+            "name": "棠香街道",
+            "unitType": "town",
+            "score": 93.8,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "物业纠纷化解周期偏长",
+            "hotspot": "老城片区",
+            "lon": 105.73,
+            "lat": 29.7,
+            "labelShow": true,
+            "rank": 2
+          },
+          {
+            "id": 15,
+            "name": "龙水镇",
+            "unitType": "town",
+            "score": 92.7,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "案卷质量存在瑕疵",
+            "hotspot": "龙水工业园区",
+            "lon": 105.725,
+            "lat": 29.53,
+            "labelShow": true,
+            "rank": 3
+          },
+          {
+            "id": 16,
+            "name": "宝顶镇",
+            "unitType": "town",
+            "score": 90.3,
+            "change": 0.3,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "存在计划外检查",
+            "hotspot": "宝顶景区片区",
+            "lon": 105.785,
+            "lat": 29.765,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 17,
+            "name": "双路街道",
+            "unitType": "town",
+            "score": 90.2,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案不够及时",
+            "hotspot": "双桥片区",
+            "lon": 105.805,
+            "lat": 29.53,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 18,
+            "name": "智凤街道",
+            "unitType": "town",
+            "score": 89.4,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单办理偏慢",
+            "hotspot": "智凤片区",
+            "lon": 105.745,
+            "lat": 29.665,
+            "labelShow": false,
+            "rank": 6
+          },
+          {
+            "id": 20,
+            "name": "中敖镇",
+            "unitType": "town",
+            "score": 88.7,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件报备不及时",
+            "hotspot": "中敖片区",
+            "lon": 105.655,
+            "lat": 29.8,
+            "labelShow": false,
+            "rank": 7
+          },
+          {
+            "id": 19,
+            "name": "龙滩子街道",
+            "unitType": "town",
+            "score": 88.6,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查台账不完整",
+            "hotspot": "双桥片区",
+            "lon": 105.79,
+            "lat": 29.545,
+            "labelShow": false,
+            "rank": 8
+          },
+          {
+            "id": 21,
+            "name": "三驱镇",
+            "unitType": "town",
+            "score": 87.8,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查规范率偏低",
+            "hotspot": "三驱片区",
+            "lon": 105.585,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 9
+          },
+          {
+            "id": 22,
+            "name": "通桥街道",
+            "unitType": "town",
+            "score": 86.4,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同履约跟踪不足",
+            "hotspot": "双桥片区",
+            "lon": 105.775,
+            "lat": 29.5,
+            "labelShow": false,
+            "rank": 10
+          },
+          {
+            "id": 23,
+            "name": "邮亭镇",
+            "unitType": "town",
+            "score": 86.3,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "邮亭片区",
+            "lon": 105.77,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 11
+          },
+          {
+            "id": 24,
+            "name": "玉龙镇",
+            "unitType": "town",
+            "score": 86.1,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划执行率偏低",
+            "hotspot": "玉龙片区",
+            "lon": 105.675,
+            "lat": 29.565,
+            "labelShow": false,
+            "rank": 12
+          },
+          {
+            "id": 25,
+            "name": "万古镇",
+            "unitType": "town",
+            "score": 85.1,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "执法案卷要素不全",
+            "hotspot": "万古片区",
+            "lon": 105.93,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 13
+          },
+          {
+            "id": 26,
+            "name": "石马镇",
+            "unitType": "town",
+            "score": 84.2,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷化解回访不及时",
+            "hotspot": "石马片区",
+            "lon": 105.62,
+            "lat": 29.535,
+            "labelShow": false,
+            "rank": 14
+          },
+          {
+            "id": 27,
+            "name": "回龙镇",
+            "unitType": "town",
+            "score": 83.9,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "重大决策程序材料缺失",
+            "hotspot": "回龙片区",
+            "lon": 105.765,
+            "lat": 29.61,
+            "labelShow": false,
+            "rank": 15
+          },
+          {
+            "id": 30,
+            "name": "宝兴镇",
+            "unitType": "town",
+            "score": 83.1,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "调解员在线使用率低",
+            "hotspot": "宝兴片区",
+            "lon": 105.615,
+            "lat": 29.635,
+            "labelShow": false,
+            "rank": 16
+          },
+          {
+            "id": 28,
+            "name": "高坪镇",
+            "unitType": "town",
+            "score": 83.1,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查记录不规范",
+            "hotspot": "高坪片区",
+            "lon": 105.88,
+            "lat": 29.66,
+            "labelShow": false,
+            "rank": 17
+          },
+          {
+            "id": 29,
+            "name": "拾万镇",
+            "unitType": "town",
+            "score": 83.1,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "合同逾期备案",
+            "hotspot": "拾万片区",
+            "lon": 105.725,
+            "lat": 29.585,
+            "labelShow": false,
+            "rank": 18
+          },
+          {
+            "id": 32,
+            "name": "高升镇",
+            "unitType": "town",
+            "score": 81.9,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政检查计划外检查",
+            "hotspot": "高升片区",
+            "lon": 105.505,
+            "lat": 29.645,
+            "labelShow": false,
+            "rank": 19
+          },
+          {
+            "id": 33,
+            "name": "珠溪镇",
+            "unitType": "town",
+            "score": 81.9,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政执法培训未完成",
+            "hotspot": "珠溪片区",
+            "lon": 105.635,
+            "lat": 29.485,
+            "labelShow": false,
+            "rank": 20
+          },
+          {
+            "id": 31,
+            "name": "金山镇",
+            "unitType": "town",
+            "score": 81.8,
+            "change": 0,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "罚没收入异常波动",
+            "hotspot": "金山片区",
+            "lon": 105.79,
+            "lat": 29.515,
+            "labelShow": false,
+            "rank": 21
+          },
+          {
+            "id": 34,
+            "name": "雍溪镇",
+            "unitType": "town",
+            "score": 80.5,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "纠纷工单超期",
+            "hotspot": "雍溪片区",
+            "lon": 105.695,
+            "lat": 29.47,
+            "labelShow": false,
+            "rank": 22
+          },
+          {
+            "id": 35,
+            "name": "铁山镇",
+            "unitType": "town",
+            "score": 80.4,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "规范性文件未及时清理",
+            "hotspot": "铁山片区",
+            "lon": 105.55,
+            "lat": 29.58,
+            "labelShow": false,
+            "rank": 23
+          },
+          {
+            "id": 36,
+            "name": "国梁镇",
+            "unitType": "town",
+            "score": 80.1,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "行政处罚案卷不合格",
+            "hotspot": "国梁片区",
+            "lon": 105.9,
+            "lat": 29.6,
+            "labelShow": false,
+            "rank": 24
+          },
+          {
+            "id": 37,
+            "name": "季家镇",
+            "unitType": "town",
+            "score": 78.9,
+            "change": -0.2,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "合同应审未审",
+            "hotspot": "季家片区",
+            "lon": 105.51,
+            "lat": 29.7,
+            "labelShow": false,
+            "rank": 25
+          },
+          {
+            "id": 38,
+            "name": "龙石镇",
+            "unitType": "town",
+            "score": 78.6,
+            "change": -0.1,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "行政检查频次异常",
+            "hotspot": "龙石片区",
+            "lon": 105.63,
+            "lat": 29.495,
+            "labelShow": false,
+            "rank": 26
+          },
+          {
+            "id": 39,
+            "name": "古龙镇",
+            "unitType": "town",
+            "score": 78.2,
+            "change": -0.3,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "纠纷积压化解滞后",
+            "hotspot": "古龙片区",
+            "lon": 105.76,
+            "lat": 29.455,
+            "labelShow": false,
+            "rank": 27
+          }
+        ]
+      },
+      "platform:month": {
+        "unitType": "platform",
+        "period": "month",
+        "periodLabel": "2026-12",
+        "total": 6,
+        "list": [
+          {
+            "id": 40,
+            "name": "双桥经开区平台",
+            "unitType": "platform",
+            "score": 93.2,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别项目合同履约预警",
+            "hotspot": "双桥经开区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 41,
+            "name": "大足高新区平台",
+            "unitType": "platform",
+            "score": 91.3,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案滞后",
+            "hotspot": "高新区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 42,
+            "name": "大足工业园区平台",
+            "unitType": "platform",
+            "score": 89.5,
+            "change": 0.4,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划统筹不足",
+            "hotspot": "工业园区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 43,
+            "name": "海棠新城平台",
+            "unitType": "platform",
+            "score": 86.1,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "信息公开不及时",
+            "hotspot": "海棠新城",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 44,
+            "name": "龙水湖文旅平台",
+            "unitType": "platform",
+            "score": 82.4,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "项目合同履约风险",
+            "hotspot": "龙水湖片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 45,
+            "name": "城南片区开发平台",
+            "unitType": "platform",
+            "score": 75.8,
+            "change": -0.4,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "应审未审、备案逾期",
+            "hotspot": "城南片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          }
+        ]
+      },
+      "platform:quarter": {
+        "unitType": "platform",
+        "period": "quarter",
+        "periodLabel": "2026年第四季度",
+        "total": 6,
+        "list": [
+          {
+            "id": 40,
+            "name": "双桥经开区平台",
+            "unitType": "platform",
+            "score": 94.2,
+            "change": 0.6,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别项目合同履约预警",
+            "hotspot": "双桥经开区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 41,
+            "name": "大足高新区平台",
+            "unitType": "platform",
+            "score": 91.8,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案滞后",
+            "hotspot": "高新区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 42,
+            "name": "大足工业园区平台",
+            "unitType": "platform",
+            "score": 89.5,
+            "change": 0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划统筹不足",
+            "hotspot": "工业园区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 43,
+            "name": "海棠新城平台",
+            "unitType": "platform",
+            "score": 85.6,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "信息公开不及时",
+            "hotspot": "海棠新城",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 44,
+            "name": "龙水湖文旅平台",
+            "unitType": "platform",
+            "score": 81.4,
+            "change": -0.2,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "项目合同履约风险",
+            "hotspot": "龙水湖片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 45,
+            "name": "城南片区开发平台",
+            "unitType": "platform",
+            "score": 76.8,
+            "change": -0.6,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "应审未审、备案逾期",
+            "hotspot": "城南片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          }
+        ]
+      },
+      "platform:year": {
+        "unitType": "platform",
+        "period": "year",
+        "periodLabel": "2026年度",
+        "total": 6,
+        "list": [
+          {
+            "id": 40,
+            "name": "双桥经开区平台",
+            "unitType": "platform",
+            "score": 93.9,
+            "change": 0.4,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "个别项目合同履约预警",
+            "hotspot": "双桥经开区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 1
+          },
+          {
+            "id": 41,
+            "name": "大足高新区平台",
+            "unitType": "platform",
+            "score": 91.8,
+            "change": 0.2,
+            "light": "green",
+            "lightLabel": "优秀",
+            "highRiskIssue": "合同备案滞后",
+            "hotspot": "高新区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 2
+          },
+          {
+            "id": 42,
+            "name": "大足工业园区平台",
+            "unitType": "platform",
+            "score": 89.8,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "检查计划统筹不足",
+            "hotspot": "工业园区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 3
+          },
+          {
+            "id": 43,
+            "name": "海棠新城平台",
+            "unitType": "platform",
+            "score": 85.3,
+            "change": 0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "信息公开不及时",
+            "hotspot": "海棠新城",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 4
+          },
+          {
+            "id": 44,
+            "name": "龙水湖文旅平台",
+            "unitType": "platform",
+            "score": 81.4,
+            "change": -0.1,
+            "light": "yellow",
+            "lightLabel": "合格",
+            "highRiskIssue": "项目合同履约风险",
+            "hotspot": "龙水湖片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 5
+          },
+          {
+            "id": 45,
+            "name": "城南片区开发平台",
+            "unitType": "platform",
+            "score": 77.1,
+            "change": -0.4,
+            "light": "red",
+            "lightLabel": "不合格",
+            "highRiskIssue": "应审未审、备案逾期",
+            "hotspot": "城南片区",
+            "lon": null,
+            "lat": null,
+            "labelShow": false,
+            "rank": 6
+          }
+        ]
+      }
+    },
+    "units": [
+      {
+        "name": "区市场监管局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区交通运输委",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区生态环境局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区城市管理局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区卫生健康委",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区规划自然资源局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区应急局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区农业农村委",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区住房城乡建委",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区人力社保局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区民政局",
+        "unit_type": "dept"
+      },
+      {
+        "name": "区教委",
+        "unit_type": "dept"
+      },
+      {
+        "name": "双桥经开区平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "大足高新区平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "大足工业园区平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "海棠新城平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "龙水湖文旅平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "城南片区开发平台",
+        "unit_type": "platform"
+      },
+      {
+        "name": "龙岗街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "棠香街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "龙水镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "宝顶镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "双路街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "智凤街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "龙滩子街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "中敖镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "三驱镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "通桥街道",
+        "unit_type": "town"
+      },
+      {
+        "name": "邮亭镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "玉龙镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "万古镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "石马镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "回龙镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "高坪镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "拾万镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "宝兴镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "金山镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "高升镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "珠溪镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "雍溪镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "铁山镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "国梁镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "季家镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "龙石镇",
+        "unit_type": "town"
+      },
+      {
+        "name": "古龙镇",
+        "unit_type": "town"
+      }
+    ],
+    "profiles": {
+      "区市场监管局": {
+        "unit": {
+          "name": "区市场监管局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 96.8,
+          "rank": 1,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.8,
+          "highRiskIssue": "个别检查未扫码入企",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 96.2
+            },
+            {
+              "name": "行政执法",
+              "score": 96.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 97.6
+            },
+            {
+              "name": "综合评价",
+              "score": 97.8
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 7,
+            "unit": "区市场监管局",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-108",
+            "title": "某餐饮店食品经营许可检查案卷",
+            "status": "合格",
+            "issue": "案卷完整",
+            "occurred_at": "2026-12-18"
+          },
+          {
+            "id": 8,
+            "unit": "区市场监管局",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-021",
+            "title": "消费投诉调解工单",
+            "status": "已办结",
+            "issue": "按时化解",
+            "occurred_at": "2026-12-12"
+          },
+          {
+            "id": 6,
+            "unit": "区市场监管局",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-101",
+            "title": "“信用+执法”联合检查典型案例",
+            "status": "合格",
+            "issue": "程序规范",
+            "occurred_at": "2026-12-09"
+          },
+          {
+            "id": 5,
+            "unit": "区市场监管局",
+            "category": "合同",
+            "record_no": "HT-2026-107",
+            "title": "大足区智慧市场监管平台运维合同",
+            "status": "已备案",
+            "issue": "无",
+            "occurred_at": "2026-02-14"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 7,
+              "unit": "区市场监管局",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-108",
+              "title": "某餐饮店食品经营许可检查案卷",
+              "status": "合格",
+              "issue": "案卷完整",
+              "occurred_at": "2026-12-18"
+            },
+            {
+              "id": 6,
+              "unit": "区市场监管局",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-101",
+              "title": "“信用+执法”联合检查典型案例",
+              "status": "合格",
+              "issue": "程序规范",
+              "occurred_at": "2026-12-09"
+            }
+          ],
+          "纠纷工单": [
+            {
+              "id": 8,
+              "unit": "区市场监管局",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-021",
+              "title": "消费投诉调解工单",
+              "status": "已办结",
+              "issue": "按时化解",
+              "occurred_at": "2026-12-12"
+            }
+          ],
+          "合同": [
+            {
+              "id": 5,
+              "unit": "区市场监管局",
+              "category": "合同",
+              "record_no": "HT-2026-107",
+              "title": "大足区智慧市场监管平台运维合同",
+              "status": "已备案",
+              "issue": "无",
+              "occurred_at": "2026-02-14"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 11,
+            "unit": "区市场监管局",
+            "period": "2026-12",
+            "reason": "联合检查与信用执法成效突出",
+            "points": 0.6,
+            "record_type": "加分",
+            "basis": "“信用+执法”综合场景实施率排名前列，形成可复制经验",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-101",
+            "related_title": "“信用+执法”联合检查典型案例",
+            "occurred_at": "2026-12-09"
+          }
+        ],
+        "tasks": []
+      },
+      "区交通运输委": {
+        "unit": {
+          "name": "区交通运输委",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 94.6,
+          "rank": 2,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.5,
+          "highRiskIssue": "合同履约风险响应偏慢",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 94.6
+            },
+            {
+              "name": "行政执法",
+              "score": 95.3
+            },
+            {
+              "name": "纠纷化解",
+              "score": 96.2
+            },
+            {
+              "name": "综合评价",
+              "score": 93.6
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 26,
+            "unit": "区交通运输委",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-131",
+            "title": "超限运输检查案卷",
+            "status": "合格",
+            "issue": "程序规范",
+            "occurred_at": "2026-12-17"
+          },
+          {
+            "id": 25,
+            "unit": "区交通运输委",
+            "category": "合同",
+            "record_no": "HT-2026-102",
+            "title": "大足区国省道日常养护工程合同",
+            "status": "整改中",
+            "issue": "履约风险预警响应超期",
+            "occurred_at": "2026-12-15"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 26,
+              "unit": "区交通运输委",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-131",
+              "title": "超限运输检查案卷",
+              "status": "合格",
+              "issue": "程序规范",
+              "occurred_at": "2026-12-17"
+            }
+          ],
+          "合同": [
+            {
+              "id": 25,
+              "unit": "区交通运输委",
+              "category": "合同",
+              "record_no": "HT-2026-102",
+              "title": "大足区国省道日常养护工程合同",
+              "status": "整改中",
+              "issue": "履约风险预警响应超期",
+              "occurred_at": "2026-12-15"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 6,
+            "unit": "区交通运输委",
+            "period": "2026-12",
+            "reason": "合同履约风险预警响应超期",
+            "points": -0.05,
+            "record_type": "扣分",
+            "basis": "未在5个工作日内响应风险预警信息，每件次扣0.05分",
+            "related_type": "合同",
+            "related_no": "HT-2026-102",
+            "related_title": "大足区国省道日常养护工程合同",
+            "occurred_at": "2026-12-15"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 6,
+            "unit": "区交通运输委",
+            "category": "决策类",
+            "issue": "合同履约风险预警响应超期",
+            "deadline": "2026-12-23",
+            "status": "整改中",
+            "progress": 70,
+            "guide": "《政府合同履约风险响应工作指引》"
+          }
+        ]
+      },
+      "区生态环境局": {
+        "unit": {
+          "name": "区生态环境局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 93.1,
+          "rank": 3,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.3,
+          "highRiskIssue": "案卷归档不够及时",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 93.7
+            },
+            {
+              "name": "行政执法",
+              "score": 94.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.5
+            },
+            {
+              "name": "综合评价",
+              "score": 92.6
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "区城市管理局": {
+        "unit": {
+          "name": "区城市管理局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 92.3,
+          "rank": 4,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": -0.6,
+          "highRiskIssue": "罚没收入异常增长",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 93.5
+            },
+            {
+              "name": "行政执法",
+              "score": 90.9
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.5
+            },
+            {
+              "name": "综合评价",
+              "score": 92.3
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 10,
+            "unit": "区城市管理局",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-018",
+            "title": "2起涉企检查未按要求扫码入企",
+            "status": "待整改",
+            "issue": "未扫码入企",
+            "occurred_at": "2026-12-19"
+          },
+          {
+            "id": 9,
+            "unit": "区城市管理局",
+            "category": "合同",
+            "record_no": "HT-2026-101",
+            "title": "大足区城区环卫作业服务外包合同",
+            "status": "待处置",
+            "issue": "履约验收滞后",
+            "occurred_at": "2026-12-18"
+          },
+          {
+            "id": 11,
+            "unit": "区城市管理局",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-015",
+            "title": "罚没收入环比异常增长",
+            "status": "待核查",
+            "issue": "罚没收入环比增长42.1%",
+            "occurred_at": "2026-12-18"
+          },
+          {
+            "id": 12,
+            "unit": "区城市管理局",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-025",
+            "title": "占道经营纠纷工单",
+            "status": "已办结",
+            "issue": "疏导规范",
+            "occurred_at": "2026-12-11"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 10,
+              "unit": "区城市管理局",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-018",
+              "title": "2起涉企检查未按要求扫码入企",
+              "status": "待整改",
+              "issue": "未扫码入企",
+              "occurred_at": "2026-12-19"
+            },
+            {
+              "id": 11,
+              "unit": "区城市管理局",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-015",
+              "title": "罚没收入环比异常增长",
+              "status": "待核查",
+              "issue": "罚没收入环比增长42.1%",
+              "occurred_at": "2026-12-18"
+            }
+          ],
+          "合同": [
+            {
+              "id": 9,
+              "unit": "区城市管理局",
+              "category": "合同",
+              "record_no": "HT-2026-101",
+              "title": "大足区城区环卫作业服务外包合同",
+              "status": "待处置",
+              "issue": "履约验收滞后",
+              "occurred_at": "2026-12-18"
+            }
+          ],
+          "纠纷工单": [
+            {
+              "id": 12,
+              "unit": "区城市管理局",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-025",
+              "title": "占道经营纠纷工单",
+              "status": "已办结",
+              "issue": "疏导规范",
+              "occurred_at": "2026-12-11"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 1,
+            "unit": "区城市管理局",
+            "period": "2026-12",
+            "reason": "2起涉企检查未按要求扫码入企",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "未落实检查计划审批或未出具行政检查通知书，每件次扣0.01分；被制发监督意见书每件次扣0.1分",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-018",
+            "related_title": "2起涉企检查未按要求扫码入企",
+            "occurred_at": "2026-12-19"
+          },
+          {
+            "id": 2,
+            "unit": "区城市管理局",
+            "period": "2026-12",
+            "reason": "罚没收入环比异常增长待核实",
+            "points": -0.2,
+            "record_type": "扣分",
+            "basis": "执法不规范监管，被制发行政执法监督决定书每件次扣0.2分",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-015",
+            "related_title": "罚没收入环比异常增长",
+            "occurred_at": "2026-12-18"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 1,
+            "unit": "区城市管理局",
+            "category": "执法类",
+            "issue": "2起涉企检查未按要求扫码入企",
+            "deadline": "2026-12-25",
+            "status": "整改中",
+            "progress": 60,
+            "guide": "《涉企行政检查扫码入企操作指引》"
+          },
+          {
+            "id": 2,
+            "unit": "区城市管理局",
+            "category": "执法类",
+            "issue": "罚没收入环比异常增长需核查",
+            "deadline": "2026-12-28",
+            "status": "整改中",
+            "progress": 40,
+            "guide": "《罚没收入异常核查工作模板》"
+          }
+        ]
+      },
+      "区卫生健康委": {
+        "unit": {
+          "name": "区卫生健康委",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 91.2,
+          "rank": 5,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.4,
+          "highRiskIssue": "合同履约跟踪不到位",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 90
+            },
+            {
+              "name": "行政执法",
+              "score": 90.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.2
+            },
+            {
+              "name": "综合评价",
+              "score": 91.7
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [
+          {
+            "id": 7,
+            "unit": "区卫生健康委",
+            "period": "2026-12",
+            "reason": "医疗设备采购合同履约跟踪不到位",
+            "points": -0.05,
+            "record_type": "扣分",
+            "basis": "政府合同未按要求落实全生命周期管理，每件次扣0.05分",
+            "related_type": "合同",
+            "related_no": "HT-2026-103",
+            "related_title": "区妇幼保健院医疗设备采购合同",
+            "occurred_at": "2026-12-14"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 7,
+            "unit": "区卫生健康委",
+            "category": "决策类",
+            "issue": "医疗设备采购合同履约跟踪不到位",
+            "deadline": "2026-12-26",
+            "status": "整改中",
+            "progress": 45,
+            "guide": "《政府合同全生命周期管理模板》"
+          }
+        ]
+      },
+      "区规划自然资源局": {
+        "unit": {
+          "name": "区规划自然资源局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 90.5,
+          "rank": 6,
+          "total": 12,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.2,
+          "highRiskIssue": "重大决策程序材料待补充",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89.9
+            },
+            {
+              "name": "行政执法",
+              "score": 90.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.3
+            },
+            {
+              "name": "综合评价",
+              "score": 91.5
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "区应急局": {
+        "unit": {
+          "name": "区应急局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 89.6,
+          "rank": 7,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.8,
+          "highRiskIssue": "同一对象检查超频次",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89.6
+            },
+            {
+              "name": "行政执法",
+              "score": 90.3
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.2
+            },
+            {
+              "name": "综合评价",
+              "score": 88.6
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 27,
+            "unit": "区应急局",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-016",
+            "title": "同一检查对象季度检查超频次",
+            "status": "整改中",
+            "issue": "超频次检查",
+            "occurred_at": "2026-12-18"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 27,
+              "unit": "区应急局",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-016",
+              "title": "同一检查对象季度检查超频次",
+              "status": "整改中",
+              "issue": "超频次检查",
+              "occurred_at": "2026-12-18"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 3,
+            "unit": "区应急局",
+            "period": "2026-12",
+            "reason": "同一检查对象季度检查超频次",
+            "points": -0.2,
+            "record_type": "扣分",
+            "basis": "本单位涉企日常检查高于规定频次的，每项次扣0.1分",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-016",
+            "related_title": "同一检查对象季度检查超频次",
+            "occurred_at": "2026-12-18"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 3,
+            "unit": "区应急局",
+            "category": "执法类",
+            "issue": "同一检查对象季度检查超频次",
+            "deadline": "2026-12-24",
+            "status": "逾期",
+            "progress": 20,
+            "guide": "《行政检查频次管控制度》"
+          }
+        ]
+      },
+      "区农业农村委": {
+        "unit": {
+          "name": "区农业农村委",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 88.4,
+          "rank": 8,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.4,
+          "highRiskIssue": "行政处罚案件超期未办结",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89
+            },
+            {
+              "name": "行政执法",
+              "score": 89.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 86.8
+            },
+            {
+              "name": "综合评价",
+              "score": 87.9
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 28,
+            "unit": "区农业农村委",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-013",
+            "title": "2件行政处罚案件超期未办结",
+            "status": "整改中",
+            "issue": "超期未办结",
+            "occurred_at": "2026-12-16"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 28,
+              "unit": "区农业农村委",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-013",
+              "title": "2件行政处罚案件超期未办结",
+              "status": "整改中",
+              "issue": "超期未办结",
+              "occurred_at": "2026-12-16"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 4,
+            "unit": "区农业农村委",
+            "period": "2026-12",
+            "reason": "2件行政处罚案件超期未办结",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "行政处罚案件未按规定期限办结的，每件次扣0.05分",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-013",
+            "related_title": "2件行政处罚案件超期未办结",
+            "occurred_at": "2026-12-16"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 4,
+            "unit": "区农业农村委",
+            "category": "执法类",
+            "issue": "2件行政处罚案件超期未办结",
+            "deadline": "2026-12-26",
+            "status": "整改中",
+            "progress": 55,
+            "guide": "《行政处罚案件办理期限提醒机制》"
+          }
+        ]
+      },
+      "区住房城乡建委": {
+        "unit": {
+          "name": "区住房城乡建委",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 87.9,
+          "rank": 9,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "重大合同履约风险",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89.1
+            },
+            {
+              "name": "行政执法",
+              "score": 86.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 87.1
+            },
+            {
+              "name": "综合评价",
+              "score": 87.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [
+          {
+            "id": 8,
+            "unit": "区住房城乡建委",
+            "period": "2026-12",
+            "reason": "安置房建设项目合同工期延误",
+            "points": -0.05,
+            "record_type": "扣分",
+            "basis": "未在5个工作日内响应风险预警信息，每件次扣0.05分",
+            "related_type": "合同",
+            "related_no": "HT-2026-105",
+            "related_title": "大足区安置房建设项目施工合同",
+            "occurred_at": "2026-12-12"
+          }
+        ],
+        "tasks": []
+      },
+      "区人力社保局": {
+        "unit": {
+          "name": "区人力社保局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 86.8,
+          "rank": 10,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.6,
+          "highRiskIssue": "行政应诉录入不及时",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 85.6
+            },
+            {
+              "name": "行政执法",
+              "score": 86.1
+            },
+            {
+              "name": "纠纷化解",
+              "score": 86.8
+            },
+            {
+              "name": "综合评价",
+              "score": 87.3
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "区民政局": {
+        "unit": {
+          "name": "区民政局",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 85.2,
+          "rank": 11,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.2,
+          "highRiskIssue": "政府合同备案不及时",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 84.6
+            },
+            {
+              "name": "行政执法",
+              "score": 85.2
+            },
+            {
+              "name": "纠纷化解",
+              "score": 86
+            },
+            {
+              "name": "综合评价",
+              "score": 86.2
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "区教委": {
+        "unit": {
+          "name": "区教委",
+          "unitType": "dept",
+          "typeLabel": "区级部门",
+          "score": 84.1,
+          "rank": 12,
+          "total": 12,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.3,
+          "highRiskIssue": "校园餐合同考核待完善",
+          "hotspot": null,
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 84.1
+            },
+            {
+              "name": "行政执法",
+              "score": 84.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 85.7
+            },
+            {
+              "name": "综合评价",
+              "score": 83.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "双桥经开区平台": {
+        "unit": {
+          "name": "双桥经开区平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 94.2,
+          "rank": 1,
+          "total": 6,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.6,
+          "highRiskIssue": "个别项目合同履约预警",
+          "hotspot": "双桥经开区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 93
+            },
+            {
+              "name": "行政执法",
+              "score": 93.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 94.2
+            },
+            {
+              "name": "综合评价",
+              "score": 94.7
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "大足高新区平台": {
+        "unit": {
+          "name": "大足高新区平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 91.8,
+          "rank": 2,
+          "total": 6,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.4,
+          "highRiskIssue": "合同备案滞后",
+          "hotspot": "高新区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 91.2
+            },
+            {
+              "name": "行政执法",
+              "score": 91.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 92.6
+            },
+            {
+              "name": "综合评价",
+              "score": 92.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "大足工业园区平台": {
+        "unit": {
+          "name": "大足工业园区平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 89.5,
+          "rank": 3,
+          "total": 6,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.2,
+          "highRiskIssue": "检查计划统筹不足",
+          "hotspot": "工业园区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89.5
+            },
+            {
+              "name": "行政执法",
+              "score": 90.2
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.1
+            },
+            {
+              "name": "综合评价",
+              "score": 88.5
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "海棠新城平台": {
+        "unit": {
+          "name": "海棠新城平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 85.6,
+          "rank": 4,
+          "total": 6,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "信息公开不及时",
+          "hotspot": "海棠新城",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 86.2
+            },
+            {
+              "name": "行政执法",
+              "score": 87
+            },
+            {
+              "name": "纠纷化解",
+              "score": 84
+            },
+            {
+              "name": "综合评价",
+              "score": 85.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "龙水湖文旅平台": {
+        "unit": {
+          "name": "龙水湖文旅平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 81.4,
+          "rank": 5,
+          "total": 6,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.2,
+          "highRiskIssue": "项目合同履约风险",
+          "hotspot": "龙水湖片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 82.6
+            },
+            {
+              "name": "行政执法",
+              "score": 80
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80.6
+            },
+            {
+              "name": "综合评价",
+              "score": 81.4
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "城南片区开发平台": {
+        "unit": {
+          "name": "城南片区开发平台",
+          "unitType": "platform",
+          "typeLabel": "平台",
+          "score": 76.8,
+          "rank": 6,
+          "total": 6,
+          "light": "red",
+          "lightLabel": "不合格",
+          "change": -0.6,
+          "highRiskIssue": "应审未审、备案逾期",
+          "hotspot": "城南片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 75.6
+            },
+            {
+              "name": "行政执法",
+              "score": 76.1
+            },
+            {
+              "name": "纠纷化解",
+              "score": 76.8
+            },
+            {
+              "name": "综合评价",
+              "score": 77.3
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 20,
+            "unit": "城南片区开发平台",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-052",
+            "title": "征地补偿纠纷工单",
+            "status": "办理中",
+            "issue": "协调处置中",
+            "occurred_at": "2026-12-08"
+          },
+          {
+            "id": 17,
+            "unit": "城南片区开发平台",
+            "category": "合同",
+            "record_no": "CJ-2026-001",
+            "title": "城南片区安置房配套项目合同",
+            "status": "整改中",
+            "issue": "备案逾期",
+            "occurred_at": "2026-12-03"
+          },
+          {
+            "id": 18,
+            "unit": "城南片区开发平台",
+            "category": "合同",
+            "record_no": "CJ-2026-002",
+            "title": "城南片区道路配套工程合同",
+            "status": "整改中",
+            "issue": "应审未审",
+            "occurred_at": "2026-12-03"
+          },
+          {
+            "id": 19,
+            "unit": "城南片区开发平台",
+            "category": "决策文件",
+            "record_no": "JC-2026-008",
+            "title": "城南片区开发建设年度计划",
+            "status": "待完善",
+            "issue": "程序材料不完整",
+            "occurred_at": "2026-12-02"
+          }
+        ],
+        "groupedTraces": {
+          "纠纷工单": [
+            {
+              "id": 20,
+              "unit": "城南片区开发平台",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-052",
+              "title": "征地补偿纠纷工单",
+              "status": "办理中",
+              "issue": "协调处置中",
+              "occurred_at": "2026-12-08"
+            }
+          ],
+          "合同": [
+            {
+              "id": 17,
+              "unit": "城南片区开发平台",
+              "category": "合同",
+              "record_no": "CJ-2026-001",
+              "title": "城南片区安置房配套项目合同",
+              "status": "整改中",
+              "issue": "备案逾期",
+              "occurred_at": "2026-12-03"
+            },
+            {
+              "id": 18,
+              "unit": "城南片区开发平台",
+              "category": "合同",
+              "record_no": "CJ-2026-002",
+              "title": "城南片区道路配套工程合同",
+              "status": "整改中",
+              "issue": "应审未审",
+              "occurred_at": "2026-12-03"
+            }
+          ],
+          "决策文件": [
+            {
+              "id": 19,
+              "unit": "城南片区开发平台",
+              "category": "决策文件",
+              "record_no": "JC-2026-008",
+              "title": "城南片区开发建设年度计划",
+              "status": "待完善",
+              "issue": "程序材料不完整",
+              "occurred_at": "2026-12-02"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 15,
+            "unit": "城南片区开发平台",
+            "period": "2026-12",
+            "reason": "1份合同应审未审",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "政府合同未按要求提请合法性审查，每件次扣0.05分",
+            "related_type": "合同",
+            "related_no": "CJ-2026-002",
+            "related_title": "城南片区道路配套工程合同",
+            "occurred_at": "2026-12-03"
+          },
+          {
+            "id": 16,
+            "unit": "城南片区开发平台",
+            "period": "2026-12",
+            "reason": "2份合同备案逾期",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "重大合同未按规定备案，每件次扣0.1分",
+            "related_type": "合同",
+            "related_no": "CJ-2026-001",
+            "related_title": "城南片区安置房配套项目合同",
+            "occurred_at": "2026-12-03"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 10,
+            "unit": "城南片区开发平台",
+            "category": "决策类",
+            "issue": "1份合同应审未审、2份合同备案逾期",
+            "deadline": "2026-12-30",
+            "status": "逾期",
+            "progress": 15,
+            "guide": "《政府合同合法性审查与备案指引》"
+          }
+        ]
+      },
+      "龙岗街道": {
+        "unit": {
+          "name": "龙岗街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 95.2,
+          "rank": 1,
+          "total": 27,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 1.1,
+          "highRiskIssue": "个别社区检查记录不规范",
+          "hotspot": "棠香片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 95.8
+            },
+            {
+              "name": "行政执法",
+              "score": 96.6
+            },
+            {
+              "name": "纠纷化解",
+              "score": 93.6
+            },
+            {
+              "name": "综合评价",
+              "score": 94.7
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 2,
+            "unit": "龙岗街道",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-106",
+            "title": "龙岗街道市容秩序检查案卷",
+            "status": "合格",
+            "issue": "检查记录要素完整",
+            "occurred_at": "2026-12-16"
+          },
+          {
+            "id": 4,
+            "unit": "龙岗街道",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-018",
+            "title": "龙岗街道邻里纠纷工单",
+            "status": "已办结",
+            "issue": "化解及时",
+            "occurred_at": "2026-12-14"
+          },
+          {
+            "id": 1,
+            "unit": "龙岗街道",
+            "category": "合同",
+            "record_no": "HT-2026-106",
+            "title": "龙岗街道社区养老服务项目合同",
+            "status": "已整改",
+            "issue": "条款变更未备案",
+            "occurred_at": "2026-12-10"
+          },
+          {
+            "id": 3,
+            "unit": "龙岗街道",
+            "category": "决策文件",
+            "record_no": "ZD-2026-012",
+            "title": "龙岗街道规范性文件管理工作台账",
+            "status": "已公开",
+            "issue": "报备及时、程序完整",
+            "occurred_at": "2026-12-08"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 2,
+              "unit": "龙岗街道",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-106",
+              "title": "龙岗街道市容秩序检查案卷",
+              "status": "合格",
+              "issue": "检查记录要素完整",
+              "occurred_at": "2026-12-16"
+            }
+          ],
+          "纠纷工单": [
+            {
+              "id": 4,
+              "unit": "龙岗街道",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-018",
+              "title": "龙岗街道邻里纠纷工单",
+              "status": "已办结",
+              "issue": "化解及时",
+              "occurred_at": "2026-12-14"
+            }
+          ],
+          "合同": [
+            {
+              "id": 1,
+              "unit": "龙岗街道",
+              "category": "合同",
+              "record_no": "HT-2026-106",
+              "title": "龙岗街道社区养老服务项目合同",
+              "status": "已整改",
+              "issue": "条款变更未备案",
+              "occurred_at": "2026-12-10"
+            }
+          ],
+          "决策文件": [
+            {
+              "id": 3,
+              "unit": "龙岗街道",
+              "category": "决策文件",
+              "record_no": "ZD-2026-012",
+              "title": "龙岗街道规范性文件管理工作台账",
+              "status": "已公开",
+              "issue": "报备及时、程序完整",
+              "occurred_at": "2026-12-08"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 9,
+            "unit": "龙岗街道",
+            "period": "2026-12",
+            "reason": "社区养老服务合同条款变更未及时备案",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "未按规定备案，每件次扣0.05分；重大合同未备案每件次扣0.1分",
+            "related_type": "合同",
+            "related_no": "HT-2026-106",
+            "related_title": "龙岗街道社区养老服务项目合同",
+            "occurred_at": "2026-12-10"
+          },
+          {
+            "id": 10,
+            "unit": "龙岗街道",
+            "period": "2026-12",
+            "reason": "规范性文件报备及公开工作成效突出",
+            "points": 0.5,
+            "record_type": "加分",
+            "basis": "行政规范性文件管理工作获区级通报表扬",
+            "related_type": "制度文件",
+            "related_no": "ZD-2026-012",
+            "related_title": "龙岗街道规范性文件管理工作台账",
+            "occurred_at": "2026-12-08"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 8,
+            "unit": "龙岗街道",
+            "category": "决策类",
+            "issue": "社区养老服务合同条款变更未及时备案",
+            "deadline": "2026-12-22",
+            "status": "已销号",
+            "progress": 100,
+            "guide": "《政府合同变更备案操作说明》"
+          }
+        ]
+      },
+      "棠香街道": {
+        "unit": {
+          "name": "棠香街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 93.8,
+          "rank": 2,
+          "total": 27,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.7,
+          "highRiskIssue": "物业纠纷化解周期偏长",
+          "hotspot": "老城片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 95
+            },
+            {
+              "name": "行政执法",
+              "score": 92.4
+            },
+            {
+              "name": "纠纷化解",
+              "score": 93
+            },
+            {
+              "name": "综合评价",
+              "score": 93.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "龙水镇": {
+        "unit": {
+          "name": "龙水镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 92.4,
+          "rank": 3,
+          "total": 27,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.4,
+          "highRiskIssue": "案卷质量存在瑕疵",
+          "hotspot": "龙水工业园区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 91.2
+            },
+            {
+              "name": "行政执法",
+              "score": 91.7
+            },
+            {
+              "name": "纠纷化解",
+              "score": 92.4
+            },
+            {
+              "name": "综合评价",
+              "score": 92.9
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 13,
+            "unit": "龙水镇",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-017",
+            "title": "行政处罚案卷要式要件缺失",
+            "status": "整改中",
+            "issue": "询问笔录缺签名等3项问题",
+            "occurred_at": "2026-12-19"
+          },
+          {
+            "id": 14,
+            "unit": "龙水镇",
+            "category": "决策文件",
+            "record_no": "JC-2026-006",
+            "title": "大足区“十五五”农业农村现代化规划",
+            "status": "材料待补",
+            "issue": "缺少专家论证意见",
+            "occurred_at": "2026-12-06"
+          },
+          {
+            "id": 15,
+            "unit": "龙水镇",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-031",
+            "title": "物业费纠纷工单",
+            "status": "化解滞后",
+            "issue": "超期2天未办结",
+            "occurred_at": "2026-12-04"
+          },
+          {
+            "id": 16,
+            "unit": "龙水镇",
+            "category": "合同",
+            "record_no": "HT-2026-110",
+            "title": "龙水镇场镇道路提升改造合同",
+            "status": "已备案",
+            "issue": "无",
+            "occurred_at": "2026-07-06"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 13,
+              "unit": "龙水镇",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-017",
+              "title": "行政处罚案卷要式要件缺失",
+              "status": "整改中",
+              "issue": "询问笔录缺签名等3项问题",
+              "occurred_at": "2026-12-19"
+            }
+          ],
+          "决策文件": [
+            {
+              "id": 14,
+              "unit": "龙水镇",
+              "category": "决策文件",
+              "record_no": "JC-2026-006",
+              "title": "大足区“十五五”农业农村现代化规划",
+              "status": "材料待补",
+              "issue": "缺少专家论证意见",
+              "occurred_at": "2026-12-06"
+            }
+          ],
+          "纠纷工单": [
+            {
+              "id": 15,
+              "unit": "龙水镇",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-031",
+              "title": "物业费纠纷工单",
+              "status": "化解滞后",
+              "issue": "超期2天未办结",
+              "occurred_at": "2026-12-04"
+            }
+          ],
+          "合同": [
+            {
+              "id": 16,
+              "unit": "龙水镇",
+              "category": "合同",
+              "record_no": "HT-2026-110",
+              "title": "龙水镇场镇道路提升改造合同",
+              "status": "已备案",
+              "issue": "无",
+              "occurred_at": "2026-07-06"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 5,
+            "unit": "龙水镇",
+            "period": "2026-12",
+            "reason": "行政处罚案卷要式要件缺失",
+            "points": -0.3,
+            "record_type": "扣分",
+            "basis": "不合格案件每件次扣0.3分",
+            "related_type": "执法案卷",
+            "related_no": "ZF-2026-017",
+            "related_title": "行政处罚案卷要式要件缺失",
+            "occurred_at": "2026-12-19"
+          },
+          {
+            "id": 12,
+            "unit": "龙水镇",
+            "period": "2026-12",
+            "reason": "重大决策未上传专家论证意见",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "重大行政决策不执行法定程序，每件次扣0.1分",
+            "related_type": "决策文件",
+            "related_no": "JC-2026-006",
+            "related_title": "大足区“十五五”农业农村现代化规划",
+            "occurred_at": "2026-12-06"
+          },
+          {
+            "id": 14,
+            "unit": "龙水镇",
+            "period": "2026-12",
+            "reason": "2件纠纷工单化解滞后",
+            "points": -0.05,
+            "record_type": "扣分",
+            "basis": "矛盾纠纷化解滞后，每件扣0.05分",
+            "related_type": "纠纷工单",
+            "related_no": "JF-2026-031",
+            "related_title": "物业费纠纷工单",
+            "occurred_at": "2026-12-04"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 13,
+            "unit": "龙水镇",
+            "category": "纠纷类",
+            "issue": "2件物业费纠纷工单化解滞后",
+            "deadline": "2026-12-23",
+            "status": "已销号",
+            "progress": 100,
+            "guide": "《物业纠纷多元化解工作指引》"
+          },
+          {
+            "id": 9,
+            "unit": "龙水镇",
+            "category": "决策类",
+            "issue": "重大决策未上传专家论证意见",
+            "deadline": "2026-12-25",
+            "status": "整改中",
+            "progress": 50,
+            "guide": "《重大行政决策程序材料清单》"
+          },
+          {
+            "id": 5,
+            "unit": "龙水镇",
+            "category": "执法类",
+            "issue": "行政处罚案卷要式要件缺失",
+            "deadline": "2026-12-27",
+            "status": "整改中",
+            "progress": 65,
+            "guide": "《行政处罚案卷评查标准及模板》"
+          }
+        ]
+      },
+      "宝顶镇": {
+        "unit": {
+          "name": "宝顶镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 90.6,
+          "rank": 4,
+          "total": 27,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.5,
+          "highRiskIssue": "存在计划外检查",
+          "hotspot": "宝顶景区片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 90
+            },
+            {
+              "name": "行政执法",
+              "score": 90.6
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.4
+            },
+            {
+              "name": "综合评价",
+              "score": 91.6
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "双路街道": {
+        "unit": {
+          "name": "双路街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 90.2,
+          "rank": 5,
+          "total": 27,
+          "light": "green",
+          "lightLabel": "优秀",
+          "change": 0.3,
+          "highRiskIssue": "合同备案不够及时",
+          "hotspot": "双桥片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 90.2
+            },
+            {
+              "name": "行政执法",
+              "score": 90.9
+            },
+            {
+              "name": "纠纷化解",
+              "score": 91.8
+            },
+            {
+              "name": "综合评价",
+              "score": 89.2
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "智凤街道": {
+        "unit": {
+          "name": "智凤街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 89.1,
+          "rank": 6,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.2,
+          "highRiskIssue": "纠纷工单办理偏慢",
+          "hotspot": "智凤片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 89.7
+            },
+            {
+              "name": "行政执法",
+              "score": 90.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 87.5
+            },
+            {
+              "name": "综合评价",
+              "score": 88.6
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "龙滩子街道": {
+        "unit": {
+          "name": "龙滩子街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 88.9,
+          "rank": 7,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.2,
+          "highRiskIssue": "检查台账不完整",
+          "hotspot": "双桥片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 90.1
+            },
+            {
+              "name": "行政执法",
+              "score": 87.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 88.1
+            },
+            {
+              "name": "综合评价",
+              "score": 88.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "中敖镇": {
+        "unit": {
+          "name": "中敖镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 88.7,
+          "rank": 8,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.4,
+          "highRiskIssue": "规范性文件报备不及时",
+          "hotspot": "中敖片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 87.5
+            },
+            {
+              "name": "行政执法",
+              "score": 88
+            },
+            {
+              "name": "纠纷化解",
+              "score": 88.7
+            },
+            {
+              "name": "综合评价",
+              "score": 89.2
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "三驱镇": {
+        "unit": {
+          "name": "三驱镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 87.5,
+          "rank": 9,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "行政检查规范率偏低",
+          "hotspot": "三驱片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 86.9
+            },
+            {
+              "name": "行政执法",
+              "score": 87.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 88.3
+            },
+            {
+              "name": "综合评价",
+              "score": 88.5
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "通桥街道": {
+        "unit": {
+          "name": "通桥街道",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 86.7,
+          "rank": 10,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.2,
+          "highRiskIssue": "合同履约跟踪不足",
+          "hotspot": "双桥片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 86.7
+            },
+            {
+              "name": "行政执法",
+              "score": 87.4
+            },
+            {
+              "name": "纠纷化解",
+              "score": 88.3
+            },
+            {
+              "name": "综合评价",
+              "score": 85.7
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "邮亭镇": {
+        "unit": {
+          "name": "邮亭镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 86.3,
+          "rank": 11,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.3,
+          "highRiskIssue": "纠纷积压化解滞后",
+          "hotspot": "邮亭片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 86.9
+            },
+            {
+              "name": "行政执法",
+              "score": 87.7
+            },
+            {
+              "name": "纠纷化解",
+              "score": 84.7
+            },
+            {
+              "name": "综合评价",
+              "score": 85.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "玉龙镇": {
+        "unit": {
+          "name": "玉龙镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 85.8,
+          "rank": 12,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.3,
+          "highRiskIssue": "检查计划执行率偏低",
+          "hotspot": "玉龙片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 87
+            },
+            {
+              "name": "行政执法",
+              "score": 84.4
+            },
+            {
+              "name": "纠纷化解",
+              "score": 85
+            },
+            {
+              "name": "综合评价",
+              "score": 85.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "万古镇": {
+        "unit": {
+          "name": "万古镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 85.4,
+          "rank": 13,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "执法案卷要素不全",
+          "hotspot": "万古片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 84.2
+            },
+            {
+              "name": "行政执法",
+              "score": 84.7
+            },
+            {
+              "name": "纠纷化解",
+              "score": 85.4
+            },
+            {
+              "name": "综合评价",
+              "score": 85.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "石马镇": {
+        "unit": {
+          "name": "石马镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 84.2,
+          "rank": 14,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0,
+          "highRiskIssue": "纠纷化解回访不及时",
+          "hotspot": "石马片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 83.6
+            },
+            {
+              "name": "行政执法",
+              "score": 84.2
+            },
+            {
+              "name": "纠纷化解",
+              "score": 85
+            },
+            {
+              "name": "综合评价",
+              "score": 85.2
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "回龙镇": {
+        "unit": {
+          "name": "回龙镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 83.6,
+          "rank": 15,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.2,
+          "highRiskIssue": "重大决策程序材料缺失",
+          "hotspot": "回龙片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 83.6
+            },
+            {
+              "name": "行政执法",
+              "score": 84.3
+            },
+            {
+              "name": "纠纷化解",
+              "score": 85.2
+            },
+            {
+              "name": "综合评价",
+              "score": 82.6
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [
+          {
+            "id": 13,
+            "unit": "回龙镇",
+            "period": "2026-12",
+            "reason": "决策后评估材料上传不完整",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "重大行政决策程序材料不完整，每件次扣0.1分",
+            "related_type": "决策文件",
+            "related_no": "JC-2026-002",
+            "related_title": "大足区综合交通运输“十五五”发展规划",
+            "occurred_at": "2026-12-05"
+          }
+        ],
+        "tasks": []
+      },
+      "高坪镇": {
+        "unit": {
+          "name": "高坪镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 83.4,
+          "rank": 16,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.2,
+          "highRiskIssue": "行政检查记录不规范",
+          "hotspot": "高坪片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 84
+            },
+            {
+              "name": "行政执法",
+              "score": 84.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 81.8
+            },
+            {
+              "name": "综合评价",
+              "score": 82.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "拾万镇": {
+        "unit": {
+          "name": "拾万镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 83.1,
+          "rank": 17,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.1,
+          "highRiskIssue": "合同逾期备案",
+          "hotspot": "拾万片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 84.3
+            },
+            {
+              "name": "行政执法",
+              "score": 81.7
+            },
+            {
+              "name": "纠纷化解",
+              "score": 82.3
+            },
+            {
+              "name": "综合评价",
+              "score": 83.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "宝兴镇": {
+        "unit": {
+          "name": "宝兴镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 82.8,
+          "rank": 18,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.3,
+          "highRiskIssue": "调解员在线使用率低",
+          "hotspot": "宝兴片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 81.6
+            },
+            {
+              "name": "行政执法",
+              "score": 82.1
+            },
+            {
+              "name": "纠纷化解",
+              "score": 82.8
+            },
+            {
+              "name": "综合评价",
+              "score": 83.3
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "金山镇": {
+        "unit": {
+          "name": "金山镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 82.1,
+          "rank": 19,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0,
+          "highRiskIssue": "罚没收入异常波动",
+          "hotspot": "金山片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 81.5
+            },
+            {
+              "name": "行政执法",
+              "score": 82.1
+            },
+            {
+              "name": "纠纷化解",
+              "score": 82.9
+            },
+            {
+              "name": "综合评价",
+              "score": 83.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "高升镇": {
+        "unit": {
+          "name": "高升镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 81.9,
+          "rank": 20,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.2,
+          "highRiskIssue": "行政检查计划外检查",
+          "hotspot": "高升片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 81.9
+            },
+            {
+              "name": "行政执法",
+              "score": 82.6
+            },
+            {
+              "name": "纠纷化解",
+              "score": 83.5
+            },
+            {
+              "name": "综合评价",
+              "score": 80.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "珠溪镇": {
+        "unit": {
+          "name": "珠溪镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 81.6,
+          "rank": 21,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "行政执法培训未完成",
+          "hotspot": "珠溪片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 82.2
+            },
+            {
+              "name": "行政执法",
+              "score": 83
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80
+            },
+            {
+              "name": "综合评价",
+              "score": 81.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "雍溪镇": {
+        "unit": {
+          "name": "雍溪镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 80.8,
+          "rank": 22,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": 0.1,
+          "highRiskIssue": "纠纷工单超期",
+          "hotspot": "雍溪片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 82
+            },
+            {
+              "name": "行政执法",
+              "score": 79.4
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80
+            },
+            {
+              "name": "综合评价",
+              "score": 80.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "铁山镇": {
+        "unit": {
+          "name": "铁山镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 80.4,
+          "rank": 23,
+          "total": 27,
+          "light": "yellow",
+          "lightLabel": "合格",
+          "change": -0.1,
+          "highRiskIssue": "规范性文件未及时清理",
+          "hotspot": "铁山片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 79.2
+            },
+            {
+              "name": "行政执法",
+              "score": 79.7
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80.4
+            },
+            {
+              "name": "综合评价",
+              "score": 80.9
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "国梁镇": {
+        "unit": {
+          "name": "国梁镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 79.8,
+          "rank": 24,
+          "total": 27,
+          "light": "red",
+          "lightLabel": "不合格",
+          "change": -0.4,
+          "highRiskIssue": "行政处罚案卷不合格",
+          "hotspot": "国梁片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 79.2
+            },
+            {
+              "name": "行政执法",
+              "score": 79.8
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80.6
+            },
+            {
+              "name": "综合评价",
+              "score": 80.8
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "季家镇": {
+        "unit": {
+          "name": "季家镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 79.2,
+          "rank": 25,
+          "total": 27,
+          "light": "red",
+          "lightLabel": "不合格",
+          "change": -0.3,
+          "highRiskIssue": "合同应审未审",
+          "hotspot": "季家片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 79.2
+            },
+            {
+              "name": "行政执法",
+              "score": 79.9
+            },
+            {
+              "name": "纠纷化解",
+              "score": 80.8
+            },
+            {
+              "name": "综合评价",
+              "score": 78.2
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 23,
+            "unit": "季家镇",
+            "category": "决策文件",
+            "record_no": "ZD-2026-031",
+            "title": "季家镇场镇管理办法",
+            "status": "待整改",
+            "issue": "逾期备案",
+            "occurred_at": "2026-12-01"
+          },
+          {
+            "id": 24,
+            "unit": "季家镇",
+            "category": "合同",
+            "record_no": "HT-2026-141",
+            "title": "季家镇农村道路维护合同",
+            "status": "未备案",
+            "issue": "合同未按期备案",
+            "occurred_at": "2026-12-01"
+          }
+        ],
+        "groupedTraces": {
+          "决策文件": [
+            {
+              "id": 23,
+              "unit": "季家镇",
+              "category": "决策文件",
+              "record_no": "ZD-2026-031",
+              "title": "季家镇场镇管理办法",
+              "status": "待整改",
+              "issue": "逾期备案",
+              "occurred_at": "2026-12-01"
+            }
+          ],
+          "合同": [
+            {
+              "id": 24,
+              "unit": "季家镇",
+              "category": "合同",
+              "record_no": "HT-2026-141",
+              "title": "季家镇农村道路维护合同",
+              "status": "未备案",
+              "issue": "合同未按期备案",
+              "occurred_at": "2026-12-01"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 18,
+            "unit": "季家镇",
+            "period": "2026-12",
+            "reason": "规范性文件逾期备案",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "不按规定向人大和政府报备，每件次扣0.1分",
+            "related_type": "制度文件",
+            "related_no": "ZD-2026-031",
+            "related_title": "季家镇场镇管理办法",
+            "occurred_at": "2026-12-01"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 12,
+            "unit": "季家镇",
+            "category": "决策类",
+            "issue": "规范性文件逾期备案",
+            "deadline": "2026-12-26",
+            "status": "整改中",
+            "progress": 50,
+            "guide": "《行政规范性文件备案工作指引》"
+          }
+        ]
+      },
+      "龙石镇": {
+        "unit": {
+          "name": "龙石镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 78.6,
+          "rank": 26,
+          "total": 27,
+          "light": "red",
+          "lightLabel": "不合格",
+          "change": -0.2,
+          "highRiskIssue": "行政检查频次异常",
+          "hotspot": "龙石片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 79.2
+            },
+            {
+              "name": "行政执法",
+              "score": 80
+            },
+            {
+              "name": "纠纷化解",
+              "score": 77
+            },
+            {
+              "name": "综合评价",
+              "score": 78.1
+            }
+          ]
+        },
+        "traces": [],
+        "groupedTraces": {},
+        "records": [],
+        "tasks": []
+      },
+      "古龙镇": {
+        "unit": {
+          "name": "古龙镇",
+          "unitType": "town",
+          "typeLabel": "镇街",
+          "score": 77.9,
+          "rank": 27,
+          "total": 27,
+          "light": "red",
+          "lightLabel": "不合格",
+          "change": -0.5,
+          "highRiskIssue": "纠纷积压化解滞后",
+          "hotspot": "古龙片区",
+          "dimensions": [
+            {
+              "name": "制度管理",
+              "score": 79.1
+            },
+            {
+              "name": "行政执法",
+              "score": 76.5
+            },
+            {
+              "name": "纠纷化解",
+              "score": 77.1
+            },
+            {
+              "name": "综合评价",
+              "score": 77.9
+            }
+          ]
+        },
+        "traces": [
+          {
+            "id": 22,
+            "unit": "古龙镇",
+            "category": "执法案卷",
+            "record_no": "ZF-2026-121",
+            "title": "古龙镇行政检查案卷",
+            "status": "基本合格",
+            "issue": "记录不够规范",
+            "occurred_at": "2026-12-07"
+          },
+          {
+            "id": 21,
+            "unit": "古龙镇",
+            "category": "纠纷工单",
+            "record_no": "JF-2026-044",
+            "title": "古龙镇邻里排水纠纷工单",
+            "status": "超期",
+            "issue": "3件工单超期未化解",
+            "occurred_at": "2026-12-02"
+          }
+        ],
+        "groupedTraces": {
+          "执法案卷": [
+            {
+              "id": 22,
+              "unit": "古龙镇",
+              "category": "执法案卷",
+              "record_no": "ZF-2026-121",
+              "title": "古龙镇行政检查案卷",
+              "status": "基本合格",
+              "issue": "记录不够规范",
+              "occurred_at": "2026-12-07"
+            }
+          ],
+          "纠纷工单": [
+            {
+              "id": 21,
+              "unit": "古龙镇",
+              "category": "纠纷工单",
+              "record_no": "JF-2026-044",
+              "title": "古龙镇邻里排水纠纷工单",
+              "status": "超期",
+              "issue": "3件工单超期未化解",
+              "occurred_at": "2026-12-02"
+            }
+          ]
+        },
+        "records": [
+          {
+            "id": 17,
+            "unit": "古龙镇",
+            "period": "2026-12",
+            "reason": "3件纠纷工单超期未化解",
+            "points": -0.1,
+            "record_type": "扣分",
+            "basis": "矛盾纠纷积压，化解滞后，每件扣0.05分",
+            "related_type": "纠纷工单",
+            "related_no": "JF-2026-044",
+            "related_title": "邻里排水纠纷工单",
+            "occurred_at": "2026-12-02"
+          }
+        ],
+        "tasks": [
+          {
+            "id": 11,
+            "unit": "古龙镇",
+            "category": "纠纷类",
+            "issue": "3件纠纷工单超期未化解",
+            "deadline": "2026-12-24",
+            "status": "整改中",
+            "progress": 35,
+            "guide": "《矛盾纠纷工单化解流程及模板》"
+          }
+        ]
+      }
+    },
+    "publicity": {
+      "rules": [
+        {
+          "id": 1,
+          "unit_type": "通用",
+          "category": "行政决策制度管理",
+          "item": "规范性文件管理",
+          "standard": "按规定履行制定、备案、公开、清理程序",
+          "deduct_standard": "未落实管理要求每件次扣0.1分；不执行法定程序、未通过备案审查等每件次扣0.2分",
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "unit_type": "通用",
+          "category": "行政决策制度管理",
+          "item": "重大行政决策管理",
+          "standard": "按目录执行并履行公众参与、专家论证、风险评估、合法性审查、集体讨论程序",
+          "deduct_standard": "不按规定申报计划、不执行法定程序、不按审查建议修改的，每件次扣0.1分",
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "unit_type": "通用",
+          "category": "行政决策制度管理",
+          "item": "政府合同管理",
+          "standard": "落实合法性审查、备案、风险预警响应全生命周期管理",
+          "deduct_standard": "未备案、未审查、未在5个工作日内响应预警等每件次扣0.05分；重大合同未备案等每件次扣0.1分",
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "unit_type": "通用",
+          "category": "行政决策制度管理",
+          "item": "其他涉法事务管理",
+          "standard": "梳理用法事项清单、明确管理专员、法律顾问合同备案",
+          "deduct_standard": "未按要求落实的每项扣0.1分",
+          "sort_order": 4
+        },
+        {
+          "id": 5,
+          "unit_type": "镇街",
+          "category": "行政执法办案监督",
+          "item": "执法要素",
+          "standard": "行政执法人员按要求完成培训考试，事项认领调整及时公示",
+          "deduct_standard": "未完成培训考试每人次扣0.03分；公示不及时每项每次扣0.1分",
+          "sort_order": 5
+        },
+        {
+          "id": 6,
+          "unit_type": "部门",
+          "category": "行政执法办案监督",
+          "item": "执法要素",
+          "standard": "行政执法人员按要求完成培训考试，事项认领调整及时公示",
+          "deduct_standard": "未完成培训考试每人次扣0.02分；公示不及时每项每次扣0.1分",
+          "sort_order": 6
+        },
+        {
+          "id": 7,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "检查计划统筹",
+          "standard": "计划任务完成率100%，统筹涉企检查计划并及时报送台账",
+          "deduct_standard": "完成率每低2%扣0.02分；未统筹计划每次扣0.1分；计划外检查每次扣0.5分",
+          "sort_order": 7
+        },
+        {
+          "id": 8,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "任务归并管理",
+          "standard": "执行“综合查一次”计划，开展任务归并",
+          "deduct_standard": "未进行任务归并的，每件次扣0.1分",
+          "sort_order": 8
+        },
+        {
+          "id": 9,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "未调用信用模型风险监测",
+          "standard": "“信用+执法”综合场景实施率达到100%",
+          "deduct_standard": "实施率每低2%扣0.02分；部门按调用次数分档扣分",
+          "sort_order": 9
+        },
+        {
+          "id": 10,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "行政处罚案卷评查",
+          "standard": "办案数据及时录入，案卷评查合格",
+          "deduct_standard": "错误率每高于平均水平1%扣0.01分；不合格案件每件次扣0.3分",
+          "sort_order": 10
+        },
+        {
+          "id": 11,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "行政检查频次监管",
+          "standard": "涉企日常检查不超过规定频次",
+          "deduct_standard": "高于规定频次的，每项次扣0.1分",
+          "sort_order": 11
+        },
+        {
+          "id": 12,
+          "unit_type": "通用",
+          "category": "行政执法办案监督",
+          "item": "执法不规范监管",
+          "standard": "落实检查计划审批、出具检查通知书、行政检查规范率达标",
+          "deduct_standard": "未落实每件次扣0.01分；被制发监督文书、通报的按层级扣分；规范率每低2%扣0.02分",
+          "sort_order": 12
+        },
+        {
+          "id": 13,
+          "unit_type": "通用",
+          "category": "矛盾纠纷多元化解",
+          "item": "民事纠纷调处",
+          "standard": "调解力指数不低于全区平均水平，调解员登录使用“重庆调解在线”",
+          "deduct_standard": "调解力指数每低1个百分点扣0.05分；当季未登录每人次扣0.1分",
+          "sort_order": 13
+        },
+        {
+          "id": 14,
+          "unit_type": "通用",
+          "category": "矛盾纠纷多元化解",
+          "item": "行政争议化解",
+          "standard": "依法履行法律文书，负责人按要求出庭应诉，案件及时录入平台",
+          "deduct_standard": "被纠错、败诉、未履行、未出庭每件扣0.5分；被制发监督文书、未及时录入每件扣0.2分",
+          "sort_order": 14
+        }
+      ],
+      "records": [
+        {
+          "id": 1,
+          "unit": "区城市管理局",
+          "period": "2026-12",
+          "reason": "2起涉企检查未按要求扫码入企",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "未落实检查计划审批或未出具行政检查通知书，每件次扣0.01分；被制发监督意见书每件次扣0.1分",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-018",
+          "related_title": "2起涉企检查未按要求扫码入企",
+          "occurred_at": "2026-12-19"
+        },
+        {
+          "id": 5,
+          "unit": "龙水镇",
+          "period": "2026-12",
+          "reason": "行政处罚案卷要式要件缺失",
+          "points": -0.3,
+          "record_type": "扣分",
+          "basis": "不合格案件每件次扣0.3分",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-017",
+          "related_title": "行政处罚案卷要式要件缺失",
+          "occurred_at": "2026-12-19"
+        },
+        {
+          "id": 2,
+          "unit": "区城市管理局",
+          "period": "2026-12",
+          "reason": "罚没收入环比异常增长待核实",
+          "points": -0.2,
+          "record_type": "扣分",
+          "basis": "执法不规范监管，被制发行政执法监督决定书每件次扣0.2分",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-015",
+          "related_title": "罚没收入环比异常增长",
+          "occurred_at": "2026-12-18"
+        },
+        {
+          "id": 3,
+          "unit": "区应急局",
+          "period": "2026-12",
+          "reason": "同一检查对象季度检查超频次",
+          "points": -0.2,
+          "record_type": "扣分",
+          "basis": "本单位涉企日常检查高于规定频次的，每项次扣0.1分",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-016",
+          "related_title": "同一检查对象季度检查超频次",
+          "occurred_at": "2026-12-18"
+        },
+        {
+          "id": 4,
+          "unit": "区农业农村委",
+          "period": "2026-12",
+          "reason": "2件行政处罚案件超期未办结",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "行政处罚案件未按规定期限办结的，每件次扣0.05分",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-013",
+          "related_title": "2件行政处罚案件超期未办结",
+          "occurred_at": "2026-12-16"
+        },
+        {
+          "id": 6,
+          "unit": "区交通运输委",
+          "period": "2026-12",
+          "reason": "合同履约风险预警响应超期",
+          "points": -0.05,
+          "record_type": "扣分",
+          "basis": "未在5个工作日内响应风险预警信息，每件次扣0.05分",
+          "related_type": "合同",
+          "related_no": "HT-2026-102",
+          "related_title": "大足区国省道日常养护工程合同",
+          "occurred_at": "2026-12-15"
+        },
+        {
+          "id": 7,
+          "unit": "区卫生健康委",
+          "period": "2026-12",
+          "reason": "医疗设备采购合同履约跟踪不到位",
+          "points": -0.05,
+          "record_type": "扣分",
+          "basis": "政府合同未按要求落实全生命周期管理，每件次扣0.05分",
+          "related_type": "合同",
+          "related_no": "HT-2026-103",
+          "related_title": "区妇幼保健院医疗设备采购合同",
+          "occurred_at": "2026-12-14"
+        },
+        {
+          "id": 8,
+          "unit": "区住房城乡建委",
+          "period": "2026-12",
+          "reason": "安置房建设项目合同工期延误",
+          "points": -0.05,
+          "record_type": "扣分",
+          "basis": "未在5个工作日内响应风险预警信息，每件次扣0.05分",
+          "related_type": "合同",
+          "related_no": "HT-2026-105",
+          "related_title": "大足区安置房建设项目施工合同",
+          "occurred_at": "2026-12-12"
+        },
+        {
+          "id": 9,
+          "unit": "龙岗街道",
+          "period": "2026-12",
+          "reason": "社区养老服务合同条款变更未及时备案",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "未按规定备案，每件次扣0.05分；重大合同未备案每件次扣0.1分",
+          "related_type": "合同",
+          "related_no": "HT-2026-106",
+          "related_title": "龙岗街道社区养老服务项目合同",
+          "occurred_at": "2026-12-10"
+        },
+        {
+          "id": 11,
+          "unit": "区市场监管局",
+          "period": "2026-12",
+          "reason": "联合检查与信用执法成效突出",
+          "points": 0.6,
+          "record_type": "加分",
+          "basis": "“信用+执法”综合场景实施率排名前列，形成可复制经验",
+          "related_type": "执法案卷",
+          "related_no": "ZF-2026-101",
+          "related_title": "“信用+执法”联合检查典型案例",
+          "occurred_at": "2026-12-09"
+        },
+        {
+          "id": 10,
+          "unit": "龙岗街道",
+          "period": "2026-12",
+          "reason": "规范性文件报备及公开工作成效突出",
+          "points": 0.5,
+          "record_type": "加分",
+          "basis": "行政规范性文件管理工作获区级通报表扬",
+          "related_type": "制度文件",
+          "related_no": "ZD-2026-012",
+          "related_title": "龙岗街道规范性文件管理工作台账",
+          "occurred_at": "2026-12-08"
+        },
+        {
+          "id": 12,
+          "unit": "龙水镇",
+          "period": "2026-12",
+          "reason": "重大决策未上传专家论证意见",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "重大行政决策不执行法定程序，每件次扣0.1分",
+          "related_type": "决策文件",
+          "related_no": "JC-2026-006",
+          "related_title": "大足区“十五五”农业农村现代化规划",
+          "occurred_at": "2026-12-06"
+        },
+        {
+          "id": 13,
+          "unit": "回龙镇",
+          "period": "2026-12",
+          "reason": "决策后评估材料上传不完整",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "重大行政决策程序材料不完整，每件次扣0.1分",
+          "related_type": "决策文件",
+          "related_no": "JC-2026-002",
+          "related_title": "大足区综合交通运输“十五五”发展规划",
+          "occurred_at": "2026-12-05"
+        },
+        {
+          "id": 14,
+          "unit": "龙水镇",
+          "period": "2026-12",
+          "reason": "2件纠纷工单化解滞后",
+          "points": -0.05,
+          "record_type": "扣分",
+          "basis": "矛盾纠纷化解滞后，每件扣0.05分",
+          "related_type": "纠纷工单",
+          "related_no": "JF-2026-031",
+          "related_title": "物业费纠纷工单",
+          "occurred_at": "2026-12-04"
+        },
+        {
+          "id": 15,
+          "unit": "城南片区开发平台",
+          "period": "2026-12",
+          "reason": "1份合同应审未审",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "政府合同未按要求提请合法性审查，每件次扣0.05分",
+          "related_type": "合同",
+          "related_no": "CJ-2026-002",
+          "related_title": "城南片区道路配套工程合同",
+          "occurred_at": "2026-12-03"
+        },
+        {
+          "id": 16,
+          "unit": "城南片区开发平台",
+          "period": "2026-12",
+          "reason": "2份合同备案逾期",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "重大合同未按规定备案，每件次扣0.1分",
+          "related_type": "合同",
+          "related_no": "CJ-2026-001",
+          "related_title": "城南片区安置房配套项目合同",
+          "occurred_at": "2026-12-03"
+        },
+        {
+          "id": 17,
+          "unit": "古龙镇",
+          "period": "2026-12",
+          "reason": "3件纠纷工单超期未化解",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "矛盾纠纷积压，化解滞后，每件扣0.05分",
+          "related_type": "纠纷工单",
+          "related_no": "JF-2026-044",
+          "related_title": "邻里排水纠纷工单",
+          "occurred_at": "2026-12-02"
+        },
+        {
+          "id": 18,
+          "unit": "季家镇",
+          "period": "2026-12",
+          "reason": "规范性文件逾期备案",
+          "points": -0.1,
+          "record_type": "扣分",
+          "basis": "不按规定向人大和政府报备，每件次扣0.1分",
+          "related_type": "制度文件",
+          "related_no": "ZD-2026-031",
+          "related_title": "季家镇场镇管理办法",
+          "occurred_at": "2026-12-01"
+        }
+      ]
+    },
+    "risk": {
+      "issues": [
+        {
+          "id": 1,
+          "issue_type": "高频法治问题",
+          "name": "行政检查未扫码入企、记录不规范",
+          "count": 18,
+          "trend": "较上期 -12%",
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "issue_type": "高频法治问题",
+          "name": "政府合同备案逾期、应审未审",
+          "count": 12,
+          "trend": "较上期 -8%",
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "issue_type": "高频法治问题",
+          "name": "行政处罚案卷要素不全",
+          "count": 9,
+          "trend": "较上期 -25%",
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "issue_type": "高频法治问题",
+          "name": "纠纷工单化解滞后",
+          "count": 7,
+          "trend": "较上期 +16%",
+          "sort_order": 4
+        },
+        {
+          "id": 5,
+          "issue_type": "高频法治问题",
+          "name": "重大决策后评估逾期",
+          "count": 4,
+          "trend": "较上期 -20%",
+          "sort_order": 5
+        }
+      ],
+      "hotspots": [
+        {
+          "id": 6,
+          "issue_type": "事件高发点位",
+          "name": "龙岗街道",
+          "count": 12,
+          "trend": "较上期 -10%",
+          "sort_order": 1
+        },
+        {
+          "id": 7,
+          "issue_type": "事件高发点位",
+          "name": "龙水镇",
+          "count": 9,
+          "trend": "较上期 -18%",
+          "sort_order": 2
+        },
+        {
+          "id": 8,
+          "issue_type": "事件高发点位",
+          "name": "棠香街道",
+          "count": 8,
+          "trend": "较上期 +4%",
+          "sort_order": 3
+        },
+        {
+          "id": 9,
+          "issue_type": "事件高发点位",
+          "name": "邮亭镇",
+          "count": 6,
+          "trend": "较上期 -14%",
+          "sort_order": 4
+        },
+        {
+          "id": 10,
+          "issue_type": "事件高发点位",
+          "name": "万古镇",
+          "count": 5,
+          "trend": "较上期 -22%",
+          "sort_order": 5
+        }
+      ],
+      "briefings": [
+        {
+          "id": 1,
+          "period": "2026年12月",
+          "title": "法治政府建设阶段性工作简报（2026年第12期）",
+          "summary": "全区法治建设综合得分稳步提升，执法规范化水平持续向好，合同备案和纠纷化解仍需重点关注。",
+          "content": "一、总体情况：全区法治建设平均得分88.6分，较上期提升0.8分。绿灯单位18个、黄灯单位19个、红灯单位4个。\\n二、主要成效：行政检查规范率提升至96.5%，行政检查总数月度趋势平稳；行政复议纠错量同比下降3件。\\n三、突出问题：政府合同备案逾期、应审未审问题仍然存在；部分镇街纠纷工单化解滞后。\\n四、下一步建议：一是强化合同全生命周期管理，落实5个工作日预警响应机制；二是加强行政检查计划统筹和扫码入企监督；三是建立纠纷工单超期预警和提级办理机制。",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": 2,
+          "period": "2026年11月",
+          "title": "法治政府建设阶段性工作简报（2026年第11期）",
+          "summary": " “信用+执法”综合场景实施率提升，行政检查频次管控初见成效。",
+          "content": "本期重点分析行政检查频次和联合检查情况。全区联合检查率87.3%，较上期提升6.4个百分点；“信用+执法”综合场景实施率94.2%。部分单位仍存在同一对象重复检查问题，建议完善检查计划统筹和任务归并机制。",
+          "published_at": "2026-11-20"
+        },
+        {
+          "id": 3,
+          "period": "2026年10月",
+          "title": "法治政府建设阶段性工作简报（2026年第10期）",
+          "summary": "矛盾纠纷多元化解质效总体平稳，调解力指数平均水平86.4分。",
+          "content": "本期重点分析民事纠纷调处情况。全区调解案件总数5862件，调解协议履行率95.8%。龙岗街道、棠香街道、龙水镇调解力指数排名前三，个别镇街调解员在线使用率偏低。",
+          "published_at": "2026-10-22"
+        }
+      ]
+    },
+    "rectification": {
+      "tasks": [
+        {
+          "id": 8,
+          "unit": "龙岗街道",
+          "category": "决策类",
+          "issue": "社区养老服务合同条款变更未及时备案",
+          "deadline": "2026-12-22",
+          "status": "已销号",
+          "progress": 100,
+          "guide": "《政府合同变更备案操作说明》"
+        },
+        {
+          "id": 6,
+          "unit": "区交通运输委",
+          "category": "决策类",
+          "issue": "合同履约风险预警响应超期",
+          "deadline": "2026-12-23",
+          "status": "整改中",
+          "progress": 70,
+          "guide": "《政府合同履约风险响应工作指引》"
+        },
+        {
+          "id": 13,
+          "unit": "龙水镇",
+          "category": "纠纷类",
+          "issue": "2件物业费纠纷工单化解滞后",
+          "deadline": "2026-12-23",
+          "status": "已销号",
+          "progress": 100,
+          "guide": "《物业纠纷多元化解工作指引》"
+        },
+        {
+          "id": 3,
+          "unit": "区应急局",
+          "category": "执法类",
+          "issue": "同一检查对象季度检查超频次",
+          "deadline": "2026-12-24",
+          "status": "逾期",
+          "progress": 20,
+          "guide": "《行政检查频次管控制度》"
+        },
+        {
+          "id": 11,
+          "unit": "古龙镇",
+          "category": "纠纷类",
+          "issue": "3件纠纷工单超期未化解",
+          "deadline": "2026-12-24",
+          "status": "整改中",
+          "progress": 35,
+          "guide": "《矛盾纠纷工单化解流程及模板》"
+        },
+        {
+          "id": 1,
+          "unit": "区城市管理局",
+          "category": "执法类",
+          "issue": "2起涉企检查未按要求扫码入企",
+          "deadline": "2026-12-25",
+          "status": "整改中",
+          "progress": 60,
+          "guide": "《涉企行政检查扫码入企操作指引》"
+        },
+        {
+          "id": 9,
+          "unit": "龙水镇",
+          "category": "决策类",
+          "issue": "重大决策未上传专家论证意见",
+          "deadline": "2026-12-25",
+          "status": "整改中",
+          "progress": 50,
+          "guide": "《重大行政决策程序材料清单》"
+        },
+        {
+          "id": 4,
+          "unit": "区农业农村委",
+          "category": "执法类",
+          "issue": "2件行政处罚案件超期未办结",
+          "deadline": "2026-12-26",
+          "status": "整改中",
+          "progress": 55,
+          "guide": "《行政处罚案件办理期限提醒机制》"
+        },
+        {
+          "id": 7,
+          "unit": "区卫生健康委",
+          "category": "决策类",
+          "issue": "医疗设备采购合同履约跟踪不到位",
+          "deadline": "2026-12-26",
+          "status": "整改中",
+          "progress": 45,
+          "guide": "《政府合同全生命周期管理模板》"
+        },
+        {
+          "id": 12,
+          "unit": "季家镇",
+          "category": "决策类",
+          "issue": "规范性文件逾期备案",
+          "deadline": "2026-12-26",
+          "status": "整改中",
+          "progress": 50,
+          "guide": "《行政规范性文件备案工作指引》"
+        },
+        {
+          "id": 5,
+          "unit": "龙水镇",
+          "category": "执法类",
+          "issue": "行政处罚案卷要式要件缺失",
+          "deadline": "2026-12-27",
+          "status": "整改中",
+          "progress": 65,
+          "guide": "《行政处罚案卷评查标准及模板》"
+        },
+        {
+          "id": 2,
+          "unit": "区城市管理局",
+          "category": "执法类",
+          "issue": "罚没收入环比异常增长需核查",
+          "deadline": "2026-12-28",
+          "status": "整改中",
+          "progress": 40,
+          "guide": "《罚没收入异常核查工作模板》"
+        },
+        {
+          "id": 10,
+          "unit": "城南片区开发平台",
+          "category": "决策类",
+          "issue": "1份合同应审未审、2份合同备案逾期",
+          "deadline": "2026-12-30",
+          "status": "逾期",
+          "progress": 15,
+          "guide": "《政府合同合法性审查与备案指引》"
+        }
+      ],
+      "summary": {
+        "total": 13,
+        "done": 2,
+        "overdue": 2,
+        "byCategory": {
+          "决策类": 6,
+          "执法类": 5,
+          "纠纷类": 2
+        }
+      }
+    }
+  }
+}

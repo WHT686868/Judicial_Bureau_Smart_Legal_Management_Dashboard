@@ -1,0 +1,776 @@
+{
+  "overview": {
+    "dispute": {
+      "civil": {
+        "org_total": {
+          "id": 1,
+          "section": "civil",
+          "item_key": "org_total",
+          "label": "调解组织数",
+          "value": 326,
+          "unit": "个",
+          "sort_order": 1
+        },
+        "mediator_total": {
+          "id": 2,
+          "section": "civil",
+          "item_key": "mediator_total",
+          "label": "调解人员数",
+          "value": 2148,
+          "unit": "人",
+          "sort_order": 2
+        },
+        "org_industry": {
+          "id": 3,
+          "section": "civil",
+          "item_key": "org_industry",
+          "label": "行专调解机构数",
+          "value": 42,
+          "unit": "个",
+          "sort_order": 3
+        },
+        "org_commercial": {
+          "id": 4,
+          "section": "civil",
+          "item_key": "org_commercial",
+          "label": "商事调解机构数",
+          "value": 8,
+          "unit": "个",
+          "sort_order": 4
+        },
+        "case_total": {
+          "id": 5,
+          "section": "civil",
+          "item_key": "case_total",
+          "label": "调解案件总数",
+          "value": 5862,
+          "unit": "件",
+          "sort_order": 5
+        },
+        "case_people": {
+          "id": 6,
+          "section": "civil",
+          "item_key": "case_people",
+          "label": "人民调解案件数",
+          "value": 4380,
+          "unit": "件",
+          "sort_order": 6
+        },
+        "case_industry": {
+          "id": 7,
+          "section": "civil",
+          "item_key": "case_industry",
+          "label": "行专调解案件数",
+          "value": 1482,
+          "unit": "件",
+          "sort_order": 7
+        },
+        "platform_total": {
+          "id": 8,
+          "section": "civil",
+          "item_key": "platform_total",
+          "label": "协同平台推送案件数",
+          "value": 1625,
+          "unit": "件",
+          "sort_order": 8
+        },
+        "mediation_index": {
+          "id": 9,
+          "section": "civil",
+          "item_key": "mediation_index",
+          "label": "调解力指数平均数",
+          "value": 86.4,
+          "unit": "分",
+          "sort_order": 9
+        }
+      },
+      "admin": {
+        "admin_received": {
+          "id": 10,
+          "section": "admin",
+          "item_key": "admin_received",
+          "label": "行政复议接收案件量",
+          "value": 268,
+          "unit": "件",
+          "sort_order": 1
+        },
+        "admin_accepted": {
+          "id": 11,
+          "section": "admin",
+          "item_key": "admin_accepted",
+          "label": "行政复议受理案件数",
+          "value": 236,
+          "unit": "件",
+          "sort_order": 2
+        },
+        "admin_corrected": {
+          "id": 12,
+          "section": "admin",
+          "item_key": "admin_corrected",
+          "label": "行政复议纠错量",
+          "value": 18,
+          "unit": "件",
+          "sort_order": 3
+        },
+        "litigation_received": {
+          "id": 13,
+          "section": "admin",
+          "item_key": "litigation_received",
+          "label": "行政应诉案件接收",
+          "value": 86,
+          "unit": "件",
+          "sort_order": 4
+        }
+      },
+      "extra": {
+        "source": [
+          {
+            "name": "当事人申请",
+            "value": 3210,
+            "extra": "占比54.8%"
+          },
+          {
+            "name": "调委会主动调解",
+            "value": 1896,
+            "extra": "占比32.3%"
+          },
+          {
+            "name": "其他部门委托移送",
+            "value": 756,
+            "extra": "占比12.9%"
+          }
+        ],
+        "platform": [
+          {
+            "name": "三级治理中心",
+            "value": 682,
+            "extra": "已办结612件"
+          },
+          {
+            "name": "综治中心",
+            "value": 514,
+            "extra": "已办结468件"
+          },
+          {
+            "name": "社会矛盾多元化解平台",
+            "value": 429,
+            "extra": "已办结391件"
+          }
+        ],
+        "orgType": [
+          {
+            "name": "人民调解组织",
+            "value": 276,
+            "extra": "覆盖村（社区）及重点行业"
+          },
+          {
+            "name": "行业性专业性调解组织",
+            "value": 42,
+            "extra": "医疗、物业、劳动等领域"
+          },
+          {
+            "name": "商事调解机构",
+            "value": 8,
+            "extra": "服务园区企业商事纠纷"
+          }
+        ],
+        "mediationTown": [
+          {
+            "name": "龙岗街道",
+            "value": 92.1,
+            "extra": "调解组织28个 / 调解员162人"
+          },
+          {
+            "name": "棠香街道",
+            "value": 90.6,
+            "extra": "调解组织24个 / 调解员148人"
+          },
+          {
+            "name": "龙水镇",
+            "value": 89.4,
+            "extra": "调解组织26个 / 调解员156人"
+          },
+          {
+            "name": "宝顶镇",
+            "value": 88.2,
+            "extra": "调解组织18个 / 调解员102人"
+          },
+          {
+            "name": "中敖镇",
+            "value": 87.5,
+            "extra": "调解组织17个 / 调解员98人"
+          },
+          {
+            "name": "三驱镇",
+            "value": 86.9,
+            "extra": "调解组织16个 / 调解员94人"
+          },
+          {
+            "name": "智凤街道",
+            "value": 86.1,
+            "extra": "调解组织15个 / 调解员88人"
+          },
+          {
+            "name": "邮亭镇",
+            "value": 85.4,
+            "extra": "调解组织14个 / 调解员82人"
+          },
+          {
+            "name": "万古镇",
+            "value": 84.8,
+            "extra": "调解组织14个 / 调解员80人"
+          },
+          {
+            "name": "石马镇",
+            "value": 83.7,
+            "extra": "调解组织13个 / 调解员76人"
+          },
+          {
+            "name": "回龙镇",
+            "value": 82.6,
+            "extra": "调解组织12个 / 调解员72人"
+          },
+          {
+            "name": "高升镇",
+            "value": 81.2,
+            "extra": "调解组织12个 / 调解员68人"
+          }
+        ],
+        "mediationOrg": [
+          {
+            "name": "龙岗街道人民调解委员会",
+            "value": 386,
+            "extra": "调解员24人"
+          },
+          {
+            "name": "棠香街道人民调解委员会",
+            "value": 342,
+            "extra": "调解员21人"
+          },
+          {
+            "name": "区物业纠纷人民调解委员会",
+            "value": 268,
+            "extra": "调解员16人"
+          },
+          {
+            "name": "区劳动争议人民调解委员会",
+            "value": 236,
+            "extra": "调解员14人"
+          },
+          {
+            "name": "龙水镇人民调解委员会",
+            "value": 214,
+            "extra": "调解员18人"
+          }
+        ],
+        "mediationPerson": [
+          {
+            "name": "张某某",
+            "value": 126,
+            "extra": "龙岗街道人民调解委员会"
+          },
+          {
+            "name": "李某某",
+            "value": 112,
+            "extra": "棠香街道人民调解委员会"
+          },
+          {
+            "name": "王某某",
+            "value": 98,
+            "extra": "区物业纠纷人民调解委员会"
+          },
+          {
+            "name": "陈某某",
+            "value": 91,
+            "extra": "区劳动争议人民调解委员会"
+          },
+          {
+            "name": "刘某某",
+            "value": 86,
+            "extra": "龙水镇人民调解委员会"
+          }
+        ],
+        "civilCase": [
+          {
+            "name": "物业纠纷",
+            "value": 986,
+            "extra": "化解率96.2%"
+          },
+          {
+            "name": "劳动争议",
+            "value": 842,
+            "extra": "化解率94.8%"
+          },
+          {
+            "name": "婚姻家庭纠纷",
+            "value": 768,
+            "extra": "化解率97.1%"
+          },
+          {
+            "name": "邻里纠纷",
+            "value": 694,
+            "extra": "化解率98.0%"
+          },
+          {
+            "name": "合同纠纷",
+            "value": 582,
+            "extra": "化解率91.6%"
+          },
+          {
+            "name": "其他纠纷",
+            "value": 1990,
+            "extra": "化解率93.4%"
+          }
+        ]
+      },
+      "adminTrend": [
+        {
+          "month": "2026-07",
+          "received": 38,
+          "accepted": 34,
+          "corrected": 3,
+          "litigation": 12
+        },
+        {
+          "month": "2026-08",
+          "received": 42,
+          "accepted": 38,
+          "corrected": 4,
+          "litigation": 14
+        },
+        {
+          "month": "2026-09",
+          "received": 40,
+          "accepted": 35,
+          "corrected": 2,
+          "litigation": 15
+        },
+        {
+          "month": "2026-10",
+          "received": 46,
+          "accepted": 41,
+          "corrected": 3,
+          "litigation": 13
+        },
+        {
+          "month": "2026-11",
+          "received": 48,
+          "accepted": 42,
+          "corrected": 2,
+          "litigation": 16
+        },
+        {
+          "month": "2026-12",
+          "received": 54,
+          "accepted": 46,
+          "corrected": 4,
+          "litigation": 16
+        }
+      ]
+    }
+  },
+  "dispute": {
+    "civil": {
+      "stats": {
+        "org_total": {
+          "id": 1,
+          "section": "civil",
+          "item_key": "org_total",
+          "label": "调解组织数",
+          "value": 326,
+          "unit": "个",
+          "sort_order": 1
+        },
+        "mediator_total": {
+          "id": 2,
+          "section": "civil",
+          "item_key": "mediator_total",
+          "label": "调解人员数",
+          "value": 2148,
+          "unit": "人",
+          "sort_order": 2
+        },
+        "org_industry": {
+          "id": 3,
+          "section": "civil",
+          "item_key": "org_industry",
+          "label": "行专调解机构数",
+          "value": 42,
+          "unit": "个",
+          "sort_order": 3
+        },
+        "org_commercial": {
+          "id": 4,
+          "section": "civil",
+          "item_key": "org_commercial",
+          "label": "商事调解机构数",
+          "value": 8,
+          "unit": "个",
+          "sort_order": 4
+        },
+        "case_total": {
+          "id": 5,
+          "section": "civil",
+          "item_key": "case_total",
+          "label": "调解案件总数",
+          "value": 5862,
+          "unit": "件",
+          "sort_order": 5
+        },
+        "case_people": {
+          "id": 6,
+          "section": "civil",
+          "item_key": "case_people",
+          "label": "人民调解案件数",
+          "value": 4380,
+          "unit": "件",
+          "sort_order": 6
+        },
+        "case_industry": {
+          "id": 7,
+          "section": "civil",
+          "item_key": "case_industry",
+          "label": "行专调解案件数",
+          "value": 1482,
+          "unit": "件",
+          "sort_order": 7
+        },
+        "platform_total": {
+          "id": 8,
+          "section": "civil",
+          "item_key": "platform_total",
+          "label": "协同平台推送案件数",
+          "value": 1625,
+          "unit": "件",
+          "sort_order": 8
+        },
+        "mediation_index": {
+          "id": 9,
+          "section": "civil",
+          "item_key": "mediation_index",
+          "label": "调解力指数平均数",
+          "value": 86.4,
+          "unit": "分",
+          "sort_order": 9
+        }
+      },
+      "extra": {
+        "source": [
+          {
+            "name": "当事人申请",
+            "value": 3210,
+            "extra": "占比54.8%"
+          },
+          {
+            "name": "调委会主动调解",
+            "value": 1896,
+            "extra": "占比32.3%"
+          },
+          {
+            "name": "其他部门委托移送",
+            "value": 756,
+            "extra": "占比12.9%"
+          }
+        ],
+        "platform": [
+          {
+            "name": "三级治理中心",
+            "value": 682,
+            "extra": "已办结612件"
+          },
+          {
+            "name": "综治中心",
+            "value": 514,
+            "extra": "已办结468件"
+          },
+          {
+            "name": "社会矛盾多元化解平台",
+            "value": 429,
+            "extra": "已办结391件"
+          }
+        ],
+        "org_type": [
+          {
+            "name": "人民调解组织",
+            "value": 276,
+            "extra": "覆盖村（社区）及重点行业"
+          },
+          {
+            "name": "行业性专业性调解组织",
+            "value": 42,
+            "extra": "医疗、物业、劳动等领域"
+          },
+          {
+            "name": "商事调解机构",
+            "value": 8,
+            "extra": "服务园区企业商事纠纷"
+          }
+        ],
+        "mediation_town": [
+          {
+            "name": "龙岗街道",
+            "value": 92.1,
+            "extra": "调解组织28个 / 调解员162人"
+          },
+          {
+            "name": "棠香街道",
+            "value": 90.6,
+            "extra": "调解组织24个 / 调解员148人"
+          },
+          {
+            "name": "龙水镇",
+            "value": 89.4,
+            "extra": "调解组织26个 / 调解员156人"
+          },
+          {
+            "name": "宝顶镇",
+            "value": 88.2,
+            "extra": "调解组织18个 / 调解员102人"
+          },
+          {
+            "name": "中敖镇",
+            "value": 87.5,
+            "extra": "调解组织17个 / 调解员98人"
+          },
+          {
+            "name": "三驱镇",
+            "value": 86.9,
+            "extra": "调解组织16个 / 调解员94人"
+          },
+          {
+            "name": "智凤街道",
+            "value": 86.1,
+            "extra": "调解组织15个 / 调解员88人"
+          },
+          {
+            "name": "邮亭镇",
+            "value": 85.4,
+            "extra": "调解组织14个 / 调解员82人"
+          },
+          {
+            "name": "万古镇",
+            "value": 84.8,
+            "extra": "调解组织14个 / 调解员80人"
+          },
+          {
+            "name": "石马镇",
+            "value": 83.7,
+            "extra": "调解组织13个 / 调解员76人"
+          },
+          {
+            "name": "回龙镇",
+            "value": 82.6,
+            "extra": "调解组织12个 / 调解员72人"
+          },
+          {
+            "name": "高升镇",
+            "value": 81.2,
+            "extra": "调解组织12个 / 调解员68人"
+          }
+        ],
+        "mediation_org": [
+          {
+            "name": "龙岗街道人民调解委员会",
+            "value": 386,
+            "extra": "调解员24人"
+          },
+          {
+            "name": "棠香街道人民调解委员会",
+            "value": 342,
+            "extra": "调解员21人"
+          },
+          {
+            "name": "区物业纠纷人民调解委员会",
+            "value": 268,
+            "extra": "调解员16人"
+          },
+          {
+            "name": "区劳动争议人民调解委员会",
+            "value": 236,
+            "extra": "调解员14人"
+          },
+          {
+            "name": "龙水镇人民调解委员会",
+            "value": 214,
+            "extra": "调解员18人"
+          }
+        ],
+        "mediation_person": [
+          {
+            "name": "张某某",
+            "value": 126,
+            "extra": "龙岗街道人民调解委员会"
+          },
+          {
+            "name": "李某某",
+            "value": 112,
+            "extra": "棠香街道人民调解委员会"
+          },
+          {
+            "name": "王某某",
+            "value": 98,
+            "extra": "区物业纠纷人民调解委员会"
+          },
+          {
+            "name": "陈某某",
+            "value": 91,
+            "extra": "区劳动争议人民调解委员会"
+          },
+          {
+            "name": "刘某某",
+            "value": 86,
+            "extra": "龙水镇人民调解委员会"
+          }
+        ],
+        "civil_case": [
+          {
+            "name": "物业纠纷",
+            "value": 986,
+            "extra": "化解率96.2%"
+          },
+          {
+            "name": "劳动争议",
+            "value": 842,
+            "extra": "化解率94.8%"
+          },
+          {
+            "name": "婚姻家庭纠纷",
+            "value": 768,
+            "extra": "化解率97.1%"
+          },
+          {
+            "name": "邻里纠纷",
+            "value": 694,
+            "extra": "化解率98.0%"
+          },
+          {
+            "name": "合同纠纷",
+            "value": 582,
+            "extra": "化解率91.6%"
+          },
+          {
+            "name": "其他纠纷",
+            "value": 1990,
+            "extra": "化解率93.4%"
+          }
+        ]
+      }
+    },
+    "admin": {
+      "stats": {
+        "admin_received": {
+          "id": 10,
+          "section": "admin",
+          "item_key": "admin_received",
+          "label": "行政复议接收案件量",
+          "value": 268,
+          "unit": "件",
+          "sort_order": 1
+        },
+        "admin_accepted": {
+          "id": 11,
+          "section": "admin",
+          "item_key": "admin_accepted",
+          "label": "行政复议受理案件数",
+          "value": 236,
+          "unit": "件",
+          "sort_order": 2
+        },
+        "admin_corrected": {
+          "id": 12,
+          "section": "admin",
+          "item_key": "admin_corrected",
+          "label": "行政复议纠错量",
+          "value": 18,
+          "unit": "件",
+          "sort_order": 3
+        },
+        "litigation_received": {
+          "id": 13,
+          "section": "admin",
+          "item_key": "litigation_received",
+          "label": "行政应诉案件接收",
+          "value": 86,
+          "unit": "件",
+          "sort_order": 4
+        }
+      },
+      "monthly": [
+        {
+          "month": "2026-07",
+          "received": 38,
+          "accepted": 34,
+          "corrected": 3,
+          "litigation": 12
+        },
+        {
+          "month": "2026-08",
+          "received": 42,
+          "accepted": 38,
+          "corrected": 4,
+          "litigation": 14
+        },
+        {
+          "month": "2026-09",
+          "received": 40,
+          "accepted": 35,
+          "corrected": 2,
+          "litigation": 15
+        },
+        {
+          "month": "2026-10",
+          "received": 46,
+          "accepted": 41,
+          "corrected": 3,
+          "litigation": 13
+        },
+        {
+          "month": "2026-11",
+          "received": 48,
+          "accepted": 42,
+          "corrected": 2,
+          "litigation": 16
+        },
+        {
+          "month": "2026-12",
+          "received": 54,
+          "accepted": 46,
+          "corrected": 4,
+          "litigation": 16
+        }
+      ],
+      "cases": [
+        {
+          "title": "某公司不服市场监管行政处罚案",
+          "result": "维持",
+          "status": "已办结",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "某自然人申请政府信息公开案",
+          "result": "确认违法",
+          "status": "已办结",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "某企业不服环保处罚案",
+          "result": "调解和解",
+          "status": "已办结",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "某职工不服工伤认定案",
+          "result": "撤销重作",
+          "status": "审理中",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "某合作社不服土地处罚案",
+          "result": "维持",
+          "status": "已办结",
+          "date": "2026-11-22"
+        }
+      ]
+    }
+  }
+}

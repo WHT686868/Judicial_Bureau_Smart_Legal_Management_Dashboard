@@ -1,0 +1,2208 @@
+{
+  "overview": {
+    "governance": {
+      "stats": {
+        "affair": [
+          {
+            "id": 11,
+            "module": "affair",
+            "item_key": "affair_major_act",
+            "item_name": "重大行政行为审查",
+            "value": 46,
+            "unit": "件",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 1
+          },
+          {
+            "id": 12,
+            "module": "affair",
+            "item_key": "affair_dispute",
+            "item_name": "矛盾纠纷化解",
+            "value": 182,
+            "unit": "件",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 2
+          },
+          {
+            "id": 13,
+            "module": "affair",
+            "item_key": "affair_meeting",
+            "item_name": "参加列席会议",
+            "value": 28,
+            "unit": "次",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 3
+          },
+          {
+            "id": 14,
+            "module": "affair",
+            "item_key": "affair_consult",
+            "item_name": "法律咨询",
+            "value": 326,
+            "unit": "次",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 4
+          },
+          {
+            "id": 15,
+            "module": "affair",
+            "item_key": "affair_petition",
+            "item_name": "信访",
+            "value": 64,
+            "unit": "件",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 5
+          },
+          {
+            "id": 16,
+            "module": "affair",
+            "item_key": "affair_agency",
+            "item_name": "专项代理",
+            "value": 38,
+            "unit": "件",
+            "hint": "复议/诉讼/仲裁/非诉",
+            "sub_values": {
+              "复议": 18,
+              "诉讼": 11,
+              "民商事仲裁": 4,
+              "非诉": 5
+            },
+            "sort_order": 6
+          },
+          {
+            "id": 17,
+            "module": "affair",
+            "item_key": "affair_publicity",
+            "item_name": "法制宣传",
+            "value": 52,
+            "unit": "场",
+            "hint": "本年度",
+            "sub_values": null,
+            "sort_order": 7
+          }
+        ],
+        "contract": [
+          {
+            "id": 8,
+            "module": "contract",
+            "item_key": "contract_review",
+            "item_name": "合同合法性审查",
+            "value": 268,
+            "unit": "份",
+            "hint": "本年度审查数量",
+            "sub_values": null,
+            "sort_order": 1
+          },
+          {
+            "id": 9,
+            "module": "contract",
+            "item_key": "contract_filing",
+            "item_name": "合同备案",
+            "value": 214,
+            "unit": "份",
+            "hint": "本年度备案数量",
+            "sub_values": null,
+            "sort_order": 2
+          },
+          {
+            "id": 10,
+            "module": "contract",
+            "item_key": "contract_risk",
+            "item_name": "履约风险预警",
+            "value": 9,
+            "unit": "条",
+            "hint": "当前未闭环预警",
+            "sub_values": null,
+            "sort_order": 3
+          }
+        ],
+        "decision": [
+          {
+            "id": 5,
+            "module": "decision",
+            "item_key": "decision_directory",
+            "item_name": "决策事项目录制定公开",
+            "value": 12,
+            "unit": "项",
+            "hint": "纳入目录的文件数",
+            "sub_values": null,
+            "sort_order": 1
+          },
+          {
+            "id": 6,
+            "module": "decision",
+            "item_key": "decision_procedure",
+            "item_name": "决策事项程序",
+            "value": 9,
+            "unit": "项",
+            "hint": "本年度已完成重大决策程序",
+            "sub_values": null,
+            "sort_order": 2
+          },
+          {
+            "id": 7,
+            "module": "decision",
+            "item_key": "decision_evaluation",
+            "item_name": "决策后评估",
+            "value": 7,
+            "unit": "份",
+            "hint": "上传的评估报告数",
+            "sub_values": null,
+            "sort_order": 3
+          }
+        ],
+        "doc": [
+          {
+            "id": 1,
+            "module": "doc",
+            "item_key": "doc_make",
+            "item_name": "文件制定",
+            "value": 36,
+            "unit": "件",
+            "hint": "本年度文件制定数量",
+            "sub_values": null,
+            "sort_order": 1
+          },
+          {
+            "id": 2,
+            "module": "doc",
+            "item_key": "doc_record",
+            "item_name": "文件备案",
+            "value": 128,
+            "unit": "件",
+            "hint": "现行有效文件数",
+            "sub_values": null,
+            "sort_order": 2
+          },
+          {
+            "id": 3,
+            "module": "doc",
+            "item_key": "doc_public",
+            "item_name": "文件公开",
+            "value": 128,
+            "unit": "件",
+            "hint": "现行有效文件数",
+            "sub_values": null,
+            "sort_order": 3
+          },
+          {
+            "id": 4,
+            "module": "doc",
+            "item_key": "doc_clean",
+            "item_name": "文件清理",
+            "value": 14,
+            "unit": "件",
+            "hint": "本年度废止失效文件数",
+            "sub_values": null,
+            "sort_order": 4
+          }
+        ]
+      },
+      "contractRiskRank": [
+        {
+          "name": "区城市管理局",
+          "value": 1
+        },
+        {
+          "name": "区交通运输委",
+          "value": 1
+        },
+        {
+          "name": "区卫生健康委",
+          "value": 1
+        },
+        {
+          "name": "区教委",
+          "value": 1
+        },
+        {
+          "name": "区住房城乡建委",
+          "value": 1
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": 1,
+        "event_no": "SJ-2026-021",
+        "title": "重大行政决策程序材料缺失预警",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "龙水镇",
+        "level": "橙色",
+        "status": "处置中",
+        "occurred_at": "2026-12-20 09:20",
+        "content": "大足区“十五五”农业农村现代化规划缺少专家论证意见，系统自动提醒承办单位补充材料。",
+        "timeline": [
+          {
+            "time": "12-20 09:20",
+            "node": "系统识别",
+            "status": "完成",
+            "note": "比对决策程序材料清单，发现缺少专家论证意见"
+          },
+          {
+            "time": "12-20 09:35",
+            "node": "推送承办单位",
+            "status": "完成",
+            "note": "已推送至龙水镇及承办科室工作台"
+          },
+          {
+            "time": "12-20 10:10",
+            "node": "单位响应",
+            "status": "进行中",
+            "note": "正在联系专家补充论证"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "event_no": "SJ-2026-020",
+        "title": "决策后评估到期提醒",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "区交通运输委",
+        "level": "黄色",
+        "status": "待处置",
+        "occurred_at": "2026-12-20 08:45",
+        "content": "大足区2026年重点民生实事项目实施满6个月，评估报告尚未上传，请按期完成决策后评估。",
+        "timeline": [
+          {
+            "time": "12-20 08:45",
+            "node": "系统识别",
+            "status": "完成",
+            "note": "实施满6个月自动触发评估提醒"
+          },
+          {
+            "time": "12-20 08:50",
+            "node": "推送承办单位",
+            "status": "完成",
+            "note": "已推送至区交通运输委"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "event_no": "SJ-2026-019",
+        "title": "规范性文件备案超期提醒",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "季家镇",
+        "level": "橙色",
+        "status": "待处置",
+        "occurred_at": "2026-12-19 17:10",
+        "content": "季家镇场镇管理办法印发后超过规定期限未向区人大和区政府报备。",
+        "timeline": [
+          {
+            "time": "12-19 17:10",
+            "node": "系统识别",
+            "status": "完成",
+            "note": "比对规范性文件发文台账与备案台账"
+          },
+          {
+            "time": "12-19 17:15",
+            "node": "推送承办单位",
+            "status": "完成",
+            "note": "已向季家镇发出备案提醒"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "event_no": "SJ-2026-016",
+        "title": "2起涉企检查未扫码入企",
+        "category": "行政执法",
+        "source": "执法监督平台",
+        "unit": "区城市管理局",
+        "level": "橙色",
+        "status": "待处置",
+        "occurred_at": "2026-12-19 15:20",
+        "content": "执法监督平台比对发现2起行政检查未执行扫码入企要求。",
+        "timeline": [
+          {
+            "time": "12-19 15:20",
+            "node": "平台预警",
+            "status": "完成",
+            "note": "自动比对检查记录与扫码记录"
+          },
+          {
+            "time": "12-19 15:30",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "已推送至区城市管理局"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "event_no": "SJ-2026-018",
+        "title": "重大决策公众参与程序待完善",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "回龙镇",
+        "level": "黄色",
+        "status": "已办结",
+        "occurred_at": "2026-12-19 11:05",
+        "content": "回龙镇某专项规划公众意见采纳情况说明内容不完整，经提醒已补充公开。",
+        "timeline": [
+          {
+            "time": "12-19 11:05",
+            "node": "系统识别",
+            "status": "完成",
+            "note": "程序材料完整性校验未通过"
+          },
+          {
+            "time": "12-19 11:20",
+            "node": "推送承办单位",
+            "status": "完成",
+            "note": "推送至回龙镇"
+          },
+          {
+            "time": "12-19 15:40",
+            "node": "整改闭环",
+            "status": "完成",
+            "note": "已补充公众意见采纳情况说明并公开"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "event_no": "SJ-2026-014",
+        "title": "行政处罚案卷评查不合格",
+        "category": "行政执法",
+        "source": "案卷评查系统",
+        "unit": "龙水镇",
+        "level": "黄色",
+        "status": "处置中",
+        "occurred_at": "2026-12-19 10:05",
+        "content": "案卷评查发现询问笔录缺少执法人员签名、现场照片未标注拍摄时间等3项问题。",
+        "timeline": [
+          {
+            "time": "12-19 10:05",
+            "node": "评查识别",
+            "status": "完成",
+            "note": "案卷评查得分76分"
+          },
+          {
+            "time": "12-19 10:20",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "推送整改清单至龙水镇"
+          },
+          {
+            "time": "12-19 16:00",
+            "node": "单位整改",
+            "status": "进行中",
+            "note": "已重新整理案卷材料"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "event_no": "SJ-2026-013",
+        "title": "合同履约风险预警超期",
+        "category": "政府合同",
+        "source": "合同管理应用",
+        "unit": "龙岗街道",
+        "level": "橙色",
+        "status": "待处置",
+        "occurred_at": "2026-12-19 09:30",
+        "content": "社区养老服务项目合同条款变更未及时备案，风险预警超过5个工作日未处置。",
+        "timeline": [
+          {
+            "time": "12-19 09:30",
+            "node": "风险识别",
+            "status": "完成",
+            "note": "合同变更后30日内未备案"
+          },
+          {
+            "time": "12-19 09:40",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "已推送至龙岗街道"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "event_no": "SJ-2026-011",
+        "title": "物业费纠纷工单化解滞后",
+        "category": "矛盾纠纷",
+        "source": "社会矛盾多元化解平台",
+        "unit": "龙水镇",
+        "level": "黄色",
+        "status": "处置中",
+        "occurred_at": "2026-12-18 16:20",
+        "content": "某小区物业费纠纷工单超期2天未办结，涉及居民32户。",
+        "timeline": [
+          {
+            "time": "12-18 16:20",
+            "node": "超期预警",
+            "status": "完成",
+            "note": "工单办理时限已超期"
+          },
+          {
+            "time": "12-18 16:30",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "推送至龙水镇调解专班"
+          },
+          {
+            "time": "12-19 09:15",
+            "node": "联动调解",
+            "status": "进行中",
+            "note": "已组织第二轮调解"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "event_no": "SJ-2026-017",
+        "title": "行政决策风险评估报告预警",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "区交通运输委",
+        "level": "橙色",
+        "status": "处置中",
+        "occurred_at": "2026-12-18 15:30",
+        "content": "综合交通运输“十五五”发展规划缺少社会稳定风险评估报告。",
+        "timeline": [
+          {
+            "time": "12-18 15:30",
+            "node": "系统识别",
+            "status": "完成",
+            "note": "识别到风险评估材料缺失"
+          },
+          {
+            "time": "12-18 15:45",
+            "node": "推送承办单位",
+            "status": "完成",
+            "note": "推送至区交通运输委"
+          },
+          {
+            "time": "12-19 09:30",
+            "node": "单位响应",
+            "status": "进行中",
+            "note": "已启动风险评估补充工作"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "event_no": "SJ-2026-012",
+        "title": "医疗设备采购合同供应商延期交货",
+        "category": "政府合同",
+        "source": "合同管理应用",
+        "unit": "区卫生健康委",
+        "level": "黄色",
+        "status": "处置中",
+        "occurred_at": "2026-12-18 14:12",
+        "content": "合同约定交付日期已过，供应商仍未完成设备交付。",
+        "timeline": [
+          {
+            "time": "12-18 14:12",
+            "node": "风险识别",
+            "status": "完成",
+            "note": "比对合同交付节点与验收记录"
+          },
+          {
+            "time": "12-18 14:25",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "推送至区卫生健康委"
+          },
+          {
+            "time": "12-19 10:00",
+            "node": "单位响应",
+            "status": "进行中",
+            "note": "已发函催告供应商"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "event_no": "SJ-2026-015",
+        "title": "罚没收入环比异常增长",
+        "category": "行政执法",
+        "source": "执法监督平台",
+        "unit": "区城市管理局",
+        "level": "红色",
+        "status": "待处置",
+        "occurred_at": "2026-12-18 09:12",
+        "content": "11月罚没收入环比增长42.1%，触发异常监管预警。",
+        "timeline": [
+          {
+            "time": "12-18 09:12",
+            "node": "平台预警",
+            "status": "完成",
+            "note": "环比增幅超过阈值30%"
+          },
+          {
+            "time": "12-18 09:20",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "已推送至区城市管理局和财政部门"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "event_no": "SJ-2026-010",
+        "title": "劳动争议纠纷联动处置",
+        "category": "矛盾纠纷",
+        "source": "社会矛盾多元化解平台",
+        "unit": "棠香街道",
+        "level": "黄色",
+        "status": "已办结",
+        "occurred_at": "2026-12-17 10:40",
+        "content": "某企业欠薪纠纷涉及职工18人，经街道、人社联动调解已达成协议。",
+        "timeline": [
+          {
+            "time": "12-17 10:40",
+            "node": "案件受理",
+            "status": "完成",
+            "note": "当事人申请调解"
+          },
+          {
+            "time": "12-17 14:00",
+            "node": "联动调解",
+            "status": "完成",
+            "note": "街道、人社、工会联合调解"
+          },
+          {
+            "time": "12-18 11:20",
+            "node": "化解办结",
+            "status": "完成",
+            "note": "双方签订调解协议"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "event_no": "SJ-2026-009",
+        "title": "规范性文件清理结果公开",
+        "category": "规范性文件",
+        "source": "规范性文件管理系统",
+        "unit": "区司法局",
+        "level": "蓝色",
+        "status": "已办结",
+        "occurred_at": "2026-12-16 09:00",
+        "content": "2026年度行政规范性文件清理结果已公开，废止8件、宣布失效6件。",
+        "timeline": [
+          {
+            "time": "12-16 09:00",
+            "node": "清理完成",
+            "status": "完成",
+            "note": "清理报告经区政府审定"
+          },
+          {
+            "time": "12-16 10:00",
+            "node": "结果公开",
+            "status": "完成",
+            "note": "已在区政府门户网站公布"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "event_no": "SJ-2026-008",
+        "title": "重大合同未提请合法性审查",
+        "category": "政府合同",
+        "source": "合同管理应用",
+        "unit": "区应急局",
+        "level": "橙色",
+        "status": "处置中",
+        "occurred_at": "2026-12-15 11:30",
+        "content": "区应急指挥中心信息化建设项目合同已签订，但未提请合法性审查。",
+        "timeline": [
+          {
+            "time": "12-15 11:30",
+            "node": "风险识别",
+            "status": "完成",
+            "note": "合同台账与审查台账比对发现应审未审"
+          },
+          {
+            "time": "12-15 11:45",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "推送至区应急局"
+          },
+          {
+            "time": "12-16 09:00",
+            "node": "单位响应",
+            "status": "进行中",
+            "note": "已补提合法性审查申请"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "event_no": "SJ-2026-007",
+        "title": "涉企检查计划外检查",
+        "category": "行政执法",
+        "source": "执法监督平台",
+        "unit": "宝顶镇",
+        "level": "黄色",
+        "status": "已办结",
+        "occurred_at": "2026-12-14 14:30",
+        "content": "年度检查计划外开展检查1次，已补充说明并纳入下月计划统筹。",
+        "timeline": [
+          {
+            "time": "12-14 14:30",
+            "node": "平台预警",
+            "status": "完成",
+            "note": "比对计划台账与检查记录"
+          },
+          {
+            "time": "12-14 15:00",
+            "node": "推送单位",
+            "status": "完成",
+            "note": "推送至宝顶镇"
+          },
+          {
+            "time": "12-16 10:20",
+            "node": "整改闭环",
+            "status": "完成",
+            "note": "已补充情况说明并调整下月计划"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "event_no": "SJ-2026-006",
+        "title": "行政复议案件临近审理期限",
+        "category": "矛盾纠纷",
+        "source": "行政复议平台",
+        "unit": "区司法局",
+        "level": "黄色",
+        "status": "处置中",
+        "occurred_at": "2026-12-13 09:40",
+        "content": "2件行政复议案件距离审理期限不足5个工作日。",
+        "timeline": [
+          {
+            "time": "12-13 09:40",
+            "node": "期限预警",
+            "status": "完成",
+            "note": "系统自动提醒承办人"
+          },
+          {
+            "time": "12-14 10:00",
+            "node": "案件办理",
+            "status": "进行中",
+            "note": "正在起草复议决定书"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "event_no": "SJ-2026-005",
+        "title": "重大决策目录年度调整",
+        "category": "行政决策",
+        "source": "行政决策事件预警",
+        "unit": "区司法局",
+        "level": "蓝色",
+        "status": "已办结",
+        "occurred_at": "2026-12-12 10:15",
+        "content": "2026年度重大行政决策事项目录完成动态调整并公开。",
+        "timeline": [
+          {
+            "time": "12-12 10:15",
+            "node": "目录调整",
+            "status": "完成",
+            "note": "新增决策事项2项"
+          },
+          {
+            "time": "12-12 16:00",
+            "node": "目录公开",
+            "status": "完成",
+            "note": "已在区政府门户网站公开"
+          }
+        ]
+      }
+    ]
+  },
+  "governance": {
+    "doc": {
+      "stats": {
+        "doc_make": {
+          "id": 1,
+          "module": "doc",
+          "item_key": "doc_make",
+          "item_name": "文件制定",
+          "value": 36,
+          "unit": "件",
+          "hint": "本年度文件制定数量",
+          "sub_values": null,
+          "sort_order": 1
+        },
+        "doc_record": {
+          "id": 2,
+          "module": "doc",
+          "item_key": "doc_record",
+          "item_name": "文件备案",
+          "value": 128,
+          "unit": "件",
+          "hint": "现行有效文件数",
+          "sub_values": null,
+          "sort_order": 2
+        },
+        "doc_public": {
+          "id": 3,
+          "module": "doc",
+          "item_key": "doc_public",
+          "item_name": "文件公开",
+          "value": 128,
+          "unit": "件",
+          "hint": "现行有效文件数",
+          "sub_values": null,
+          "sort_order": 3
+        },
+        "doc_clean": {
+          "id": 4,
+          "module": "doc",
+          "item_key": "doc_clean",
+          "item_name": "文件清理",
+          "value": 14,
+          "unit": "件",
+          "hint": "本年度废止失效文件数",
+          "sub_values": null,
+          "sort_order": 4
+        }
+      },
+      "docs": [
+        {
+          "id": 3,
+          "doc_no": "大足府发〔2026〕5号",
+          "title": "大足区促进建筑业健康发展实施意见",
+          "year": 2026,
+          "status": "现行有效",
+          "issued_at": "2026-06-10",
+          "effective_at": "2026-07-01",
+          "summary": "支持建筑企业资质升级、绿色建筑发展和产业工人队伍建设。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2026-05-06",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2026-05-15",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-05-20",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 0,
+              "date": "",
+              "material": "会议纪要尚未归档",
+              "note": "已履行集体讨论，纪要待补充上传"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "doc_no": "大足府办发〔2026〕7号",
+          "title": "大足区公共数据授权运营管理办法（试行）",
+          "year": 2026,
+          "status": "现行有效",
+          "issued_at": "2026-05-22",
+          "effective_at": "2026-06-01",
+          "summary": "规范公共数据授权运营活动，明确授权程序、运营主体和安全管理要求。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2026-04-28",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2026-05-08",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-05-12",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-05-18",
+              "material": "区政府第73次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "doc_no": "大足府发〔2026〕3号",
+          "title": "大足区支持制造业高质量发展若干政策措施",
+          "year": 2026,
+          "status": "现行有效",
+          "issued_at": "2026-03-18",
+          "effective_at": "2026-04-01",
+          "summary": "从技术改造、数字化转型、企业梯度培育等方面提出12条支持措施。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2026-03-02",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2026-03-06",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-03-10",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-03-15",
+              "material": "区政府第68次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "doc_no": "大足府发〔2026〕1号",
+          "title": "大足区行政规范性文件制定管理办法",
+          "year": 2026,
+          "status": "现行有效",
+          "issued_at": "2026-01-15",
+          "effective_at": "2026-02-01",
+          "summary": "明确规范性文件立项、起草、审查、决定、公布和备案全流程管理要求。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2025-12-08",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2025-12-15",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-12-22",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-01-08",
+              "material": "区政府第64次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "doc_no": "大足府办发〔2025〕18号",
+          "title": "大足区农村宅基地审批管理实施细则",
+          "year": 2025,
+          "status": "现行有效",
+          "issued_at": "2025-10-20",
+          "effective_at": "2025-11-01",
+          "summary": "规范农村宅基地审批流程，明确镇街受理、部门联审和限时办结要求。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2025-09-18",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2025-09-25",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-09-30",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-10-12",
+              "material": "区政府第57次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "doc_no": "大足府发〔2025〕12号",
+          "title": "大足区推进全域旅游发展扶持办法",
+          "year": 2025,
+          "status": "现行有效",
+          "issued_at": "2025-08-12",
+          "effective_at": "2025-09-01",
+          "summary": "对文旅项目建设、品牌创建、乡村旅游发展等给予扶持。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2025-07-02",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2025-07-10",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-07-18",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-07-25",
+              "material": "区政府第51次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "doc_no": "大足府办发〔2025〕4号",
+          "title": "大足区食品安全事故应急预案",
+          "year": 2025,
+          "status": "现行有效",
+          "issued_at": "2025-04-10",
+          "effective_at": "2025-05-01",
+          "summary": "完善食品安全事故分级响应、应急处置和信息报告机制。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2025-03-06",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2025-03-14",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-03-20",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-03-28",
+              "material": "区政府第43次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "doc_no": "大足府发〔2025〕6号",
+          "title": "大足区支持商贸服务业纾困发展若干措施",
+          "year": 2025,
+          "status": "已废止",
+          "issued_at": "2025-02-18",
+          "effective_at": "2025-03-01",
+          "summary": "阶段性政策已到期，经评估予以废止。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2025-01-10",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2025-01-16",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-01-22",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-02-10",
+              "material": "区政府第40次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "doc_no": "大足府办发〔2024〕21号",
+          "title": "大足区烟花爆竹经营燃放管理规定",
+          "year": 2024,
+          "status": "已失效",
+          "issued_at": "2024-11-06",
+          "effective_at": "2024-12-01",
+          "summary": "有效期届满，已按要求公布失效。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2024-10-10",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2024-10-16",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2024-10-22",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2024-10-30",
+              "material": "区政府第36次常务会议纪要"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "doc_no": "大足府发〔2024〕9号",
+          "title": "大足区城区停车秩序管理办法",
+          "year": 2024,
+          "status": "已废止",
+          "issued_at": "2024-05-16",
+          "effective_at": "2024-06-01",
+          "summary": "已按清理要求废止，相关管理要求并入新的城市道路管理办法。",
+          "procedures": [
+            {
+              "name": "公开征求意见",
+              "done": 1,
+              "date": "2024-04-10",
+              "material": "征求意见稿及意见采纳情况说明"
+            },
+            {
+              "name": "公平竞争审查",
+              "done": 1,
+              "date": "2024-04-18",
+              "material": "公平竞争审查表"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2024-04-25",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2024-05-08",
+              "material": "区政府第29次常务会议纪要"
+            }
+          ]
+        }
+      ],
+      "cleanupReports": [
+        {
+          "id": 1,
+          "year": 2026,
+          "title": "大足区2026年度行政规范性文件清理报告",
+          "abolished": 8,
+          "invalidated": 6,
+          "published_at": "2026-11-28",
+          "summary": "对现行有效行政规范性文件开展全面清理，废止8件、宣布失效6件。",
+          "content": "按照《大足区行政规范性文件制定管理办法》要求，区司法局牵头组织对全区现行有效行政规范性文件进行清理。经部门自查、合法性审核和区政府审定，决定废止8件、宣布失效6件，保留128件。清理结果已在区政府门户网站公布。"
+        },
+        {
+          "id": 2,
+          "year": 2025,
+          "title": "大足区2025年度行政规范性文件清理报告",
+          "abolished": 5,
+          "invalidated": 9,
+          "published_at": "2025-12-05",
+          "summary": "重点清理与上位法不一致、不适应改革发展要求的文件。",
+          "content": "本次清理共审查文件142件，废止5件、宣布失效9件。其中，因上位法修改废止3件，因政策到期失效9件，因机构职能调整废止2件。"
+        },
+        {
+          "id": 3,
+          "year": 2024,
+          "title": "大足区2024年度行政规范性文件清理报告",
+          "abolished": 4,
+          "invalidated": 7,
+          "published_at": "2024-12-10",
+          "summary": "完成机构改革后规范性文件专项清理。",
+          "content": "结合机构改革和职能调整，对涉及原机构名称、职责表述的文件进行专项清理，共废止4件、宣布失效7件。"
+        }
+      ]
+    },
+    "decision": {
+      "stats": {
+        "decision_directory": {
+          "id": 5,
+          "module": "decision",
+          "item_key": "decision_directory",
+          "item_name": "决策事项目录制定公开",
+          "value": 12,
+          "unit": "项",
+          "hint": "纳入目录的文件数",
+          "sub_values": null,
+          "sort_order": 1
+        },
+        "decision_procedure": {
+          "id": 6,
+          "module": "decision",
+          "item_key": "decision_procedure",
+          "item_name": "决策事项程序",
+          "value": 9,
+          "unit": "项",
+          "hint": "本年度已完成重大决策程序",
+          "sub_values": null,
+          "sort_order": 2
+        },
+        "decision_evaluation": {
+          "id": 7,
+          "module": "decision",
+          "item_key": "decision_evaluation",
+          "item_name": "决策后评估",
+          "value": 7,
+          "unit": "份",
+          "hint": "上传的评估报告数",
+          "sub_values": null,
+          "sort_order": 3
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "item_no": "JC-2026-001",
+          "title": "大足区2026年重点民生实事项目",
+          "year": 2026,
+          "category": "民生保障",
+          "stage": "目录公开",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2025-12-10",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2025-12-16",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2025-12-20",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-12-26",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-01-06",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2026-09-30",
+          "eval_status": "待评估",
+          "eval_report": null,
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2026-01-10"
+        },
+        {
+          "id": 2,
+          "item_no": "JC-2026-002",
+          "title": "大足区综合交通运输“十五五”发展规划",
+          "year": 2026,
+          "category": "规划编制",
+          "stage": "程序履行",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2026-03-12",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2026-03-26",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 0,
+              "date": "",
+              "material": "风险评估报告未上传",
+              "note": "程序缺失：缺少风险评估材料"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-04-15",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-04-24",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2027-06-30",
+          "eval_status": "待评估",
+          "eval_report": null,
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2026-05-06"
+        },
+        {
+          "id": 6,
+          "item_no": "JC-2026-004",
+          "title": "大足区龙水湖片区综合开发方案",
+          "year": 2026,
+          "category": "城市建设",
+          "stage": "程序履行",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2026-05-10",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2026-05-18",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2026-05-24",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-06-02",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-06-12",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2026-12-31",
+          "eval_status": "待评估",
+          "eval_report": null,
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2026-06-20"
+        },
+        {
+          "id": 8,
+          "item_no": "JC-2026-006",
+          "title": "大足区“十五五”农业农村现代化规划",
+          "year": 2026,
+          "category": "农业农村",
+          "stage": "程序履行",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2026-06-02",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 0,
+              "date": "",
+              "material": "专家论证意见未上传",
+              "note": "程序缺失：缺少专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2026-06-18",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2026-06-26",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2026-07-06",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2027-09-30",
+          "eval_status": "待评估",
+          "eval_report": null,
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2026-07-12"
+        },
+        {
+          "id": 3,
+          "item_no": "JC-2025-006",
+          "title": "大足区城市更新专项行动方案",
+          "year": 2025,
+          "category": "城市建设",
+          "stage": "后评估",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2025-03-06",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2025-03-14",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2025-03-20",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-03-28",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-04-08",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2026-06-30",
+          "eval_status": "已完成",
+          "eval_report": "《大足区城市更新专项行动方案》实施后评估报告",
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2025-04-15"
+        },
+        {
+          "id": 4,
+          "item_no": "JC-2025-008",
+          "title": "大足区职业教育提质培优行动计划",
+          "year": 2025,
+          "category": "教育发展",
+          "stage": "后评估",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2025-05-08",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2025-05-16",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2025-05-22",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-05-30",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-06-10",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2026-08-31",
+          "eval_status": "已完成",
+          "eval_report": "《大足区职业教育提质培优行动计划》实施后评估报告",
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2025-06-18"
+        },
+        {
+          "id": 5,
+          "item_no": "JC-2025-010",
+          "title": "大足区石刻文化生态保护区建设规划",
+          "year": 2025,
+          "category": "文化旅游",
+          "stage": "程序履行",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2025-07-02",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2025-07-12",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2025-07-18",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-07-25",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 0,
+              "date": "",
+              "material": "集体讨论纪要未上传",
+              "note": "程序缺失：缺少集体讨论纪要"
+            }
+          ],
+          "eval_due_date": "2027-01-31",
+          "eval_status": "待评估",
+          "eval_report": null,
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2025-08-02"
+        },
+        {
+          "id": 7,
+          "item_no": "JC-2025-003",
+          "title": "大足区数字政府建设三年行动计划",
+          "year": 2025,
+          "category": "数字政府",
+          "stage": "后评估",
+          "procedures": [
+            {
+              "name": "公众参与",
+              "done": 1,
+              "date": "2025-01-08",
+              "material": "公众意见征集情况报告"
+            },
+            {
+              "name": "专家论证",
+              "done": 1,
+              "date": "2025-01-15",
+              "material": "专家论证意见"
+            },
+            {
+              "name": "风险评估",
+              "done": 1,
+              "date": "2025-01-20",
+              "material": "社会稳定风险评估报告"
+            },
+            {
+              "name": "合法性审查",
+              "done": 1,
+              "date": "2025-01-26",
+              "material": "合法性审查意见书"
+            },
+            {
+              "name": "集体讨论",
+              "done": 1,
+              "date": "2025-02-06",
+              "material": "区政府常务会议纪要"
+            }
+          ],
+          "eval_due_date": "2026-05-31",
+          "eval_status": "已提醒",
+          "eval_report": "《大足区数字政府建设三年行动计划》中期评估报告",
+          "official_url": "https://www.dazu.gov.cn/",
+          "published_at": "2025-02-12"
+        }
+      ],
+      "officialUrl": "https://www.dazu.gov.cn/"
+    },
+    "contract": {
+      "stats": {
+        "contract_review": {
+          "id": 8,
+          "module": "contract",
+          "item_key": "contract_review",
+          "item_name": "合同合法性审查",
+          "value": 268,
+          "unit": "份",
+          "hint": "本年度审查数量",
+          "sub_values": null,
+          "sort_order": 1
+        },
+        "contract_filing": {
+          "id": 9,
+          "module": "contract",
+          "item_key": "contract_filing",
+          "item_name": "合同备案",
+          "value": 214,
+          "unit": "份",
+          "hint": "本年度备案数量",
+          "sub_values": null,
+          "sort_order": 2
+        },
+        "contract_risk": {
+          "id": 10,
+          "module": "contract",
+          "item_key": "contract_risk",
+          "item_name": "履约风险预警",
+          "value": 9,
+          "unit": "条",
+          "hint": "当前未闭环预警",
+          "sub_values": null,
+          "sort_order": 3
+        }
+      },
+      "contracts": [
+        {
+          "id": 13,
+          "contract_no": "HT-2026-113",
+          "title": "大足高新区标准厂房租赁合同",
+          "department": "大足高新区平台",
+          "amount": 540,
+          "sign_date": "2026-09-02",
+          "review_status": "已审查",
+          "review_date": "2026-08-24",
+          "filing_status": "未备案",
+          "filing_date": null,
+          "risk_level": "低",
+          "risk_status": "已处置",
+          "risk_deadline": "2026-11-15",
+          "risk_note": "租金收缴提醒已办结"
+        },
+        {
+          "id": 11,
+          "contract_no": "HT-2026-111",
+          "title": "区应急指挥中心信息化建设项目合同",
+          "department": "区应急局",
+          "amount": 890,
+          "sign_date": "2026-08-10",
+          "review_status": "待审查",
+          "review_date": null,
+          "filing_status": "未备案",
+          "filing_date": null,
+          "risk_level": "中",
+          "risk_status": "待处置",
+          "risk_deadline": "2026-12-28",
+          "risk_note": "合同已签订但未提请合法性审查"
+        },
+        {
+          "id": 10,
+          "contract_no": "HT-2026-110",
+          "title": "龙水镇场镇道路提升改造合同",
+          "department": "龙水镇",
+          "amount": 760,
+          "sign_date": "2026-07-02",
+          "review_status": "已审查",
+          "review_date": "2026-06-22",
+          "filing_status": "已备案",
+          "filing_date": "2026-07-06",
+          "risk_level": "—",
+          "risk_status": "—",
+          "risk_deadline": null,
+          "risk_note": null
+        },
+        {
+          "id": 6,
+          "contract_no": "HT-2026-106",
+          "title": "龙岗街道社区养老服务项目合同",
+          "department": "龙岗街道",
+          "amount": 268,
+          "sign_date": "2026-06-08",
+          "review_status": "已审查",
+          "review_date": "2026-05-28",
+          "filing_status": "逾期备案",
+          "filing_date": "2026-07-02",
+          "risk_level": "中",
+          "risk_status": "待处置",
+          "risk_deadline": "2026-12-26",
+          "risk_note": "合同条款变更未及时备案"
+        },
+        {
+          "id": 9,
+          "contract_no": "HT-2026-109",
+          "title": "棠香街道老旧小区改造工程合同",
+          "department": "棠香街道",
+          "amount": 1120,
+          "sign_date": "2026-05-16",
+          "review_status": "已审查",
+          "review_date": "2026-05-06",
+          "filing_status": "已备案",
+          "filing_date": "2026-05-20",
+          "risk_level": "低",
+          "risk_status": "已处置",
+          "risk_deadline": "2026-11-20",
+          "risk_note": "施工扰民问题已协调解决"
+        },
+        {
+          "id": 12,
+          "contract_no": "HT-2026-112",
+          "title": "大足区农村饮水安全巩固提升工程合同",
+          "department": "区农业农村委",
+          "amount": 640,
+          "sign_date": "2026-04-28",
+          "review_status": "已审查",
+          "review_date": "2026-04-18",
+          "filing_status": "已备案",
+          "filing_date": "2026-05-06",
+          "risk_level": "—",
+          "risk_status": "—",
+          "risk_deadline": null,
+          "risk_note": null
+        },
+        {
+          "id": 3,
+          "contract_no": "HT-2026-103",
+          "title": "区妇幼保健院医疗设备采购合同",
+          "department": "区卫生健康委",
+          "amount": 486,
+          "sign_date": "2026-04-12",
+          "review_status": "已审查",
+          "review_date": "2026-04-02",
+          "filing_status": "已备案",
+          "filing_date": "2026-04-16",
+          "risk_level": "中",
+          "risk_status": "待处置",
+          "risk_deadline": "2026-12-22",
+          "risk_note": "供应商延期交货，履约保证金未及时追缴"
+        },
+        {
+          "id": 8,
+          "contract_no": "HT-2026-108",
+          "title": "大足区生态环境监测服务采购合同",
+          "department": "区生态环境局",
+          "amount": 418,
+          "sign_date": "2026-03-22",
+          "review_status": "已审查",
+          "review_date": "2026-03-12",
+          "filing_status": "已备案",
+          "filing_date": "2026-03-26",
+          "risk_level": "—",
+          "risk_status": "—",
+          "risk_deadline": null,
+          "risk_note": null
+        },
+        {
+          "id": 2,
+          "contract_no": "HT-2026-102",
+          "title": "大足区国省道日常养护工程合同",
+          "department": "区交通运输委",
+          "amount": 920,
+          "sign_date": "2026-03-06",
+          "review_status": "已审查",
+          "review_date": "2026-02-26",
+          "filing_status": "已备案",
+          "filing_date": "2026-03-10",
+          "risk_level": "中",
+          "risk_status": "处置中",
+          "risk_deadline": "2026-12-23",
+          "risk_note": "工程款支付进度与形象进度不匹配"
+        },
+        {
+          "id": 4,
+          "contract_no": "HT-2026-104",
+          "title": "大足区校园餐集中配送服务合同",
+          "department": "区教委",
+          "amount": 1320,
+          "sign_date": "2026-02-15",
+          "review_status": "已审查",
+          "review_date": "2026-02-06",
+          "filing_status": "已备案",
+          "filing_date": "2026-02-20",
+          "risk_level": "低",
+          "risk_status": "已处置",
+          "risk_deadline": "2026-11-30",
+          "risk_note": "季度考核已完成，整改事项已闭环"
+        },
+        {
+          "id": 7,
+          "contract_no": "HT-2026-107",
+          "title": "大足区智慧市场监管平台运维合同",
+          "department": "区市场监管局",
+          "amount": 356,
+          "sign_date": "2026-02-10",
+          "review_status": "已审查",
+          "review_date": "2026-02-02",
+          "filing_status": "已备案",
+          "filing_date": "2026-02-14",
+          "risk_level": "—",
+          "risk_status": "—",
+          "risk_deadline": null,
+          "risk_note": null
+        },
+        {
+          "id": 1,
+          "contract_no": "HT-2026-101",
+          "title": "大足区城区环卫作业服务外包合同",
+          "department": "区城市管理局",
+          "amount": 1680,
+          "sign_date": "2026-01-20",
+          "review_status": "已审查",
+          "review_date": "2026-01-12",
+          "filing_status": "已备案",
+          "filing_date": "2026-01-25",
+          "risk_level": "高",
+          "risk_status": "待处置",
+          "risk_deadline": "2026-12-18",
+          "risk_note": "履约验收滞后，季度考核未按期完成"
+        },
+        {
+          "id": 14,
+          "contract_no": "HT-2026-114",
+          "title": "双桥经开区污水处理运维合同",
+          "department": "双桥经开区平台",
+          "amount": 1280,
+          "sign_date": "2026-01-08",
+          "review_status": "已审查",
+          "review_date": "2025-12-28",
+          "filing_status": "已备案",
+          "filing_date": "2026-01-12",
+          "risk_level": "中",
+          "risk_status": "处置中",
+          "risk_deadline": "2026-12-24",
+          "risk_note": "出水指标月度考核存在波动"
+        },
+        {
+          "id": 5,
+          "contract_no": "HT-2026-105",
+          "title": "大足区安置房建设项目施工合同",
+          "department": "区住房城乡建委",
+          "amount": 3260,
+          "sign_date": "2025-12-18",
+          "review_status": "已审查",
+          "review_date": "2025-12-08",
+          "filing_status": "已备案",
+          "filing_date": "2025-12-22",
+          "risk_level": "高",
+          "risk_status": "处置中",
+          "risk_deadline": "2026-12-25",
+          "risk_note": "工期延误超过合同约定节点"
+        }
+      ],
+      "deptRiskRank": [
+        {
+          "name": "大足高新区平台",
+          "value": 1
+        },
+        {
+          "name": "区应急局",
+          "value": 1
+        },
+        {
+          "name": "龙岗街道",
+          "value": 1
+        },
+        {
+          "name": "棠香街道",
+          "value": 1
+        },
+        {
+          "name": "区卫生健康委",
+          "value": 1
+        },
+        {
+          "name": "区交通运输委",
+          "value": 1
+        },
+        {
+          "name": "区教委",
+          "value": 1
+        },
+        {
+          "name": "区城市管理局",
+          "value": 1
+        },
+        {
+          "name": "双桥经开区平台",
+          "value": 1
+        },
+        {
+          "name": "区住房城乡建委",
+          "value": 1
+        }
+      ]
+    },
+    "affair": {
+      "stats": {
+        "affair_major_act": {
+          "id": 11,
+          "module": "affair",
+          "item_key": "affair_major_act",
+          "item_name": "重大行政行为审查",
+          "value": 46,
+          "unit": "件",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 1
+        },
+        "affair_dispute": {
+          "id": 12,
+          "module": "affair",
+          "item_key": "affair_dispute",
+          "item_name": "矛盾纠纷化解",
+          "value": 182,
+          "unit": "件",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 2
+        },
+        "affair_meeting": {
+          "id": 13,
+          "module": "affair",
+          "item_key": "affair_meeting",
+          "item_name": "参加列席会议",
+          "value": 28,
+          "unit": "次",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 3
+        },
+        "affair_consult": {
+          "id": 14,
+          "module": "affair",
+          "item_key": "affair_consult",
+          "item_name": "法律咨询",
+          "value": 326,
+          "unit": "次",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 4
+        },
+        "affair_petition": {
+          "id": 15,
+          "module": "affair",
+          "item_key": "affair_petition",
+          "item_name": "信访",
+          "value": 64,
+          "unit": "件",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 5
+        },
+        "affair_agency": {
+          "id": 16,
+          "module": "affair",
+          "item_key": "affair_agency",
+          "item_name": "专项代理",
+          "value": 38,
+          "unit": "件",
+          "hint": "复议/诉讼/仲裁/非诉",
+          "sub_values": {
+            "复议": 18,
+            "诉讼": 11,
+            "民商事仲裁": 4,
+            "非诉": 5
+          },
+          "sort_order": 6
+        },
+        "affair_publicity": {
+          "id": 17,
+          "module": "affair",
+          "item_key": "affair_publicity",
+          "item_name": "法制宣传",
+          "value": 52,
+          "unit": "场",
+          "hint": "本年度",
+          "sub_values": null,
+          "sort_order": 7
+        }
+      },
+      "affairStats": [
+        {
+          "id": 1,
+          "category": "重大行政行为审查",
+          "value": 46,
+          "unit": "件",
+          "sub_values": null,
+          "sort_order": 1
+        },
+        {
+          "id": 2,
+          "category": "矛盾纠纷化解",
+          "value": 182,
+          "unit": "件",
+          "sub_values": null,
+          "sort_order": 2
+        },
+        {
+          "id": 3,
+          "category": "参加列席会议",
+          "value": 28,
+          "unit": "次",
+          "sub_values": null,
+          "sort_order": 3
+        },
+        {
+          "id": 4,
+          "category": "法律咨询",
+          "value": 326,
+          "unit": "次",
+          "sub_values": null,
+          "sort_order": 4
+        },
+        {
+          "id": 5,
+          "category": "信访",
+          "value": 64,
+          "unit": "件",
+          "sub_values": null,
+          "sort_order": 5
+        },
+        {
+          "id": 6,
+          "category": "专项代理",
+          "value": 38,
+          "unit": "件",
+          "sub_values": {
+            "复议": 18,
+            "诉讼": 11,
+            "民商事仲裁": 4,
+            "非诉": 5
+          },
+          "sort_order": 6
+        },
+        {
+          "id": 7,
+          "category": "法制宣传",
+          "value": 52,
+          "unit": "场",
+          "sub_values": null,
+          "sort_order": 7
+        }
+      ],
+      "items": [
+        {
+          "id": 8,
+          "category": "法律咨询",
+          "item_no": "SF-2026-008",
+          "title": "政府合同履约争议法律咨询",
+          "department": "区城市管理局",
+          "handler": "公职律师",
+          "status": "已办结",
+          "occurred_at": "2026-12-18",
+          "detail": "就合同解除条件和违约责任承担出具书面咨询意见。"
+        },
+        {
+          "id": 6,
+          "category": "参加列席会议",
+          "item_no": "SF-2026-006",
+          "title": "列席区政府第82次常务会议",
+          "department": "区政府办公室",
+          "handler": "法律事务科",
+          "status": "已办结",
+          "occurred_at": "2026-12-17",
+          "detail": "对会议审议的3项议题提出法律意见，均已记录在案。"
+        },
+        {
+          "id": 1,
+          "category": "重大行政行为审查",
+          "item_no": "SF-2026-001",
+          "title": "关于某产业扶持政策兑现方案的合法性审查",
+          "department": "区经济信息委",
+          "handler": "法律事务科",
+          "status": "已办结",
+          "occurred_at": "2026-12-16",
+          "detail": "审查认定政策兑现条件、申报程序符合规定，提出2条修改建议并采纳。"
+        },
+        {
+          "id": 4,
+          "category": "矛盾纠纷化解",
+          "item_no": "SF-2026-004",
+          "title": "某小区物业费纠纷联动化解",
+          "department": "棠香街道",
+          "handler": "调解专班",
+          "status": "已办结",
+          "occurred_at": "2026-12-15",
+          "detail": "组织街道、社区、物业和业主代表开展3轮调解，达成分期缴纳协议。"
+        },
+        {
+          "id": 9,
+          "category": "法律咨询",
+          "item_no": "SF-2026-009",
+          "title": "行政应诉答辩要点咨询",
+          "department": "区人力社保局",
+          "handler": "公职律师",
+          "status": "已办结",
+          "occurred_at": "2026-12-14",
+          "detail": "围绕工伤认定事实和程序合法性提供答辩建议。"
+        },
+        {
+          "id": 10,
+          "category": "信访",
+          "item_no": "SF-2026-010",
+          "title": "关于某项目征拆补偿的信访事项",
+          "department": "区信访办",
+          "handler": "法律事务科",
+          "status": "办理中",
+          "occurred_at": "2026-12-13",
+          "detail": "已导入法定途径处理，并同步提供法律释明材料。"
+        },
+        {
+          "id": 2,
+          "category": "重大行政行为审查",
+          "item_no": "SF-2026-002",
+          "title": "关于某片区土地征收补偿安置方案的审查",
+          "department": "区规划自然资源局",
+          "handler": "法律事务科",
+          "status": "办理中",
+          "occurred_at": "2026-12-12",
+          "detail": "重点审查补偿标准、安置方式和听证程序，正在征求法律顾问意见。"
+        },
+        {
+          "id": 5,
+          "category": "矛盾纠纷化解",
+          "item_no": "SF-2026-005",
+          "title": "某企业欠薪纠纷协调处置",
+          "department": "龙水镇",
+          "handler": "调解专班",
+          "status": "办理中",
+          "occurred_at": "2026-12-11",
+          "detail": "涉及职工42人，已启动人社、公安、镇街联动处置机制。"
+        },
+        {
+          "id": 11,
+          "category": "专项代理",
+          "item_no": "SF-2026-011",
+          "title": "某公司不服行政处罚申请行政复议代理",
+          "department": "区司法局",
+          "handler": "复议应诉科",
+          "status": "已办结",
+          "occurred_at": "2026-12-10",
+          "detail": "代理类型：复议。经审理维持原行政行为。"
+        },
+        {
+          "id": 7,
+          "category": "参加列席会议",
+          "item_no": "SF-2026-007",
+          "title": "列席区规资领域专题会议",
+          "department": "区规划自然资源局",
+          "handler": "法律事务科",
+          "status": "已办结",
+          "occurred_at": "2026-12-09",
+          "detail": "就历史遗留用地处置提出法律风险提示。"
+        },
+        {
+          "id": 12,
+          "category": "专项代理",
+          "item_no": "SF-2026-012",
+          "title": "某自然人诉区政府行政诉讼应诉代理",
+          "department": "区司法局",
+          "handler": "复议应诉科",
+          "status": "办理中",
+          "occurred_at": "2026-12-09",
+          "detail": "代理类型：诉讼。已完成证据提交和答辩状起草。"
+        },
+        {
+          "id": 3,
+          "category": "重大行政行为审查",
+          "item_no": "SF-2026-003",
+          "title": "关于某行政处罚裁量基准的审查",
+          "department": "区市场监管局",
+          "handler": "法律事务科",
+          "status": "已办结",
+          "occurred_at": "2026-12-08",
+          "detail": "裁量阶次设置合理，建议补充轻微违法免罚清单衔接条款。"
+        },
+        {
+          "id": 13,
+          "category": "专项代理",
+          "item_no": "SF-2026-013",
+          "title": "某工程款结算争议民商事仲裁代理",
+          "department": "区司法局",
+          "handler": "法律事务科",
+          "status": "办理中",
+          "occurred_at": "2026-12-05",
+          "detail": "代理类型：民商事仲裁。已完成仲裁申请材料提交。"
+        },
+        {
+          "id": 15,
+          "category": "法制宣传",
+          "item_no": "SF-2026-015",
+          "title": "宪法宣传周集中宣传活动",
+          "department": "区司法局",
+          "handler": "普法与依法治理科",
+          "status": "已办结",
+          "occurred_at": "2026-12-04",
+          "detail": "在城区广场开展集中宣传，发放宣传资料3000余份。"
+        },
+        {
+          "id": 14,
+          "category": "专项代理",
+          "item_no": "SF-2026-014",
+          "title": "某行政协议非诉执行代理",
+          "department": "区司法局",
+          "handler": "法律事务科",
+          "status": "已办结",
+          "occurred_at": "2026-11-28",
+          "detail": "代理类型：非诉。法院已裁定准予执行。"
+        },
+        {
+          "id": 16,
+          "category": "法制宣传",
+          "item_no": "SF-2026-016",
+          "title": "行政执法规范化专题培训",
+          "department": "区司法局",
+          "handler": "行政执法协调监督科",
+          "status": "已办结",
+          "occurred_at": "2026-11-26",
+          "detail": "面向全区执法人员开展执法程序与案卷制作培训。"
+        }
+      ]
+    }
+  }
+}

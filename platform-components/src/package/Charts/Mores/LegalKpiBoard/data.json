@@ -1,0 +1,285 @@
+{
+  "overview": {
+    "kpi": {
+      "basic": [
+        {
+          "group": "制度管理",
+          "items": [
+            {
+              "id": 1,
+              "code": "basic_doc_review",
+              "scope": "basic",
+              "group_name": "制度管理",
+              "label": "规范性文件合法性审查率",
+              "value": 100,
+              "unit": "%",
+              "target": 100,
+              "delta": 0,
+              "sort_order": 1
+            },
+            {
+              "id": 2,
+              "code": "basic_doc_record",
+              "scope": "basic",
+              "group_name": "制度管理",
+              "label": "规范性文件备案审查通过率",
+              "value": 98.6,
+              "unit": "%",
+              "target": 100,
+              "delta": 1.2,
+              "sort_order": 2
+            },
+            {
+              "id": 3,
+              "code": "basic_affair_usage",
+              "scope": "basic",
+              "group_name": "制度管理",
+              "label": "法律事务单位用法率",
+              "value": 92.4,
+              "unit": "%",
+              "target": 95,
+              "delta": 3.1,
+              "sort_order": 3
+            },
+            {
+              "id": 4,
+              "code": "basic_affair_cover",
+              "scope": "basic",
+              "group_name": "制度管理",
+              "label": "法律事务事件覆盖率",
+              "value": 96.8,
+              "unit": "%",
+              "target": 100,
+              "delta": 2.4,
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "group": "行政执法",
+          "items": [
+            {
+              "id": 5,
+              "code": "basic_credit_enforce",
+              "scope": "basic",
+              "group_name": "行政执法",
+              "label": "“信用+执法”综合场景实施率",
+              "value": 94.2,
+              "unit": "%",
+              "target": 100,
+              "delta": 5.6,
+              "sort_order": 5
+            },
+            {
+              "id": 6,
+              "code": "basic_inspect_norm",
+              "scope": "basic",
+              "group_name": "行政执法",
+              "label": "行政检查规范率",
+              "value": 96.5,
+              "unit": "%",
+              "target": 90,
+              "delta": 1.8,
+              "sort_order": 6
+            },
+            {
+              "id": 7,
+              "code": "basic_joint_inspect",
+              "scope": "basic",
+              "group_name": "行政执法",
+              "label": "联合检查率",
+              "value": 87.3,
+              "unit": "%",
+              "target": 90,
+              "delta": 6.4,
+              "sort_order": 7
+            }
+          ]
+        },
+        {
+          "group": "纠纷化解",
+          "items": [
+            {
+              "id": 8,
+              "code": "basic_med_fulfill",
+              "scope": "basic",
+              "group_name": "纠纷化解",
+              "label": "调解协议履行率",
+              "value": 95.8,
+              "unit": "%",
+              "target": 96,
+              "delta": 1.1,
+              "sort_order": 8
+            },
+            {
+              "id": 9,
+              "code": "basic_multi_collab",
+              "scope": "basic",
+              "group_name": "纠纷化解",
+              "label": "多跨协同率",
+              "value": 88.6,
+              "unit": "%",
+              "target": 90,
+              "delta": 4.2,
+              "sort_order": 9
+            },
+            {
+              "id": 10,
+              "code": "basic_admin_resolve",
+              "scope": "basic",
+              "group_name": "纠纷化解",
+              "label": "行政复议实质性化解率",
+              "value": 91.2,
+              "unit": "%",
+              "target": 92,
+              "delta": 2.7,
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "group": "综合评价",
+          "items": [
+            {
+              "id": 11,
+              "code": "basic_clue_identify",
+              "scope": "basic",
+              "group_name": "综合评价",
+              "label": "问题线索自动识别率",
+              "value": 93.5,
+              "unit": "%",
+              "target": 95,
+              "delta": 4.8,
+              "sort_order": 11
+            },
+            {
+              "id": 12,
+              "code": "basic_rectify_ontime",
+              "scope": "basic",
+              "group_name": "综合评价",
+              "label": "整改任务按期完成率",
+              "value": 89.7,
+              "unit": "%",
+              "target": 95,
+              "delta": 3.6,
+              "sort_order": 12
+            },
+            {
+              "id": 13,
+              "code": "basic_repeat_issue",
+              "scope": "basic",
+              "group_name": "综合评价",
+              "label": "同类问题重复发生率",
+              "value": 6.2,
+              "unit": "%",
+              "target": 6,
+              "delta": -1.8,
+              "sort_order": 13
+            }
+          ]
+        }
+      ],
+      "total": [
+        {
+          "group": "制度管理",
+          "items": [
+            {
+              "id": 14,
+              "code": "total_doc_valid",
+              "scope": "total",
+              "group_name": "制度管理",
+              "label": "现行有效规范性文件数",
+              "value": 128,
+              "unit": "件",
+              "target": null,
+              "delta": 6,
+              "sort_order": 1
+            },
+            {
+              "id": 15,
+              "code": "total_decision_year",
+              "scope": "total",
+              "group_name": "制度管理",
+              "label": "本年度重大行政决策数",
+              "value": 12,
+              "unit": "项",
+              "target": null,
+              "delta": 2,
+              "sort_order": 2
+            },
+            {
+              "id": 16,
+              "code": "total_contract_filing",
+              "scope": "total",
+              "group_name": "制度管理",
+              "label": "政府合同备案数",
+              "value": 214,
+              "unit": "份",
+              "target": null,
+              "delta": 18,
+              "sort_order": 3
+            }
+          ]
+        },
+        {
+          "group": "行政执法",
+          "items": [
+            {
+              "id": 17,
+              "code": "total_inspect_households",
+              "scope": "total",
+              "group_name": "行政执法",
+              "label": "行政检查户次数",
+              "value": 3862,
+              "unit": "户次",
+              "target": null,
+              "delta": 7.4,
+              "sort_order": 4
+            },
+            {
+              "id": 18,
+              "code": "total_punish_cases",
+              "scope": "total",
+              "group_name": "行政执法",
+              "label": "行政处罚办案数",
+              "value": 1268,
+              "unit": "件",
+              "target": null,
+              "delta": 4.2,
+              "sort_order": 5
+            }
+          ]
+        },
+        {
+          "group": "纠纷化解",
+          "items": [
+            {
+              "id": 19,
+              "code": "total_correction",
+              "scope": "total",
+              "group_name": "纠纷化解",
+              "label": "纠错量",
+              "value": 18,
+              "unit": "件",
+              "target": null,
+              "delta": -3,
+              "sort_order": 6
+            },
+            {
+              "id": 20,
+              "code": "total_lost_cases",
+              "scope": "total",
+              "group_name": "纠纷化解",
+              "label": "败诉量",
+              "value": 9,
+              "unit": "件",
+              "target": null,
+              "delta": -2,
+              "sort_order": 7
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
